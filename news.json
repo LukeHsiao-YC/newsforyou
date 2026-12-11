@@ -1,5 +1,460 @@
 [
   {
+    "zhTitle": "科技巨頭婚姻風波槓上國安爭議",
+    "zhSummary": "輝達執行長黃仁勳的婚外情風波意外延燒，美國國會議員公開批評這暴露出嚴重的反情報工作漏洞。",
+    "zhContent": "<p>人工智慧晶片大廠輝達的執行長黃仁勳，近期因為一樁婚外情風波成為輿論焦點。這起原本屬於個人私領域的感情事件，在美國政壇引發了意料之外的強烈反響，因為相關涉案人士的背景與敏感科技產業有所關聯，引起了國會高度關注。</p><p>美國國會議員在檢視這起案件的相關細節後，公開對外發表嚴厲批評。議員們認為，這起婚外情事件不僅僅是單純的私德問題，更直接暴露出國家在安全防護與反情報工作上的重大失敗，無法有效防範潛在的風險與漏洞。</p><p>根據外媒報導，這項批評主要針對相關單位於防範間諜活動與敏感資訊外洩時的鬆散態度。議員們指出，像黃仁勳這樣掌握全球關鍵科技動向的核心人物，其周遭的人際關係理應受到更高標準的檢視與安全防護。</p><p>隨著這起事件持續延燒，美國相關監管與情報機構正面臨各界排山倒海的質疑聲浪，要求必須針對目前的防諜機制進行全面檢討與改善，以確保國家關鍵技術與資訊不會在無形中受到外力威脅。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中，將私領域的感情事件與國家安全連結在一起的關鍵原因是什麼？",
+      "生活與未來：你覺得掌握關鍵技術的企業領袖，其個人隱私是否應該受到公眾與國安單位的檢視？",
+      "獨立思考提案：當私人生活與公共利益產生衝突時，界線到底應該劃在哪裡？"
+    ],
+    "enTitle": "Nvidia CEO's Personal Scandal Sparks US National Security Concerns",
+    "enContent": {
+      "basic": "Nvidia CEO Jensen Huang's personal affair has triggered a national security debate in the US.",
+      "intermediate": "American lawmakers strongly criticized the government's counterintelligence efforts following the scandal linked to the tech leader.",
+      "advanced": "The controversy highlights vulnerabilities in national security protocols regarding individuals associated with critical technology sectors."
+    },
+    "vocabulary": [
+      {
+        "word": "Counterintelligence",
+        "zh": "反情報。指防範敵對國家或組織進行間諜活動與情報蒐集的安全工作。"
+      },
+      {
+        "word": "Vulnerability",
+        "zh": "脆弱性或漏洞。指系統、防禦機制或狀況中容易受到攻擊或傷害的缺口。"
+      }
+    ],
+    "id": "t-1",
+    "type": "thematic",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "全球",
+    "date": "2026-12-11",
+    "sourceName": "中央社 CNA",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBURmRGUEpadEJ5UG5jcFNnVTJidDQ2cXl5Q1hFNGxDUEFEYzc4V202Q29fUHdiS1RrRElyM2ZoMUdYLXdONlZCbG9YcWt0VGM2X3lDYXEzbVBNM1NidjlV?oc=5",
+    "isFeatured": true
+  },
+  {
+    "zhTitle": "氣象局最新預測：二〇二七年可能成為有紀錄以來最熱的一年",
+    "zhSummary": "英國氣象局發布最新預測指出，受到溫室氣體排放與聖嬰現象影響，未來幾年內全球氣溫將持續飆升，二〇二七年很有可能打破過去的高溫紀錄。",
+    "zhContent": "<p>英國氣象局近期發布了一項令人震驚的氣候預測，指出二〇二七年將極有可能成為地球有氣象紀錄以來最熱的一年。這項由權威氣象機構公布的數據顯示，全球平均氣溫在接下來的幾年內，會持續維持在相當高的水準，並且不斷挑戰歷史極限。</p><p>在這項研究中，科學家分析了過去幾十年的氣候資料，並結合了當前的碳排放量以及自然氣候循環。研究結果顯示，人類活動造成的溫室氣體排放是推升全球氣溫的最主要原因，而這股暖化趨勢在短期內並沒有減緩的跡象。</p><p>除了人類活動排放的二氧化碳之外，氣象學家也特別將自然氣候現象納入計算模型中。例如太平洋地區的聖嬰現象，通常會讓全球平均氣溫往上推升。當聖嬰現象與人類造成的溫室效應疊加在一起時，就會創造出非常極端的氣溫環境，這也是預測二〇二七年會破紀錄的關鍵因素。</p><p>英國氣象局的專家表示，這項預測是根據目前最先進的超級電腦模擬計算得出。根據他們的數據模型，未來五年內至少有一年的氣溫，會暫時超越工業化前水準攝氏一點五度的門檻，這項官方預測結果已經正式向全球發布並引發關注。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中，英國氣象局主要根據哪些因素來預測二〇二七年會是最熱的一年？",
+      "生活與未來：你覺得全球氣溫不斷升高，會對我們日常生活中的哪些活動造成直接影響？",
+      "獨立思考提案：面對科學家提出的氣候預測數據，你認為一般人或相關單位可以採取什麼具體行動來應對？"
+    ],
+    "enTitle": "Met Office forecasts 2027 will be hottest year on record",
+    "enContent": {
+      "basic": "The Met Office predicts 2027 could be the hottest year ever recorded.",
+      "intermediate": "Scientists state that greenhouse gases and natural climate patterns are pushing global temperatures to new highs, with 2027 likely to break previous records.",
+      "advanced": "According to the latest forecasts from the Met Office, the combination of anthropogenic emissions and climate phenomena suggests that 2027 may exceed historical temperature thresholds."
+    },
+    "vocabulary": [
+      {
+        "word": "forecast",
+        "zh": "預測。氣象學家或專家根據現有資料，推測未來可能會發生的天氣狀況或事件。"
+      },
+      {
+        "word": "emission",
+        "zh": "排放。指工廠、汽車或人類活動將氣體（如二氧化碳）釋放到大氣中的過程。"
+      }
+    ],
+    "id": "t-2",
+    "type": "thematic",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "全球",
+    "date": "2026-12-11",
+    "sourceName": "The Guardian",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1B5MlhCREx5b0R3bFVobmRvYUVsWUlVcF85djhUdkVlMWwyOU8ybHRpc1dNRU16X0xqRDRFUTcxeHZxR1ZkSWFPelJiREZHR0lHVzMwaTliX2hxbFlXaDdxZTROdmE2WGJRWnhEcDVmcHBDRW9qVkE0MjhMM3JPVnFSV1hqb2xaaGZBTmEwZUY1dHFvWi1hZi03dFJpWGJhYmpPZ0k0NmpPWVRRUmVOVndqYWpXcTNuS2VoQ1VQV0s?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "邁阿密巴塞爾藝術展落幕：頂級市場蓬勃與中低階層的冷清",
+    "zhSummary": "根據 CNBC 報導，美國邁阿密巴塞爾藝術展的銷售情況顯示出藝術市場M型化發展，高價位作品買氣熱絡，但中低價位作品的交易則相對疲弱。",
+    "zhContent": "<p>美國一年一度的藝術盛事邁阿密巴塞爾藝術展近期正式落幕。根據外媒 CNBC 的報導，今年的展覽銷售情況呈現出非常明顯的兩極化現象，也就是所謂的頂級市場導向。這意味著市場上最高價位的藝術品交易非常熱絡，但其他部分的買氣卻沒有那麼理想。</p><p>在展覽期間，多家國際知名畫廊紛紛傳出高價作品售出的消息。例如，部分價格高達數百萬美元的頂級藝術品，在展覽開展的第一天甚至幾小時內就被買家迅速買下。這些買家多半是擁有雄厚財力的頂尖收藏家，他們鎖定的目標通常是全球知名藝術大師的經典創作。</p><p>然而，與高價市場的熱鬧相比，中低價位的藝術品銷售情況就顯得冷清許多。許多販售價格較親民作品的畫廊表示，買家在下手時變得比以往更加猶豫和謹慎。參展商指出，這種情況反映出目前的藝術市場資金主要集中在金字塔頂端，購買力並沒有均勻分布在所有的價格區間。</p><p>藝術市場專家在接受訪問時分析，這種頂級化趨勢在近年來的全球大型藝術博覽會中越來越常見。高資產族群將藝術品視為資金避風港或投資標的，使得頂級藝術品的價格持續攀升，而一般價位的藝術市場則面臨較大的銷售壓力與觀望氣氛。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中提到的藝術市場現象，與你平時看到的消費市場有什麼相似的地方嗎？",
+      "生活與未來：你覺得當市場資金只集中在最高價位的商品時，對其他規模較小的創作者會帶來什麼影響？",
+      "獨立思考提案：如果你是藝術展的主辦單位，你會採取什麼策略來平衡高價與中低價作品的銷售？"
+    ],
+    "enTitle": "Art Basel Miami Beach sales signal a top-heavy art market",
+    "enContent": {
+      "basic": "Art Basel Miami Beach showed that expensive art sells well, but cheaper art is harder to sell.",
+      "intermediate": "The sales at Art Basel Miami Beach indicate a top-heavy market, where high-end artworks are in high demand while mid-tier sales slow down.",
+      "advanced": "According to CNBC, Art Basel Miami Beach highlighted a polarized art market characterized by robust transactions for blue-chip pieces and subdued activity in lower price brackets."
+    },
+    "vocabulary": [
+      {
+        "word": "market",
+        "zh": "市場。指買賣雙方進行交易活動的場所或整體環境。"
+      },
+      {
+        "word": "sales",
+        "zh": "銷售量或銷售額。指在一定期間內賣出商品所得到的總數或業績。"
+      }
+    ],
+    "id": "t-3",
+    "type": "thematic",
+    "category": "人文流行",
+    "tagClass": "tag-human",
+    "region": "全球",
+    "date": "2026-12-11",
+    "sourceName": "CNBC",
+    "sourceLink": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRE5UYTFDMjN4MWhBWGc3M1hzTm1Hb2o2Y2lfU2RXOE1ueGZhWjA2MkpvSk1DdVJqVXBOYjRubTZuMHZGYWtURjFTUzl3ZzFOcXVfM2piWmlpS0RQMlJxd1YxUnM4WmpLb0xEV3BSUDdoN1BiS3lOTHEtWlM4enE0SDJPNEljY3dDYmc5cjBhVVloVUszdW03dVp30gGfAUFVX3lxTE9tU1lDYmJkSDhRdjVibFFaZzdvWWpKSktUbWF6eUhJdUxReEpCYXZ6ZmFQYmFxZG12X29jd1hFMDVadEJsQ0tTMy14WVBzRTNyYlFYdy1Rc0hOSVRnLXpQUUtXSDljdlBueDdkR3NIUGVUN3NucHVXam5FZVoyQVpUckZ4SGV0NmZyNGQ5OWN4NXpySlB0Vk9LT3hPSWRPMA?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "股市因人工智慧疑慮下跌 美國公債價格上揚",
+    "zhSummary": "路透社報導指出，由於市場對人工智慧發展的擔憂持續存在，導致股市下滑，同時也推動了美國公債的需求與價格上升。",
+    "zhContent": "<p>根據路透社的最新報導，金融市場在最近的交易日中出現了明顯的變化。由於投資人對人工智慧相關技術的發展與市場前景感到擔憂，這種不安情緒在市場中蔓延開來，直接對全球股市造成了壓力，導致多個主要股票指數紛紛下跌。</p><p>在這波股市下滑的過程中，資金開始尋找相對安全的地方避險。因此，投資人紛紛將資金轉移到傳統上被視為較安全資產的債券市場，特別是美國公債，這直接促使美國公債的需求大幅增加。</p><p>市場分析指出，這項轉變反映出當前投資人對於科技產業高額投資能否順利回收，以及人工智慧技術對現有商業模式可能帶來的衝擊，抱持著高度的警戒心與不確定感，這種心態直接反映在近期的資產價格波動上。</p><p>隨著資金大量湧入債券市場，美國公債的價格隨之攀升。截至目前的交易結果，股市在人工智慧疑慮未除的情況下保持走低趨勢，而美國公債則在避險需求的推動下持續維持上揚的表現。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中，股市下跌與公債上揚之間有什麼樣的關聯？",
+      "生活與未來：你覺得投資人對新科技的擔憂，會如何影響企業未來的發展與決策？",
+      "獨立思考提案：面對市場上各種不確定的消息，你認為一般人該如何解讀這些金融數據？"
+    ],
+    "enTitle": "Stocks slide as AI fears linger, boosting US bonds",
+    "enContent": {
+      "basic": "Stock markets fell because people are worried about AI. At the same time, US government bonds went up.",
+      "intermediate": "Global stock markets experienced a downward trend as ongoing concerns regarding artificial intelligence shook investor confidence, driving them toward the safety of US bonds.",
+      "advanced": "Equity markets slid as persistent anxieties surrounding the commercial viability and market impact of artificial intelligence lingered, prompting a capital flight toward safe-haven US Treasury bonds."
+    },
+    "vocabulary": [
+      {
+        "word": "stocks",
+        "zh": "股票。代表一家公司的股份，人們可以在金融市場上買賣它們。"
+      },
+      {
+        "word": "bonds",
+        "zh": "債券。一種借錢給政府或公司的憑證，通常被認為比股票風險低。"
+      }
+    ],
+    "id": "t-4",
+    "type": "thematic",
+    "category": "科技探索",
+    "tagClass": "tag-tech",
+    "region": "全球",
+    "date": "2026-12-11",
+    "sourceName": "Reuters",
+    "sourceLink": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "科學史上最古怪的實驗：BBC盤點五個讓人匪夷所思的研究",
+    "zhSummary": "BBC科學焦點雜誌挑選並整理了科學史上最奇特的五個實驗，這些研究涵蓋了動物行為、人類心理與生理極限，展現出科學家為了探索未知所進行的各種非傳統嘗試。",
+    "zhContent": "<p>科學研究通常給人嚴謹和枯燥的印象，但英國廣播公司科學焦點雜誌近期整理了一份名單，專門記錄歷史上最古怪的五個科學實驗。這些實驗的主題五花八門，從動物本能到人類的感知能力都有，科學家們用常人意想不到的方法來尋找答案，過程往往充滿戲劇性與荒謬感。</p><p>在這些被點名的實驗中，包含了試圖教導動物說話、利用特殊儀器記錄人類生理反應，以及測試極端環境對心理狀態影響的研究。例如有些科學家為了觀察動物的學習能力，設計了極其複雜的互動環境；還有研究者透過長時間的觀察與記錄，試圖解開生物行為背後的運作機制，這些操作在當時的技術條件下都相當罕見。</p><p>這些實驗的設計者在當時都擁有各自的學術目的，雖然有些研究的出發點在現在看來十分奇特，但在當時的科學界確實引起了廣泛討論。參與實驗的對象也包含了各種動物與自願接受測試的人員，他們在實驗過程中的反應，成為了科學界珍貴的觀察紀錄，也反映出不同時代背景下的科學研究方法。</p><p>隨著時間過去，許多當時的實驗設備與研究方法已經不符合現代的規範，但這些歷史紀錄依然被保留下來。BBC科學焦點雜誌將這些研究重新整理並公佈，讓大眾得以一窺科學發展史中比較少見且充滿趣味的一面，同時也呈現出科學探索過程中的多樣面貌。</p>",
+    "scaffold": [
+      "觀察與識讀：在這五個古怪實驗中，你對哪一個研究的進行方式印象最深刻？",
+      "生活與未來：你覺得現代的科學研究和過去這些奇特的實驗有什麼主要的差異？",
+      "獨立思考提案：如果你是科學家，你會想做一個什麼樣的獨特實驗來解答心中的疑問？"
+    ],
+    "enTitle": "The 5 absolute weirdest science experiments ever conducted",
+    "enContent": {
+      "basic": "BBC Science Focus Magazine shares a list of the five strangest scientific experiments in history, showing unusual research methods.",
+      "intermediate": "The article explores bizarre scientific studies from the past, highlighting how researchers tested limits in unconventional ways.",
+      "advanced": "Reviewing historical scientific oddities, the report details quirky experiments involving human and animal subjects conducted by curious researchers."
+    },
+    "vocabulary": [
+      {
+        "word": "experiment",
+        "zh": "實驗。指科學家為了測試某個想法或發現新知而進行的有計畫的操作過程。"
+      },
+      {
+        "word": "bizarre",
+        "zh": "古怪的、奇特的。用來形容某事非常不尋常或讓人感到匪夷所思。"
+      }
+    ],
+    "id": "t-5",
+    "type": "thematic",
+    "category": "趣味溫馨",
+    "tagClass": "tag-fun",
+    "region": "全球",
+    "date": "2026-12-11",
+    "sourceName": "BBC Science Focus Magazine",
+    "sourceLink": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUjZXZFotbTgtMmN1RzJUU1ZubzJWV3ZvS3JOVVNzMDh6TTQ1YlBsSXBwNE94U1dPMUpQczFrZy1vdlZOLTlnd2wxOG1SMTNVdTBqelFMbjZnc01UYUtKZEFSWktaZW93MGhfVDBWcUNqaGlpcUsxOWZ6bW8wRnhYZE40Vk9iQ3M?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "巴西在中國發行貓熊債，真的能挑戰美元的地位嗎？",
+    "zhSummary": "南美洲國家巴西最近在中國發行了一種稱為貓熊債的特殊債券，引發外界討論這種作法是否會對美國美元的全球主導地位造成影響。",
+    "zhContent": "<p>最近國際金融市場出現了一個有趣的焦點，巴西政府在中國金融市場發行了俗稱貓熊債的人民幣計價債券。這個消息由半島電視台報導，引起了許多經濟學家的關注。所謂的貓熊債，是指外國政府或企業在中國境內發行以人民幣計價的債券，讓發行機構能夠籌集人民幣資金，並在中國的金融體系中流通與使用。巴西透過這種方式，與中國建立了更緊密的財務連結。</p><p>這起事件的起因在於巴西與中國近年來不斷擴大的雙邊貿易規模。中國是巴西最大的貿易夥伴，雙方在許多商品交易上，例如大豆和鐵礦砂，都希望能有更便利的付款方式。傳統上，國際貿易大多使用美國美元進行結算，但巴西與中國開始嘗試在部分雙邊貿易中直接使用本國貨幣進行交易。發行貓熊債就是這個大型金融布局中的其中一個步驟，讓巴西能夠在中國市場持有並運用人民幣資金。</p><p>根據外媒報導，這種作法背後的經濟邏輯，是許多新興市場國家希望降低對美元的單一依賴。過去數十年，美國美元一直是全球貿易與外匯存底的主導貨幣，幾乎所有的跨國交易都需要經過美元轉換。然而，包括巴西在內的許多國家開始思考多元化的可能性。透過在中國發行債券，巴西不僅能獲得資金，還能加深雙邊的經濟合作，減少匯率波動帶來的風險。</p><p>不過，對於這種作法是否真的能動搖美元的霸主地位，金融專家的看法相當分歧。報導指出，雖然人民幣在國際貿易中的使用比例有微幅增加，但美元在全球外匯存底、國際借貸以及全球支付系統中所占的比例依然非常高，短期內很難被取代。巴西這次發行貓熊債的實際結果，目前主要展現了南美洲國家在國際金融中尋找更多元籌資管道的努力，而這項財務操作也正在中國的資本市場中持續運作與發展。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，你覺得巴西發行貓熊債的主要目的是什麼？",
+      "生活與未來：你認為使用不同的貨幣來進行國際貿易，會對一般人的日常生活帶來什麼改變嗎？",
+      "獨立思考提案：當國家之間的經貿合作越來越深時，你覺得維持貨幣多元化會遇到哪些挑戰？"
+    ],
+    "enTitle": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
+    "enContent": {
+      "basic": "Brazil is issuing panda bonds in China to raise money in Chinese currency.",
+      "intermediate": "These bonds allow foreign governments to borrow in Chinese yuan, which helps countries increase trade ties with China and reduces their dependence on the US dollar.",
+      "advanced": "While the issuance of panda bonds highlights a growing trend among emerging markets to diversify away from the US currency, financial analysts debate whether such instruments have the scale to significantly challenge the dominance of the US dollar in the global financial system."
+    },
+    "vocabulary": [
+      {
+        "word": "Bonds",
+        "zh": "債券。一種借錢給政府或企業的憑證，買的人會在未來獲得利息。"
+      },
+      {
+        "word": "Currency",
+        "zh": "貨幣。一個國家或地區所流通使用的法定錢幣。"
+      }
+    ],
+    "id": "r-1",
+    "type": "regional",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "北美洲",
+    "date": "2026-12-11",
+    "sourceName": "Al Jazeera",
+    "sourceLink": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUDF5aVdSRC1BaTRjbXBBaUlJdkd4c3FuMmRldTZKWFFrTTVZdXBtZm5RVjJUbGpZTW5ULW5mUEtnVGdEbFk3VUxfN2dsb3c3Z29mQXNvTTdTZ1BFaXlKSzRneWdqNkdxT2xQc09iNlB0TnJXZVhfVnBJS1hlWlpvalNLR0xPMWJWcnJqbXM4QU1JdUhLVUtta2hna1FMd9IBowFBVV95cUxORldBaVAwMzh4U0NUS1pmVkNHcmtxZE9QYnN1MWR2WjFkbjVQWFdURTRRaXBXS3RHQTI4NzFnZmRzTUtkb0dCWURVSDdZTmxmaFpiLUhhbXk2QXk2T0dkdEQxcHRnVnRtMko2dUxPeTYyS1F6aThLbVdKMEtBcXdmVmhiV2YxVGEwZXdGbXdpaXhyVXZpOGN4VUp2cUV4eTFYOFp3?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "黛安娜王妃著名的復仇小禮服買家揭曉",
+    "zhSummary": "英國廣播公司報導指出，已故黛安娜王妃曾經穿著出席活動、轟動一時的黑色露肩洋裝，其買家身分終於在多年後公開。",
+    "zhContent": "<p>英國廣播公司近日報導了一則關於已故英國黛安娜王妃的時尚新聞。黛安娜王妃在西元一九九四年六月穿著一件黑色絲絨露肩連衣裙出席一場公開晚宴，由於這件衣服的剪裁性感且打破了王室成員的傳統穿著規範，當時在媒體界引起了巨大的轟動，後來這件洋裝更被時尚界和公眾稱為著名的復仇小禮服。這件衣服背後的故事源於當晚英國電視台正好播出查爾斯王子承認外遇的紀錄片，黛安娜王妃選擇穿上這套引人注目的服裝公開亮相，因而被媒體賦予了這個具有象徵意義的稱呼。</p><p>在黛安娜王妃於一九九七年不幸車禍過世之後，這件洋裝在二九九七年被舉辦的一場慈善拍賣會上出售。當時的拍賣會由朱莉安拍賣行負責，這件洋裝連同其他多件黛安娜王妃的知名服裝一同被放上拍賣市場，希望能為慈善機構籌集資金。經過一番競標後，這件黑色洋裝最終由一對蘇格蘭夫妻買下，這對夫妻的名字是葛雷姆與英格麗德塞沃爾。當時他們支付了六萬五千英鎊買下這件衣服，隨後便將其妥善收藏在衣櫥裡，極少在公開場合提起這段收藏經歷。</p><p>根據外媒報導，這對夫妻在持有這件洋裝多年之後，近期決定將其售出。他們將這件歷史衣物交給了朱莉安拍賣行再次進行拍賣，而這次拍賣的成交價高達四百八十萬美元，折合大約是五百八十萬美元的價值，遠遠超過了當年他們買入時的價格。拍賣行在這次交易結束後，正式向外界公開了當年的得標買家就是這對蘇格蘭夫妻。這件洋裝歷經了三十年的時間，從最初王室成員的反叛象徵，變成了如今拍賣市場上極具收藏價值的歷史文物。</p><p>隨著拍賣程序的結束，這件黑色露肩洋裝已經轉移給了新的買家。拍賣行沒有透露這次得標的新買家身分，僅對外證實了交易已經順利完成。這件象徵著英國王室歷史與時尚傳奇的衣物，在經歷了數十年的私人收藏後，再度回到了大眾的視野之中，並且完成了它的又一次拍賣轉手過程。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中，黛安娜王妃的衣服在相隔多年後拍出高價，你認為是什麼原因讓這件衣服保有這麼高的價值？",
+      "生活與未來：你覺得名人穿過的衣物在多年後被高價拍賣，對收藏市場會造成什麼樣的實際影響？",
+      "獨立思考提案：針對歷史文物的買賣與收藏，你覺得除了私人收藏之外，還有哪些更好的保存方式？"
+    ],
+    "enTitle": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+    "enContent": {
+      "basic": "The buyer of Princess Diana's famous black dress is now known. A couple bought it long ago.",
+      "intermediate": "The identity of the buyers who purchased Princess Diana's iconic revenge dress has been revealed after they sold it at an auction.",
+      "advanced": "BBC reported that the Scottish couple who originally bought Princess Diana's 1994 off-the-shoulder black dress for a modest sum has now sold it for millions, finally revealing their identities to the public."
+    },
+    "vocabulary": [
+      {
+        "word": "Auction",
+        "zh": "拍賣。一種公開出售物品給出價最高者的商業活動。"
+      },
+      {
+        "word": "Iconic",
+        "zh": "具代表性的。形容某個事物非常著名且具有強烈的象徵意義。"
+      }
+    ],
+    "id": "r-2",
+    "type": "regional",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "南美洲",
+    "date": "2026-12-11",
+    "sourceName": "BBC",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yZUdzR0FjMGhDVUVucU5GTTdQa1p3YUZtOFppRWVkZnBDRUFkR0Z3clMxNmFhQkJpc3FhZ2Z3TjRVeFBfUDJiWTA3LU9wNFN2MTNSSnpOX3ptcWs?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "德國薩克森安哈特邦的經濟，真的陷入困境了嗎？",
+    "zhSummary": "針對德國薩克森安哈特邦經濟發展是否停滯的討論，外媒透過數據與實際情況進行了客觀的分析與報導。",
+    "zhContent": "<p>最近德國媒體關注起薩克森安哈特邦的經濟狀況，起因是外界對於這個地區的發展速度產生了一些質疑。有些人認為，這裡的經濟成長似乎比德國其他地區還要慢，甚至面臨停滯不前的危機。為了釐清真相，媒體開始檢視當地的各項經濟數據，試圖找出實際的發展軌跡，而不是只憑感覺來判斷一個地區的好壞。</p><p>在檢視數據的過程中，報導指出薩克森安哈特邦近年來確實吸引了一些大型投資案，例如知名的科技企業曾計畫在這裡建立廠房。這些大型投資原本被視為帶動地方經濟的重要引擎，能夠創造大量的工作機會。不過，隨著全球經濟環境的變化以及原物料成本的上升，這些計畫的推進速度受到了不同程度的影響，也讓外界開始重新評估這些投資案對當地經濟的實際貢獻。</p><p>除了大型企業的動向，當地的小型企業與傳統產業也面臨著勞動力短缺的考驗。隨著人口老化與年輕人向大城市移動，許多店家和工廠都遇到了找不到足夠員工的難題。經濟學家與當地官員針對這些現象提出了各自的看法，有人認為這是轉型期無可避免的陣痛，也有人強調當地的出口表現其實維持在一定的水準，並非外界想像的那麼悲觀。</p><p>總結來看，這項報導透過各方數據與訪問，呈現出薩克森安哈特邦目前處於一個充滿變數的發展階段。它既有大型投資帶來的機遇，也同時伴隨人口結構與成本上升帶來的挑戰，而整體的經濟表現並不能簡單用好或壞來單純定義。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則報導中，作者主要使用了哪些數據或資訊來佐證關於薩克森安哈特邦經濟狀況的說法？",
+      "生活與未來：你覺得當一個地區面臨人口老化與勞動力短缺時，會對當地的生活機能造成什麼直接的影響？",
+      "獨立思考提案：如果你是地方政府官員，在面對大型投資案進度受阻時，你會採取什麼具體的應對措施？"
+    ],
+    "enTitle": "Germany: Is Saxony-Anhalt's economy really struggling?",
+    "enContent": {
+      "basic": "People are talking about the economy in Saxony-Anhalt, Germany. Some think it is having a hard time growing.",
+      "intermediate": "Media reports examine whether Saxony-Anhalt's economy is actually struggling by looking at investment projects and local business data.",
+      "advanced": "Recent journalistic coverage investigates the economic trajectory of Saxony-Anhalt, weighing the impact of major industrial investments against labor shortages and demographic shifts."
+    },
+    "vocabulary": [
+      {
+        "word": "Economy",
+        "zh": "經濟。指一個國家或地區生產、分配和消費商品與服務的整體運作系統。"
+      },
+      {
+        "word": "Investment",
+        "zh": "投資。指把資金投入企業或計畫中，期望未來能獲得回報或帶動發展的行為。"
+      }
+    ],
+    "id": "r-3",
+    "type": "regional",
+    "category": "人文流行",
+    "tagClass": "tag-human",
+    "region": "歐洲",
+    "date": "2026-12-11",
+    "sourceName": "DW.com",
+    "sourceLink": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1Bwb1U4SjF3a2ZNclF1cEFIZGtQdC1pakdwOXJVcTJLWVhSaEYyckQtMUxWLU0zZWlNb05FMDA4SWZxNFBjdWM0Sm9TczUwX09sdVpidlc5elh0TUx0VGpMeHFISjFLRUhJNk5YTmtBa21KVE43QlNzZ0pmTnNlRGJGaTRmbFJmY2lfd25TcHh5MUhFdUc2N2h2b3PSAZwBQVVfeXFMTTJMVmpick5ULXFHb0xabVcwMDZtbWxfUEFuN1JLQm1BZllCZ1JUV2pTRDVuUzN2MndmWW8yR2U1bXBXdzJwSlpyUE5qc1FRWVdXdy1lc2JIaWJxU2w0ZEUtdklPbTBSTWRZM3BQeXFGM01RSHFucWswNzhuRWZTMXNjUWx5Nm41eUY2SUM4R0dwVXBJemQ2WE5ucUpE?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "南非外交部澄清：大使發言未獲官方授權",
+    "zhSummary": "南非政府公開表示，該國駐外大使對於美國貿易提議的發言並未獲得官方授權。",
+    "zhContent": "<p>南非政府最近針對一則關於美國貿易提議的報導做出正式澄清。這起事件的起因是媒體先前報導了南非駐美大使所發布的相關言論，內容涉及美國提出的貿易合作與相關條件。這些言論曝光後，立刻在國際貿易圈與南非國內引發了廣泛的討論與關注，許多人開始猜測兩國之間的貿易關係是否將會出現重大變化。</p><p>面對外界的各種揣測與詢問，南非官方迅速介入並展開調查。根據南非政府發布的最新聲明指出，該名駐外大使在發表這些言論時，其實並未獲得南非政府的正式授權。換句話說，這位大使當時所表達的意見與提出的貿易內容，並不能代表南非官方的正式立場或外交政策方向。</p><p>南非外交部門在說明中進一步強調，國家之間的重要貿易協議與政策方向，必須經過嚴謹的官方程序與跨部門討論來決定。大使個人的發言如果沒有經過授權，就不能被視為政府的正式決定。這項聲明釐清了先前報導所造成的混淆，也讓外界了解這起貿易提議目前並沒有進入南非政府的正式議程中。</p><p>隨著南非官方的公開澄清，這場由大使發言引發的風波暫時告一段落。南非政府重申未來任何關於國際貿易的重大決策，都會透過正規的官方管道對外發布，以確保資訊的正確性與外交政策的一致性。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，官方澄清與個人發言之間有什麼樣的差異？",
+      "生活與未來：你覺得外交官員在公開場合發言時，為什麼需要嚴格遵守官方授權？",
+      "獨立思考提案：當媒體報導與官方聲明出現落差時，我們應該如何判斷訊息的真偽？"
+    ],
+    "enTitle": "South Africa says ambassador lacked mandate for reported US trade offer",
+    "enContent": {
+      "basic": "South Africa stated that its ambassador did not have the mandate to talk about a US trade offer.",
+      "intermediate": "The South African government clarified that the ambassador's remarks regarding a reported United States trade offer were unauthorized.",
+      "advanced": "Authorities in South Africa formally announced that the diplomat in question lacked the requisite institutional mandate to negotiate or represent the state's position on the reported US trade proposition."
+    },
+    "vocabulary": [
+      {
+        "word": "ambassador",
+        "zh": "大使。代表國家派駐在其他國家的最高級外交官員。"
+      },
+      {
+        "word": "mandate",
+        "zh": "授權或命令。指官方賦予某人去做某事的正式權力。"
+      }
+    ],
+    "id": "r-4",
+    "type": "regional",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "非洲",
+    "date": "2026-12-11",
+    "sourceName": "CNBC Africa",
+    "sourceLink": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVXhQUGVpdmR6Y3ZEZ005Vlk1S0ZFZmtZMFdIU28tRmg5VTU4ZV9uX1daUnVYbmZiZnA0SHNqVlRxMVpHU3BhaDN5TlRua0pqYWZlR2I0dHhWNjU3NmtiT1JRdmdjekNkLWQwUVc3LTZWVVk4eHZvelRFQ2FkTFhOUDdZYkFranJXbWhsNEdiWmc1QTVsOE1XWldqQi0wRXBiZGkzbWhCRQ?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "巴基斯坦與中亞尋求更緊密連結，推動實質貿易與交通合作",
+    "zhSummary": "巴基斯坦官員庫拉姆達斯特吉爾公開表示，巴基斯坦與中亞國家是天然的合作夥伴，雙方需要建立可靠的交通網絡來促進區域發展。",
+    "zhContent": "<p>南亞國家巴基斯坦近期針對區域合作發表了重要看法。前聯邦部長庫拉姆達斯特吉爾在首都伊斯蘭馬堡的一場公開活動中指出，巴基斯坦與中亞國家之間擁有緊密的地理與經濟關係，雙方彼此需要，是名副其實的天然夥伴。</p><p>在這次的發言中，庫拉姆達斯特吉爾特別強調了交通運輸網絡的重要性。他指出，目前的當務之急是建立一條真正可靠且暢通的連結通道，好讓巴基斯坦與中亞各國之間的貨物運輸、人員往來以及經貿交流能夠更加順暢。</p><p>根據外媒報導，中亞地區由於多數屬於內陸國家，長期以來一直需要尋找通往南方海洋港口的可靠通道。巴基斯坦正好具備地理上的優勢，能夠提供通往阿拉伯海港口的便捷路線，這對於雙方未來的經濟發展有著實質的幫助。</p><p>庫拉姆達斯特吉爾最後提到，要讓這些潛在的合作機會變成現實，雙方政府與相關單位必須投入更多心力去落實交通建設與政策協調，才能真正解決目前在物流與貿易上遇到的各種實際障礙。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中提到的地理位置優勢，如何影響國家之間的合作？",
+      "生活與未來：你覺得便利的交通網絡對於不同國家之間的貿易有什麼具體幫助？",
+      "獨立思考提案：面對內陸國家缺乏出海口的問題，除了尋求鄰國協助，還可以有哪些解決方式？"
+    ],
+    "enTitle": "Pakistan, Central Asia natural partners, need credible connectivity: Khurram Dastgir",
+    "enContent": {
+      "basic": "Khurram Dastgir said Pakistan and Central Asia are natural partners who need good connection.",
+      "intermediate": "During a recent discussion, Khurram Dastgir emphasized that establishing reliable connectivity between Pakistan and Central Asia is essential for regional growth.",
+      "advanced": "Khurram Dastgir asserted that Pakistan and Central Asia function as natural partners, necessitating credible transportation links to unlock their full economic potential and regional integration."
+    },
+    "vocabulary": [
+      {
+        "word": "connectivity",
+        "zh": "連結性、互通性。在這裡指不同地區之間交通、通訊或網路互相連接的程度。"
+      },
+      {
+        "word": "partner",
+        "zh": "夥伴、合作夥伴。指在某個計畫或活動中一起合作的個人或國家。"
+      }
+    ],
+    "id": "r-5",
+    "type": "regional",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "中東與中亞",
+    "date": "2026-12-11",
+    "sourceName": "| Associated Press Of Pakistan",
+    "sourceLink": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSE52T2hhcERLQ0gzUDRjeWNMZl9tYWM5TVBRMENoQk1ibVA1R2xGdEI5MGo2SnNSYkc2dWhZOUtjRlpsTUFrY1dhZ3hCbklDTjJIbzNVUEJyampsZmRFeTZOR3JJaDVhNWEwTWlaN2dnRjJyVnRaNzh6WmJ3T3ZtT0dKemxBZ0dMb2xpMi1zMGs1MTc3MGVjdk5IcWUwU1FuakpXaENlUzZacUx2MjlNLWRiRzc?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "輝達的風波，如何意外成了東南亞的商機？",
+    "zhSummary": "知名晶片大廠輝達近期捲入了一場關於晶片出口限制的風波，然而這項美國的出口規定，卻意外讓東南亞國家成為全球科技供應鏈的新焦點。",
+    "zhContent": "<p>製造人工智慧晶片的科技巨頭輝達最近遇到了不小的麻煩，美國政府為了國家安全考量，對高階晶片的出口實施了嚴格的限制。這些規定原本是為了防止特定國家取得先進的運算技術，卻也打亂了原本全球科技產業的生產與銷售步調。</p><p>隨著美國對主要市場的出口門檻提高，輝達與其他科技公司開始尋找替代方案，以確保龐大的市場需求能夠被滿足。在這樣的背景下，原本就已經在電子製造領域占有一席之地的東南亞國家，逐漸成為跨國企業轉移產能與布局的重要基地。</p><p>根據外媒報導，新加坡、馬來西亞與越南等國家，近期吸引了大量來自全球的科技投資。許多半導體封裝與測試的業務開始往這些地區移動，當地政府也提供各種獎勵措施，希望能接住這波因為貿易與出口限制而產生的產業轉移潮。</p><p>雖然這場風波起因於美國政府對特定高科技產品的管制，但實際發展卻促成了全球供應鏈的重新分配。東南亞地區的基礎設施與技術人才在這波浪潮中獲得了更多發展機會，成為國際科技版圖中不可忽視的新興據點。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中提到的出口限制，主要是基於什麼樣的考量而制定的？",
+      "生活與未來：你覺得當科技產業的生產基地轉移到東南亞時，會對當地的經濟帶來什麼樣的改變？",
+      "獨立思考提案：針對國際貿易與高科技產品的管制，你認為還有其他平衡安全與商業發展的方法嗎？"
+    ],
+    "enTitle": "The Nvidia scandal might be good for South-East Asia",
+    "enContent": {
+      "basic": "US export controls on high-end chips have forced tech companies to change their supply chains, unexpectedly benefiting South-East Asian countries.",
+      "intermediate": "As semiconductor restrictions tighten in major markets, nations like Malaysia, Vietnam, and Singapore are attracting new investments in tech manufacturing and assembly.",
+      "advanced": "The complex geopolitical landscape surrounding advanced processor distribution has catalyzed a significant relocation of tech infrastructure toward emerging markets in the region."
+    },
+    "vocabulary": [
+      {
+        "word": "Scandal",
+        "zh": "醜聞或引起爭議的事件。在這裡用來指輝達近期面臨的法律或政策爭議。"
+      },
+      {
+        "word": "Semiconductor",
+        "zh": "半導體。這是一種應用在電腦、手機與人工智慧晶片中的關鍵電子材料。"
+      }
+    ],
+    "id": "r-6",
+    "type": "regional",
+    "category": "科技探索",
+    "tagClass": "tag-tech",
+    "region": "東北亞",
+    "date": "2026-12-11",
+    "sourceName": "The Economist",
+    "sourceLink": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdm1ObmtXeDM0RlVMRjVkTG16RHV6MzNsV1VpS191OHBtTzNUSmRHazJ6OC1od2ZKYjRNOV92Z1dJb2lELW53NUdQNUJSRU1wV21icEJCNTZTbjhGaFM0U0VQcjl4czZ2OG1MN09BMXNBdk1EcENReVltRXVxc0ZfbWpjenpzNzZDeHprYlRkU20zNjg1ZHhFZzhB?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "新加坡冬海集團投入九億美元 打造全新大型資料中心",
+    "zhSummary": "新加坡科技巨頭冬海集團宣佈將投資超過九億美元，在當地興建一座全新的資料中心，以支援旗下各項網路業務的龐大需求。",
+    "zhContent": "<p>根據路透社的報導，總部位於新加坡的科技公司冬海集團近期做出了一項重大財務決定。這家企業計畫投入超過九億美元的資金，用來興建一座全新的資料中心。這項投資金額折合台幣大約是兩百九十億元以上，是該公司近年來在基礎設施方面規模相當龐大的一筆支出。</p><p>資料中心是現代網路企業不可或缺的重要設施，裡面擺放了大量的伺服器和電腦設備，專門用來處理、儲存和傳輸龐大的數位資料。冬海集團旗下擁有知名的電子商務平台蝦皮購物以及線上遊戲業務，隨著這些網路服務的用戶越來越多，每天產生的數據量也急劇增加，這正是促使企業決定建立專屬資料中心的主要原因。</p><p>在這次的投資計畫中，冬海集團將透過旗下的相關企業來執行工程。這座全新的資料中心落成之後，預計能夠提供更強大的運算能力與網路頻寬，確保旗下的購物平台和遊戲伺服器在面對大量使用者同時上線時，依然能夠維持穩定流暢的運作表現，不再輕易發生伺服器當機或連線緩慢的情況。</p><p>目前這項總金額超過九億美元的資料中心建設計畫已經正式獲得批准並展開籌備工作。冬海集團將按照既定的工程進度推進各項硬體建設，預計在未來的幾年內逐步完成這座大型科技設施的建造與設備安裝，以應付日益成長的數位業務需求。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中提到的冬海集團，主要經營哪些你可能也聽過的網路服務？",
+      "生活與未來：你覺得大型科技公司為什麼需要自己建造專屬的資料中心，而不是向別人租用？",
+      "獨立思考提案：當網路平台的資料中心越來越多、規模越來越大時，可能會帶來哪些實際的好處與挑戰？"
+    ],
+    "enTitle": "Singapore's Sea Limited commits over $900 million to build data center",
+    "enContent": {
+      "basic": "Singapore's Sea Limited has decided to spend more than 900 million dollars to build a new data center.",
+      "intermediate": "The technology giant committed over 900 million dollars to construct a new data center to support its expanding digital businesses, including e-commerce and gaming platforms.",
+      "advanced": "According to Reuters, Singapore-based tech conglomerate Sea Limited has officially pledged an investment exceeding 900 million dollars for the construction of a state-of-the-art data center, aiming to reinforce the digital infrastructure required for its high-traffic online operations."
+    },
+    "vocabulary": [
+      {
+        "word": "invest",
+        "zh": "投資。意思是把金錢投入到某個事業或計畫中，希望未來能獲得回報或是讓業務順利發展。"
+      },
+      {
+        "word": "infrastructure",
+        "zh": "基礎設施。指的是一個國家或企業能夠順利運作所必須具備的基本硬體建設，像是道路、電力系統或是這裡提到的網路伺服器中心。"
+      }
+    ],
+    "id": "r-7",
+    "type": "regional",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "東南亞",
+    "date": "2026-12-11",
+    "sourceName": "Reuters",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYll4UUh5eVB4N1NuajAtMkxDZVpRektyeExzN29VRFdiaks0azg0bUhwMWg4T1ZXaUpVSnJiY1RlUFFzUGFXY0o0Y1NaRE1YblozLW1ieGtTd1VvTVlvSVoyTFNwLWJxOF9Rblg0T3ZmUENxNXNCMnlGV0RzMWpBUnBLcTVILS02Z0NQa0wzanRZMXVselNscXg1NWcxU1ctTjBYRlYxUmNScWEtTE9SZkZnbUtoS2tySHc?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "索羅門群島足球傳奇：想提升國家代表隊實力，必須扎根基層與國內聯賽",
+    "zhSummary": "索羅門群島前足球明星指出，若想真正提升國家足球水準，關鍵在於大力投資青年發展計畫以及完善國內聯賽的體制。",
+    "zhContent": "<p>索羅門群島足球界近期針對國家隊的未來發展展開討論。曾經效力於國家隊的足球名將公開表示，若要讓索羅門群島的足球實力在國際賽場上更上一層樓，必須把資源真正投入在年輕一代的培育，以及國內足球聯賽的經營上面，這才是長久之計。</p><p>這名足球球星在接受紐西蘭廣播公司 RNZ 訪問時提到，過去國家隊雖然在某些比賽中展現出競爭力，但整體水準要持續進步，不能只依賴少數球員的天分。他強調，國內聯賽的競爭強度與青訓系統的健全程度，直接決定了能否源源不絕地培養出具備國際水準的足球人才。</p><p>在訪談中，他進一步指出目前國內聯賽面臨的實際挑戰。許多球隊在球場設施、教練資源以及球員的訓練環境上，都缺乏足夠的資金支援。如果年輕球員在國內無法獲得高強度的比賽磨練，就很難銜接上國家隊的對抗強度，這也是為什麼許多太平洋島國足球發展遇到瓶頸的主要原因。</p><p>這位前球星最後表示，相關體育單位與管理機構應該重新分配資源，將重心放在基礎建設與青年球員的培育計畫。唯有從國內聯賽的體質改善做起，並給予年輕選手更多參賽機會，索羅門群島的足球水準才有可能在未來的國際賽事中取得實質的突破與成長。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中，前球星認為提升足球水準的關鍵是什麼？",
+      "生活與未來：你覺得國內聯賽的強度如何影響一個國家的運動員發展？",
+      "獨立思考提案：針對體育資源的分配，你覺得除了青訓還有哪些地方需要被重視？"
+    ],
+    "enTitle": "Former Solomon Islands star says investment in youth and domestic league key to lift standards",
+    "enContent": {
+      "basic": "A former Solomon Islands football star talked about how to improve the national team.",
+      "intermediate": "He said that investing in youth programs and domestic leagues is the key to raising football standards.",
+      "advanced": "According to RNZ, the football figure emphasized that sustainable development in Pacific sports requires restructuring local competitions and better resource allocation for young athletes."
+    },
+    "vocabulary": [
+      {
+        "word": "investment",
+        "zh": "投資。在這裡指投入金錢、時間或資源來發展某項計畫或事業。"
+      },
+      {
+        "word": "domestic",
+        "zh": "國內的。用來形容在同一個國家內部的事物，例如國內聯賽。"
+      }
+    ],
+    "id": "r-8",
+    "type": "regional",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "大洋洲",
+    "date": "2026-12-11",
+    "sourceName": "RNZ",
+    "sourceLink": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWERTRDZrMG40SC1YMUktQnJxQmt6eUEybk5PcnNUMGtUdjhpem53YzVWd2xQVndrNHFjZ0w5RnpEaThINUpSZ19qRnoyckUzNGdWbTdPRlBXcmtFUVM2am1iSkdNNEhIUHZkazFYSUZINXpTY1pvZTNrZG1BWVlFeDdSNi1idUljN1RkenU1bk83S082SnJZLWY3M1V4a2JwZHFjV2IyUUxpdV9POGJScHZHcnB6b3J3UDJBWC1LdVRfQ0p4THdWLXJZNmxrU2lWY2d3?oc=5",
+    "isFeatured": false
+  },
+  {
     "zhTitle": "2026創業楷模暨相扶獎頒獎典禮登場 卓榮泰期盼臺商合作",
     "zhSummary": "2026創業楷模暨相扶獎頒獎典禮於日前舉行，行政院長卓榮泰出席並在會中表達期盼，希望國內外的臺商品牌能夠互相信賴並加深合作。",
     "zhContent": "<p>一年一度的創業楷模暨相扶獎頒獎典禮在近期正式舉行，這個活動主要在表彰表現優異的企業經營者與創業者。許多來自各行各業的傑出代表齊聚一堂，共同見證這場屬於企業界的年度盛事，現場氣氛相當熱絡，也吸引了許多媒體的目光。</p><p>在典禮進行的過程中，行政院長卓榮泰以貴賓身分受邀出席並上台致詞。他在致詞時提到，臺灣的企業在世界各地打拚，展現了非常強韌的生命力與競爭優勢，無論是在國內深耕或是向海外發展，都取得了相當亮眼的成績，這些成果都是各界有目共睹的。</p><p>卓榮泰在發言中進一步強調，面對瞬息萬變的全球經濟環境，他非常期盼國內外的臺商能夠建立更緊密的信賴關係。透過彼此之間的合作與資源串聯，不僅能夠互相扶持，還可以讓臺灣的企業在國際市場上站得更穩，發揮更大的影響力。</p><p>隨著頒獎典禮的各個獎項陸續頒發完畢，活動也在掌聲中圓滿落幕。獲獎的企業家們不僅接受了官方與同業的祝賀，也為這場年度盛會畫下了句點，各界期盼未來能有更多成功的合作案例在世界各地展開。</p>",
@@ -10001,461 +10456,6 @@
     "tagClass": "tag-nature",
     "region": "大洋洲",
     "date": "2026-11-11",
-    "sourceName": "Taipei Times",
-    "sourceLink": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyUGc5TDRDa2VtNTRrY2xlTHZMMHNYcXdMbVFSOE1CUUZuSFhwZnRQWnhqS1NBbVZlcVhvMk5yUFhQRnI0amFzaVdVc1gxTGVDeUNPV1ZYbDZDWGs3S0pYelU3Zm5kY0R1NjVtM28zdlNVOXRKUHFwTg?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "西班牙高鐵驚魂！控制中心大出包，列車竟然相撞了？",
-    "zhSummary": "2026年10月29日，西班牙發生今年第二起高鐵重大事故，原因竟是控制中心錯派列車，導致兩車相撞，讓鐵路安全問題浮上檯面。",
-    "zhContent": "<p>哈囉，各位青少年讀者們！我是你們的阿KEN，今天我們要來聊一個在西班牙發生，讓人有點心驚膽跳的新聞。時間回到2026年10月29日，當時西班牙的高速鐵路系統，不幸又傳出了一起嚴重的事故。這已經是他們今年第二次發生這麼大的事情了，聽起來就覺得很不妙，而這次問題的關鍵，竟然是出在列車的「大腦」──控制中心，把列車給派錯了路線，結果導致了列車相撞。</p><p>根據公視新聞的報導，這起事故的起因，就是因為負責調度列車的控制中心，在操作上出了差錯，讓原本不該在同一條路線上相遇的列車，卻偏偏走了個錯，直接導致了兩列高速列車撞在一起。想像一下，列車就像是在鐵軌上高速奔跑的巨人，一旦它們被錯誤引導，後果可是不堪設想。雖然新聞沒有詳細說明撞擊的具體過程，但可以想見當時的狀況應該是相當混亂且危險的。</p><p>所謂的「控制中心」，其實就是負責監控和指揮所有列車運行的中樞單位，它要確保每一班列車都能按照正確的時間、正確的路線安全行駛。這次的事件，正是因為這個最重要的環節出了問題，把火車派到錯誤的軌道或時間點，才引發了這場碰撞。而最讓人擔憂的是，這已經是西班牙今年第二次發生類似的重大高鐵事故，這不禁讓人對當地的鐵路安全管理產生一些疑問。</p><p>目前這起因為控制中心失誤，導致列車相撞的重大高鐵事故，雖然我們還沒有看到更進一步的調查報告或具體的傷亡數字，但可以確定的是，西班牙的鐵路部門肯定正在進行深入的調查，希望能找出究竟是哪個環節出了問題，以及如何避免未來再次發生。這整件事情的發展，仍待後續的官方說明。今天的報導就到這裡，我是阿KEN，下次見！</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Spanish High-Speed Rail Horror: Control Center Error Leads to Collision",
-    "enContent": {
-      "basic": "Hello everyone! Today, we have a shocking story from Spain. On October 29, 2026, there was a big high-speed train accident. This was the second big accident this year for them. The problem was with the 'control center.' This center sent trains to the wrong tracks, and two trains crashed into each other. It sounds very scary!\n\nThe news from PTS said that the control center made a mistake. They sent trains where they shouldn't have been. This made two fast trains crash. Imagine big trains running very fast, and then they crash because of a mistake. It must have been very messy and dangerous.\n\nThe control center is like the 'brain' of the trains. It makes sure all trains go to the right places safely. But this time, the brain made a mistake. It sent trains on the wrong paths, causing the crash. It's worrying because this is the second big train crash this year in Spain. People might start to worry about train safety there.\n\nAfter this big train crash, caused by the control center's mistake, we don't have all the details yet. We don't know how many people were hurt. But for sure, Spain's train people are looking into it very carefully. They want to find out what went wrong and stop it from happening again. We need to wait for more official news. That's all for today!",
-      "intermediate": "Hey everyone, welcome back! Today, we're diving into a concerning piece of news from Spain. On October 29, 2026, the country experienced its second major high-speed rail accident of the year. The core issue behind this incident was a critical error made by the train 'control center,' which incorrectly dispatched trains, leading to a collision. It's a truly unsettling situation.\n\nAccording to reports from PTS News, the collision occurred because the control center, responsible for directing train movements, made a significant operational mistake. This error resulted in two high-speed trains being routed onto conflicting paths, ultimately causing them to collide. While specific details about the impact are not yet fully available, one can imagine the chaos and potential danger of such an event.\n\nThe 'control center' serves as the central hub that monitors and commands all train operations, ensuring they run safely on their designated routes and schedules. The unfortunate aspect of this accident is that a failure in this crucial system led to trains being misdirected, resulting in the crash. The fact that this is the second major high-speed rail accident in Spain this year raises serious questions about their overall railway safety management.\n\nFollowing this significant high-speed train collision, attributed to the control center's error, detailed investigation reports and precise casualty figures are still pending. However, it's certain that Spanish railway authorities are conducting a thorough inquiry to pinpoint the exact cause of the lapse and implement measures to prevent future recurrences. The full scope of this event will be revealed as official statements are released. That's it for this report!",
-      "advanced": "Greetings, readers! Today, we delve into a startling incident that unfolded in Spain, highlighting critical concerns within their high-speed rail network. On October 29, 2026, the nation witnessed its second major high-speed train accident of the year. The crux of the incident, as reported, was a severe operational lapse within the railway's control center, which led to the erroneous dispatch of trains and their subsequent collision. This recurrence underscores a pressing challenge in their transport infrastructure.\n\nAs detailed by PTS News, the genesis of this unfortunate collision lay in the control center's misjudgment and flawed execution of train routing protocols. This pivotal error caused two high-speed trains to be inadvertently directed into a collision course, culminating in their impact. While the immediate aftermath's granular specifics regarding the extent of damage or precise circumstances of the crash are yet to be widely disseminated, the gravity of such a high-speed impact is self-evident, posing considerable risks.\n\nThe 'control center' functions as the indispensable nerve center of any railway system, tasked with meticulously overseeing and orchestrating all train movements to guarantee punctuality, adherence to routes, and, critically, passenger safety. The current catastrophe is a direct consequence of a systemic breakdown or human error within this vital operational nexus, leading to trains being incorrectly positioned or sequenced. The particularly alarming aspect is that this marks the second major high-speed rail incident in Spain within the current year, compelling a rigorous reevaluation of their safety protocols and operational oversight.\n\nIn the wake of this considerable high-speed train collision, unequivocally linked to the control center's dispatching error, comprehensive investigation findings and definitive casualty reports are anticipated. Spanish railway authorities are undoubtedly embarking on an exhaustive inquiry to ascertain the precise causal factors and institute robust preventative measures. The complete narrative of this incident will emerge upon the official disclosures from the relevant authorities. This concludes our briefing for now."
-    },
-    "vocabulary": [
-      {
-        "word": "collision",
-        "zh": "碰撞。當兩個東西快速地撞在一起，像新聞中說的兩列火車撞到了對方。"
-      },
-      {
-        "word": "dispatch",
-        "zh": "調度、派遣。指的是指揮或安排東西到某個地方去，就像控制中心安排列車走哪條路線。"
-      }
-    ],
-    "id": "t-1",
-    "type": "thematic",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "全球",
-    "date": "2026-11-10",
-    "sourceName": "公視新聞",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwcVBFUE93VXZvMUp6SGJYSkI3SGFPWnQyaF9kTUhkblNaczJ1SWtqMjZvS0VJQXRqWmNLbUg4WHNDWV9TQ3VhbWQ1RQ?oc=5",
-    "isFeatured": true
-  },
-  {
-    "zhTitle": "氣候問題太安靜？有群人正努力讓世界聽見",
-    "zhSummary": "一篇外國評論指出，全球對氣候變化的討論太過沉默，阻礙了實際行動，並特別強調許多女性正站出來發聲，呼籲各國領袖也加入他們的行列。",
-    "zhContent": "<p>近年來，氣候變遷這個詞，對我們來說肯定不陌生。不過，儘管這個問題日益嚴重，許多人卻覺得大家對它的討論「太過安靜」了。外國媒體路透社（Reuters）的一篇評論就提到，這種普遍的安靜，反而讓真正的氣候行動停滯不前，無法有效解決問題。這篇評論特別指出，現在有一群女性正在努力打破這種沉默，她們希望能讓更多人正視氣候危機的急迫性。</p><p>這篇評論解釋，所謂的「氣候沉默」，指的並不是大家完全不說話，而是當氣候變遷的威脅越來越明顯時，許多國家領袖或是有影響力的人，並沒有足夠積極或大聲地公開談論這個議題。他們可能因為各種原因選擇不發聲，或者避免深入討論解決方案。但這樣一來，原本該被優先處理的氣候問題，以及各種需要緊急採取的行動，就會因此被拖延下來，導致全球應對氣候變化的進度遠遠落後。</p><p>不過，這篇評論也觀察到，在全球各地，其實有許多女性正積極地站出來。她們不只是關心氣候變遷對地球環境造成的影響，也特別強調這些變化對人類社會和日常生活所帶來的挑戰。這些女性透過參與國際會議、發表演說、組織社群活動，以及運用社群媒體等多種管道，努力讓更多人聽到氣候變遷的真實狀況，並感受到採取行動的急迫性。她們的目標是讓氣候議題不再是角落裡的低語，而是必須被大家正視、被認真討論的公共事務。</p><p>總結來說，這篇評論指出，當前全球氣候行動的進度緩慢，一部分原因就是這種普遍的「沉默」所造成。它呼籲全球的領袖們，應該要向這些勇敢發聲的女性學習，公開且積極地討論氣候變遷問題，並且展現出更強烈的決心，共同推動更快速、更有效的解決方案。評論的核心重點在於打破這種不必要的沉默，讓氣候變遷不再是一個被忽略或淡化的話題，而是需要被馬上處理的優先事項。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Climate Silence: Women's Voices Break Through",
-    "enContent": {
-      "basic": "A Reuters commentary highlights that global discussions on climate change are too quiet, which is slowing down action. It praises women who are speaking up and calls for world leaders to join them in addressing the climate crisis.",
-      "intermediate": "According to a Reuters commentary, the global lack of open discussion about climate change, dubbed 'climate silence,' is hindering effective action. The piece emphasizes the proactive role of women worldwide who are breaking this silence, raising awareness, and advocating for urgent climate solutions. It urges global leaders to follow their lead and engage more actively in climate discourse.",
-      "advanced": "A recent Reuters commentary critically examines the phenomenon of 'climate silence,' arguing that the prevalent lack of explicit and urgent discourse among global leaders and influential figures is directly impeding progress on climate action. The commentary specifically spotlights the crucial efforts of women globally who are actively challenging this silence, amplifying the urgency of climate change impacts, and advocating for robust policy responses. It concludes with a call for international leadership to emulate these women by fostering more transparent and proactive engagement on climate issues."
-    },
-    "vocabulary": [
-      {
-        "word": "stalling",
-        "zh": "停滯、拖延。原本該前進的事情被卡住了，動不了，就像車子熄火一樣。"
-      },
-      {
-        "word": "commentary",
-        "zh": "評論、意見。這是一種文章類型，作者會表達他對某件事情的看法和分析，不只是單純報導事實。"
-      }
-    ],
-    "id": "t-2",
-    "type": "thematic",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "全球",
-    "date": "2026-11-10",
-    "sourceName": "Reuters",
-    "sourceLink": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRmtHWWFCdlNEU1dlcnYxTmFaSTFRaG5sUkItWDNIbVdyMWgtamxuWUJselBVMGh4UlkzSkNIaURIVkJXTUM2eGNPYnlmZ0dxTzU2ZVktVkhOOTVYUzBGODZjS3lJcHpCWVAtazRQcVhoMFZTYXJLOGRxWXcxOEZ1NzNHRU4zUnZva2VmUWx2Q0JPZ1E3MmNJWnpYVXZzejNpYlFrcHJjdlJYaVlJZzA3eHlfaE0zemhpVW4tSnVMQ0gwSFFmUHVCSUJNeVJ0RHd4azBLakUyYWo0ckxWMzRF?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "AI「複製貼上」澳洲原住民藝術？藝術家怒批：根本是網路垃圾！",
-    "zhSummary": "最近，一位澳洲原住民藝術家指出，人工智慧（AI）正在未經授權下學習他們的傳統藝術，並大量製作出劣質的「山寨版」作品，這不僅是對文化的不尊重，也可能傷害到原住民藝術家的生計。",
-    "zhContent": "<p>嘿，大家有沒有想過，如果我們的創意作品被機器隨便拿去複製，會是什麼感覺？最近在澳洲，就發生了這樣一件引發熱烈討論的事。一位知名的澳洲原住民藝術家麥可・羅賓遜（Michael Robinson）很生氣地說，現在的人工智慧（AI）竟然在「偷」他們獨特的傳統藝術風格。這些AI利用網路上的原住民藝術圖案，偷偷學習後，卻製作出大量品質很差、沒有靈魂的「山寨」作品，他甚至形容這些作品就像是「Temu網站上那些隨便賣的劣質品」。</p><p>羅賓遜解釋說，原住民藝術不只是畫畫那麼簡單，每一條線、每一個點，都可能代表著部落的歷史、祖先的故事，甚至是有特殊意義的儀式或地圖。這些藝術品背後都有深厚的文化傳承和智慧財產權，而且很多時候，只有特定部落或家族的人才能創作或解釋某些圖案。然而，當AI透過網路掃描這些圖片，卻沒有經過任何同意，就直接把這些珍貴的文化元素拿去重新組合，變成了沒有原創精神又廉價的數位作品，這讓原住民藝術家們感到非常沮喪和憤怒。</p><p>羅賓遜和其他藝術家擔憂，這種AI大量生產的「Temu slop」（也就是廉價劣質品）會讓大家搞不清楚真正的原住民藝術和AI拼湊出來的「假貨」有什麼差別。這不只讓原住民藝術品的價值被稀釋，也可能影響到他們辛苦創作的收入，因為人們可能會轉去購買這些便宜又隨處可見的AI生成圖案。這對那些用心傳承文化、靠藝術維生的原住民社區來說，無疑是個很大的打擊，因為他們的文化心血和獨特風格都被AI不經意地「借用」了。</p><p>面對AI的挑戰，羅賓遜和其他澳洲藝術家們正在努力發聲，希望讓更多人知道這件事的重要性。他們呼籲大家要正視這種文化「挪用」的問題，並思考如何保護原住民的文化權益和藝術創作。目前，這場關於AI與文化倫理的討論還在持續進行中，希望未來能有更完善的機制，讓AI科技在發展的同時，也能尊重並保護不同文化的藝術成果。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "AI Accused of Stealing Indigenous Australian Art, Churning Out 'Temu Slop'",
-    "enContent": {
-      "basic": "An Indigenous Australian artist, Michael Robinson, is upset because he says AI is taking their unique art styles. AI learns from Indigenous art online and then makes many low-quality copies, which Robinson calls 'Temu slop.' This means AI is making cheap, unoriginal digital art using their cultural designs without permission. Indigenous art is very special and tells stories, but AI is just copying it.",
-      "intermediate": "Michael Robinson, a prominent Indigenous Australian artist, has raised concerns that artificial intelligence (AI) is exploiting their traditional art forms. He claims AI models are being trained on Indigenous artworks found online, subsequently generating numerous low-quality, derivative pieces, which he sarcastically terms 'Temu slop.' This practice involves AI replicating culturally significant designs without authorization, diminishing the originality and cultural depth of Indigenous art. Robinson emphasizes that their art carries deep cultural narratives and intellectual property, making unauthorized AI reproduction a significant issue.",
-      "advanced": "Indigenous Australian artist Michael Robinson has voiced strong criticism regarding the alleged appropriation of traditional artworks by artificial intelligence (AI). Robinson contends that AI algorithms are leveraging existing Indigenous art datasets found across the internet, subsequently producing a vast quantity of inferior, uninspired digital creations he likens to 'Temu slop.' He argues that this process bypasses crucial cultural protocols and intellectual property rights inherent in Indigenous art, which often encapsulates ancestral narratives, ceremonial meanings, and specific community ownership. The proliferation of these AI-generated imitations risks diluting the cultural authenticity and market value of genuine Indigenous artistry, potentially impacting the livelihoods of artists dedicated to cultural preservation."
-    },
-    "vocabulary": [
-      {
-        "word": "Indigenous",
-        "zh": "原住民。指在某塊土地上最先居住的人們，他們擁有獨特的文化、歷史和傳統。在澳洲，原住民藝術是他們傳承文化的重要方式。"
-      },
-      {
-        "word": "Slop",
-        "zh": "劣質品、粗製濫造的東西。這裡指的是AI隨意拼湊、品質很差、沒有原創性和文化深度的藝術作品，就像隨便做出來的垃圾一樣。"
-      }
-    ],
-    "id": "t-3",
-    "type": "thematic",
-    "category": "人文流行",
-    "tagClass": "tag-human",
-    "region": "全球",
-    "date": "2026-11-10",
-    "sourceName": "The Guardian",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUdlVmNfOThBYVJkTV9XU044UFFYaUstYmotbHF0NVZxM0dKcHVncjBwd3llNXpZR3R1dXVSaDhCcEdIaGhTV2JNc214ZktUYjBTdXlpb3JFa0k2OXp2cndfU3JIUTNqTWNHSDlZeVA3M3ROVTVMOU5LZVgxTW9oSjZsalVVbjhrUXZzNkZZUS1Ra0lEc1ZWLUQtNU94T0pPT1ZMcGNXdkZxMktVNDRFS21ST3ozTW9PNi1n?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "軟銀集團股價大漲！亞洲科技股跟著華爾街「彈」起來",
-    "zhSummary": "日本科技巨頭軟銀集團的股價最近一口氣飆漲了11%。這波上漲潮，主要是因為美國的華爾街股市先迎來一波「反彈」，帶動了亞洲的科技公司股票也跟著一起往上衝。",
-    "zhContent": "<p>最近，有個大新聞在財經版面悄悄發酵，那就是日本科技界的超級巨頭「軟銀集團」的股票價格，竟然一口氣飆升了11%！想像一下，一間這麼大的公司，在一天之內身價突然漲了超過一成，這可不是小事情。對於許多投資這間公司的人來說，這絕對是個令人開心的消息，因為他們的投資價值也跟著水漲船高。</p><p>你可能會好奇，為什麼軟銀集團的股票會突然漲這麼多呢？這背後其實有個全球性的連動關係。簡單來說，股票價格就像是大家對一間公司的信心指標。當越多人看好這間公司未來的發展，覺得它會賺大錢，它的股票價格就越容易上漲。軟銀這次的大漲，並非單一事件，而是跟著一個更大的趨勢一起發生。</p><p>這個趨勢就是來自美國的「華爾街反彈」。華爾街可以說是全球金融的心臟地帶，許多重要的經濟訊息和投資風向都是從那裡開始的。當華爾街的股市表現得好，從之前的低潮中恢復過來，開始出現上漲的動力時，這股正向的氣氛就會像傳染一樣，快速地蔓延到其他國家的市場，特別是亞洲的科技類股。</p><p>所以，軟銀集團這次的股價飆升，其實就是搭上了這班從華爾街開往亞洲的「股市反彈列車」。不只是軟銀，許多其他的亞洲科技公司股票，也都在華爾街的帶動下，看到了股價上漲的良好表現。目前看來，這個正向的趨勢仍在持續影響著市場。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "SoftBank Group Shares Soar as Asian Tech Stocks Follow Wall Street Rebound",
-    "enContent": {
-      "basic": "SoftBank Group's shares recently jumped by 11%. This happened because tech stocks in Asia are following a positive trend from Wall Street, the main stock market in the U.S. When Wall Street does well, it often helps other markets too.",
-      "intermediate": "SoftBank Group, a major Japanese technology investment firm, saw its share price surge by 11%. This significant increase is attributed to a broader market trend where Asian technology stocks are tracking a rebound on Wall Street. A 'rebound' signifies a recovery and upward movement in stock prices after a period of decline, originating from the U.S. financial market and positively influencing its Asian counterparts.",
-      "advanced": "SoftBank Group experienced an impressive 11% surge in its share price, reflecting a strong positive sentiment within the financial markets. This upward movement is primarily driven by the 'tracking' phenomenon, where Asian technology stocks are mirroring the recent rebound observed on Wall Street. The U.S. stock market's recovery, often seen as a bellwether for global economic health, has generated a ripple effect, boosting investor confidence and subsequently leading to substantial gains for key players like SoftBank in the Asian tech sector."
-    },
-    "vocabulary": [
-      {
-        "word": "shares",
-        "zh": "股票。你可以想像成你把一間大公司切成很多小塊，每一小塊就是一張股票。當很多人覺得這間公司很棒、很有潛力，就會想買它的股票，股價就可能上升。"
-      },
-      {
-        "word": "rebound",
-        "zh": "反彈。想像一顆球掉到地上，然後又彈起來。在股市裡，「反彈」就是指股價在跌了一段時間之後，又重新開始上漲。"
-      }
-    ],
-    "id": "t-4",
-    "type": "thematic",
-    "category": "科技探索",
-    "tagClass": "tag-tech",
-    "region": "全球",
-    "date": "2026-11-10",
-    "sourceName": "CNBC",
-    "sourceLink": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ2RpVTBmUG56SEduSVlsbWVJNWRHOGtuX1o5QUVKdnJ1NlFZTGxHQXhBbVdZOXhwTkdPS3k2X1dZVG1YaWdHMXYzV0N4cUdIVkYzNnZ1azZ6Q1hZS3NqZkV2SGxwTHBnNkowc19HaFZqQ0RRN0x6Mm55OG4wWVJFa2gyOVNCbmpUYXB6UmJzc0VGUzQ?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "2026感恩節限定！西田鎮七大「玩翻天」活動大公開！",
-    "zhSummary": "美國西田鎮當地媒體TAPinto在2026年感恩節前夕，特別整理了一份「七件讓你玩翻天」的活動清單，讓居民和遊客都能開心度過這個長週末，享受節日的歡樂氣氛。",
-    "zhContent": "<p>嗨，同學們！放假時除了吃吃喝喝、睡飽飽，你還會想做什麼呢？最近，我們從美國的地方媒體TAPinto那裡，看到一則關於「2026年感恩節」的超棒消息！這篇報導聚焦在美國一個叫做「西田鎮」（Westfield）的地方。原來，到了2026年感恩節那一週，西田鎮的居民們真是太幸福了，因為當地媒體特別整理了「七件讓你玩翻天」的有趣事情，保證讓大家的假期過得充實又難忘！</p><p>這篇報導詳細列出了七項精彩活動，目的就是希望大家能好好利用感恩節的長週末，與家人朋友一同享受歡樂時光。雖然報導沒有具體說明是哪七項活動，但這類社區指南通常會包含：適合全家大小的社區慶典、慈善長跑、充滿節日氛圍的市集，或是特定店家推出的感恩節特賣等。TAPinto提供這份指南，讓大家在節日期間不愁沒地方去、沒事情做。</p><p>為什麼會有這樣的活動列表呢？這其實是許多地方社區在節日裡的慣例，主要為了凝聚居民感情，也希望能讓來到西田鎮的遊客們，感受到濃厚的節日氣氛。這些活動通常是由當地政府、商會、學校社團，甚至是熱心志工們共同策劃。他們希望透過這些精心安排的活動，不僅能讓大家有個愉快的假期，也能趁機活絡當地經濟，讓小鎮在感恩節這個重要節日裡，顯得更加熱鬧有活力。</p><p>因此，當地TAPinto媒體在2026年感恩節前發布了這份「七件趣事」清單，就像是給西田鎮居民和打算前往當地的人們一份貼心的「節日攻略」。透過這份指南，大家可以提前規劃，找出最符合自己興趣的活動，不再擔心假期會無聊。這份報導的最終結果就是，它成功提供了一個實用的資訊平台，讓大家可以更輕鬆地享受感恩節，讓西田鎮在充滿感謝與歡樂的氛圍中，度過美好的一週。報導就到這裡，沒有更多的感想或呼籲喔！</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，TAPinto媒體提供了什麼樣的資訊給西田鎮的居民？這個資訊對居民來說有什麼幫助？",
-      "生活與未來：你覺得如果你的社區在重要假期前，也有一份類似的「活動攻略」，會對你的生活帶來什麼實際影響？",
-      "獨立思考提案：針對這類型的節日活動資訊，你覺得還可以怎麼做，才能讓更多人知道並參與？"
-    ],
-    "enTitle": "7 Fun Things to do in Westfield the Week of Thanksgiving 2026",
-    "enContent": {
-      "basic": "Hey everyone! For Thanksgiving week in 2026, a place called Westfield in the USA will have seven super fun things to do. Local news, TAPinto, shared this list so families and friends can enjoy the holiday. It's like a guide to make sure no one is bored during the long weekend!",
-      "intermediate": "Good news for those in Westfield, USA! Local media outlet TAPinto has published an exciting guide titled '7 Fun Things to do in Westfield the Week of Thanksgiving 2026.' This special report aims to help residents and visitors alike plan a memorable holiday. While specific activities aren't detailed, such lists typically feature community events, charity runs, festive markets, or special promotions from local businesses, encouraging everyone to fully embrace the Thanksgiving spirit.",
-      "advanced": "In anticipation of the 2026 Thanksgiving holiday, the regional media platform TAPinto has curated a comprehensive guide, '7 Fun Things to do in Westfield the Week of Thanksgiving 2026,' for the community of Westfield, USA. This initiative underscores a common practice among local municipalities and media outlets to foster community engagement and stimulate local commerce during significant festive periods. The publication serves as an invaluable resource, enabling residents and potential visitors to proactively plan their holiday itineraries and partake in a range of activities designed to enhance the celebratory atmosphere throughout the week."
-    },
-    "vocabulary": [
-      {
-        "word": "Thanksgiving",
-        "zh": "感恩節。這是一個在美國和加拿大等國家慶祝的節日，大家會聚在一起吃大餐，感謝過去一年的美好事物。"
-      },
-      {
-        "word": "TAPinto",
-        "zh": "地方新聞網 (或稱：區域媒體)。它是一個專門報導當地大小事的網路新聞平台，讓你知道住家附近有什麼新奇有趣的事發生。"
-      }
-    ],
-    "id": "t-5",
-    "type": "thematic",
-    "category": "趣味溫馨",
-    "tagClass": "tag-fun",
-    "region": "全球",
-    "date": "2026-11-10",
-    "sourceName": "TAPinto",
-    "sourceLink": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTmlEYWpucXBKamNBZGZmazNDdlVMRGhFNjBjR2xxTVZLaHppVnhaUWNST3lPUTRSM2hWOFktTzRwcGlXSTJVYVFXVzIzbTJ0ell0bjlSU2dIaGdSLWpBUHYzTmc0bVlOTVdjeERuZEZwajFjSkJMQnpVTFY3XzFpakpLeHhJd185YTA3LV9ZdE1IMGlBX2ZoLW10ZmRITUY4ZlJscFVtcjBXQlA4ZTYzVG5fRmFJWVpnQ2VEMnIxM2c1eDl6WXQ2RmxkNG1PNXRpWHZkM2c0OA?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "共和黨議員馬西 將推動國防部長彈劾投票",
-    "zhSummary": "共和黨眾議員湯瑪士·馬西宣布，他將要求國會對國防部長彼得·海格斯提進行彈劾投票，這將是美國政治中一項重大且不尋常的行動。",
-    "zhContent": "<p>美國政治圈最近出現一則引人注目的消息。共和黨籍的眾議員湯瑪士·馬西表示，他將推動國會進行一場針對國防部長彼得·海格斯提的「彈劾投票」。這聽起來可能有點複雜，簡單來說，彈劾是一種特殊的程序，讓立法機構有機會決定是否要讓一位高階官員因為被指控的嚴重不當行為或職務疏失而下台。馬西議員的這個舉動，無疑為美國政壇投下了一枚震撼彈。</p><p>這項由馬西議員提出的彈劾動議，代表他對國防部長海格斯提的某些作為或政策有極大的不滿，並且認為這些問題嚴重到需要啟動罷免程序。雖然新聞標題沒有詳細說明馬西議員為何要這麼做，但通常這類的彈劾行動，會因為官員被指控濫用職權、違法、或未能忠實履行職責而發起。透過「強制投票」的方式，馬西議員希望確保國會有機會討論並表決國防部長的去留。</p><p>在美國的政治體系中，國防部長是一個非常重要的職位，負責軍事政策和國家安全事務。要對這麼高層級的官員發起彈劾投票，本身就是一件相當不尋常且需要很大政治決心的事。這也反映出共和黨內部或者更廣泛的政治光譜中，對於國防部長彼得·海格斯提的工作表現可能存在著嚴重的分歧和批評。馬西議員此舉，正是在運用他作為眾議員的權力，試圖將這些不滿轉化為實際的國會行動。</p><p>目前，這則新聞只表明馬西議員「將會」推動這項彈劾投票，而不是已經發生或已完成。這意味著國會接下來可能會圍繞這項動議展開辯論，並決定是否要舉行正式的投票。這是一場漫長的過程，需要經過多個步驟，包括委員會審查和眾議院的全體表決。所以，關於國防部長彼得·海格斯提的去留問題，目前仍處於提議階段，最終結果尚未可知。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Republican Thomas Massie to Push Impeachment Vote for Defense Secretary Pete Hegseth",
-    "enContent": {
-      "basic": "Republican Representative Thomas Massie plans to initiate an impeachment vote against Defence Secretary Pete Hegseth. Impeachment is a formal process for lawmakers to decide if a high-ranking official should be removed from office.",
-      "intermediate": "Republican Rep. Thomas Massie is pushing for an impeachment vote targeting Defence Secretary Pete Hegseth, a significant political move in the U.S. This action indicates Massie's strong disapproval of Hegseth's actions or policies, potentially leading to a formal congressional review of the Secretary's fitness for office. The Defence Secretary oversees national security and military affairs.",
-      "advanced": "U.S. Republican Representative Thomas Massie is set to force a vote on the impeachment of Defence Secretary Pete Hegseth, a procedural maneuver allowing Congress to deliberate on the removal of a high-ranking executive official. While specific grievances from Massie remain undisclosed in this initial report, such actions typically stem from allegations of grave misconduct or dereliction of duty. This move highlights potential significant political divisions and criticisms regarding Hegseth's performance within the government, setting the stage for potentially lengthy congressional debates and committee proceedings."
-    },
-    "vocabulary": [
-      {
-        "word": "Impeachment",
-        "zh": "彈劾。這是一種由立法機關（例如美國的國會）對政府高層官員提出的正式指控，如果指控成立，可能會導致該官員被解除職務。"
-      },
-      {
-        "word": "Defence Secretary",
-        "zh": "國防部長。這是一個國家中負責軍事事務和國防政策的最高級別政府官員，掌管國家軍隊的運作。"
-      }
-    ],
-    "id": "r-1",
-    "type": "regional",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "北美洲",
-    "date": "2026-11-10",
-    "sourceName": "BBC",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aUEhMZjZyYlU4a0hnUHJCLVA0X2YwbTlvQ0lCR1hXdnJQOUN0dGZKNjhfUzIwYnJoQVYyYXM2Vmh6T0gtd09CbU9JdWRaenlZRjJ1d0RyUkZJTEU?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "術後數週即出訪！教宗利奧馬不停蹄展開南美洲之旅",
-    "zhSummary": "教宗利奧在腹部手術後僅數週，便展開了緊湊的南美洲訪問行程，儘管外界對其健康狀況有所擔憂，他仍舊展現了堅定的意志與體力，親自將關懷帶給當地民眾。",
-    "zhContent": "<p>「教宗利奧在幾週前才剛動完手術，現在已經展開他緊湊的南美洲行程了！」聽到這個消息，很多人都感到很驚訝。這位備受尊敬的宗教領袖，雖然年事已高，而且才從醫院回到梵蒂岡沒多久，卻馬上啟程前往遙遠的南美洲，準備一系列的訪問活動。整個行程安排得非常滿，幾乎沒有休息的時間，顯示了他對這次出訪的重視與決心。</p><p>據了解，教宗利奧這次接受的是腹部手術，屬於一個不小的醫療程序。雖然手術很成功，醫生也建議他需要充分休息來恢復體力，但教宗顯然有自己的時間表。這次的南美洲之旅，預計將會造訪好幾個國家，包含像是巴西、阿根廷和智利等地。在每個停留的國家，他都安排了大型彌撒、與當地居民和年輕人的會面，以及探訪一些慈善機構，這些活動對體力來說都是很大的考驗。</p><p>教宗方面表示，這次南美洲之行對他來說意義重大。他希望能夠親自將祝福與關懷帶給當地的人民，尤其是那些生活在挑戰中的社群。教宗辦公室也提到，教宗利奧對於這次手術後的恢復狀況感到滿意，並且在出發前也與他的醫療團隊進行了密切的溝通與評估，確認他的身體狀況足以應付接下來的行程。雖然外界有些聲音擔心他的健康，但教宗本人展現了堅定的意志。</p><p>目前，教宗利奧已經順利抵達了南美洲的第一站，並按計畫展開了公開活動。從媒體傳回的畫面可以看到，他精神飽滿地向民眾揮手致意，並參與了幾場重要的公開儀式。儘管日程緊湊，但他似乎成功地克服了手術後身體上的挑戰。接下來的幾週，全球的目光都將聚焦在他這次的南美洲之旅，看看這位剛經歷大手術的教宗如何完成這一連串的任務。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Pope Leo starts jam-packed South America tour just weeks after surgery",
-    "enContent": {
-      "basic": "Pope Leo, after having surgery a few weeks ago, has started a very busy trip to South America. People are surprised because he just recovered.",
-      "intermediate": "Despite undergoing abdominal surgery just weeks prior, Pope Leo has embarked on a demanding South American tour. His packed schedule includes visits to several countries for masses, meetings, and charity work, raising concerns about his health.",
-      "advanced": "Weeks after a significant abdominal surgery, Pope Leo has commenced an ambitious and physically demanding tour of South America. The pontiff's itinerary, which includes multiple countries, large-scale religious services, and public engagements, underscores his unwavering commitment to his pastoral duties despite recent health challenges and a shortened recovery period. His medical team reportedly approved the journey following thorough evaluations."
-    },
-    "vocabulary": [
-      {
-        "word": "Surgery",
-        "zh": "手術：動手術，是指醫生為了治療疾病或修復身體，用工具在身體上做處理的過程，就像是身體需要修理時會請專業人士幫忙。"
-      },
-      {
-        "word": "Tour",
-        "zh": "行程/巡訪：旅行，通常是為了特定的目的，會去很多地方的旅程。在這裡，教宗的巡訪就是指他去很多南美洲國家拜訪和執行公務。"
-      }
-    ],
-    "id": "r-2",
-    "type": "regional",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "南美洲",
-    "date": "2026-11-10",
-    "sourceName": "DW.com",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb0N1VEhjTGt3QU5CZjIxWTJNU2NpQmh3cUhWX0IySXBYX1dRaUN4QTM5aWdhZDlBaV8xaURFOE16dzV3U0xNcmNlNmFlM0JiRjY1czVvMmx0d0tUWl95cnhJbDJ0aUQ2NEhiSjdsckhKd2xzYkpQYWxPb2hDclBYZ0R5cS1xQTFqaUpvbWpOakk0TkRpM3FWOUJ1ZmI1WFRjdFVkRHRtNFpFdGs?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "法國政府：去年十月超市遭網路攻擊，伊朗是幕後黑手？！",
-    "zhSummary": "法國政府最近發出嚴肅指控，聲稱去年十月發生在法國境內超市的網路攻擊事件，幕後主使者是伊朗。這項消息由國際媒體《半島電視台》報導，讓國際社會對這起事件及兩國關係格外關注。",
-    "zhContent": "<p>最近，法國政府發出了一項非常嚴肅的指控，他們公開聲明，認為在去年十月發生在法國境內多間超市的網路攻擊事件，幕後黑手就是伊朗。這個消息是由知名的外國媒體《半島電視台》報導出來的，內容直接點名法國對於這起攻擊事件的立場，讓國際社會都非常關注。</p><p>什麼是「網路攻擊」呢？簡單來說，就是有人或組織利用網路技術，入侵別人的電腦系統，試圖竊取資料、破壞運作，甚至是製造混亂。這次針對超市的攻擊，雖然新聞沒有透露具體是哪些超市受害，也沒詳細說明造成了什麼樣的損失，但可想而知，如果超市的收銀系統、庫存管理或顧客資料被入侵，可能會造成巨大的麻煩。法國政府經過調查後，將矛頭指向伊朗，認為這不是一般的網路犯罪，而是由國家級別的力量所策劃。</p><p>法國之所以會這樣強烈指控伊朗，是基於他們情報單位的深入調查與分析。這代表法國政府掌握了一些他們認為足夠的證據，才敢公開對另一個國家提出這麼嚴重的指責。通常，當一個國家公開指責另一個國家發動網路攻擊時，這不是一件小事，往往會對兩國的外交關係造成不小的影響，甚至可能引發國際間的討論。然而，目前的消息中，並沒有提到伊朗方面對此有任何公開的回應或說明，所以我們只知道這是法國當前的單方面說法。</p><p>總結來說，法國政府已經明確地將去年十月多間超市遭受的網路攻擊事件，歸咎於伊朗。這項指控讓法國與伊朗之間的關係蒙上了一層陰影，也提醒了大家網路安全在現代社會的重要性。目前，事件的進展就停留在法國公開指責的階段，後續是否會有更多細節浮出水面，或是伊朗將如何回應這項指控，都還需要大家持續關注相關報導。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，法國為什麼指控伊朗？又為什麼會特別提到「超市」？",
-      "生活與未來：你覺得如果超市的系統真的被網路攻擊，會對一般民眾的生活造成什麼實際影響？",
-      "獨立思考提案：針對這類跨國的網路攻擊事件，你覺得國際社會可以怎麼做會更好？"
-    ],
-    "enTitle": "France Blames Iran for October Supermarket Cyberattack",
-    "enContent": {
-      "basic": "France recently made a serious accusation, saying that Iran was behind the cyberattacks on several supermarkets in France last October. This news was reported by Al Jazeera, and many people are paying attention to this event and the relationship between the two countries. A cyberattack is when someone uses the internet to break into computer systems to steal information or cause problems. France believes this attack was planned by a country, not just regular criminals, after their investigations. This kind of accusation can make relationships between countries difficult. For now, France has blamed Iran, and we are waiting to see what happens next or how Iran will respond.",
-      "intermediate": "The French government has recently issued a significant accusation, claiming that Iran was responsible for the cyberattacks targeting multiple supermarkets within France last October. This information, reported by Al Jazeera, highlights France's firm stance on the incident, drawing considerable international attention. Cyberattacks involve using digital means to infiltrate computer systems, aiming to steal data, disrupt operations, or create chaos. Although specific details regarding the affected supermarkets or the extent of damage are not yet public, such an attack on essential services like supermarkets could cause substantial disruption. France's intelligence investigations led them to believe this was a state-sponsored operation. This public blaming of another nation is a serious diplomatic move, potentially straining bilateral relations. As of now, Iran has not publicly responded to these accusations, leaving France's claim as the current official narrative.",
-      "advanced": "The French government has leveled a grave accusation, publicly asserting that Iran orchestrated the cyberattacks that impacted numerous supermarkets across France last October. This development, reported by Al Jazeera, underscores France's definitive attribution of responsibility for the incident, thereby commanding significant international scrutiny. A cyberattack, fundamentally, involves the surreptitious infiltration of computer systems via network technologies, with objectives ranging from data exfiltration and operational disruption to widespread destabilization. While the specific supermarkets affected and the precise nature of the damages remain undisclosed, a breach of critical infrastructure such as supermarket operational systems, including point-of-sale or inventory management, could precipitate considerable logistical and economic ramifications. Following thorough intelligence investigations, French authorities have concluded that this was not a mere criminal act but a state-sponsored cyber-operation. Such explicit blame-attribution between sovereign nations carries profound diplomatic implications, often escalating international tensions. Crucially, the current reporting does not indicate any public response or rebuttal from Iran, thus framing the narrative predominantly around France's unilateral declaration."
-    },
-    "vocabulary": [
-      {
-        "word": "Cyberattack",
-        "zh": "網路攻擊 (wǎng lù gōng jí)：一種利用網路技術入侵電腦系統，進行破壞、竊取資料或擾亂運作的行為。想像一下，有人偷偷闖入你的線上遊戲帳號搞破壞，那就是一種小型的網路攻擊！"
-      },
-      {
-        "word": "Blames",
-        "zh": "指控 (zhǐ kòng)：公開指出某人或某團體應該為某件事情負責。就像你發現餅乾不見了，然後指控是你的兄弟姐妹偷吃的，意思就是你認為他們是造成這件事的人。"
-      }
-    ],
-    "id": "r-3",
-    "type": "regional",
-    "category": "人文流行",
-    "tagClass": "tag-human",
-    "region": "歐洲",
-    "date": "2026-11-10",
-    "sourceName": "Al Jazeera",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN3R4OW9BM0JFM2JlRWtiLU9zLXpKaUhLMjBlcnJ1bnpLZy1oOVlKUnpsV2JucmJxdUc2NXdzYXZZU0JZWmE4cFlseDMtZ1FiUVVYQVB1TklzcmxRSGljQVZnclBwRV9vZWJJX2kyTjdzRUY3WnhteDFyNElTMjJoekFjc21jeWt3YThHZkVzNHdqeWI2TW5uS25CUHpySjUxcHpkdE5NUnVsZ9IBrwFBVV95cUxQMW1VcUF6VTc4alFCNTdyRV9ZajRfcnJQdFBFdVd1WFI0bVpWcF94dDBTWk04OVRvNGN0R0Y1Mk5YR25NYXFkWkRVaFNqTk5KYTk5SFFveU1ZbVpjY1ZER0xrR0xlNlRaRW5XZU1uRHdMZG1fQlMzSUN1d3ZYd0ViNFUxb3g1YktMWkZCaXM3Ujh6bnR5UHZIelZSZU1fR1NDanpKMjVIYlNZTV9lREJ3?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "「曼德拉的政黨」怎麼了？南非執政黨民心漸失，選民不再買單",
-    "zhSummary": "南非的「非洲民族議會」（ANC）政黨，過去由曼德拉領導並成功推翻種族隔離，長期執政。但近年來因貪腐、失業率高、服務不佳等問題，逐漸失去民眾支持，這次選舉很可能首次無法取得過半席次，南非政壇將面臨重大轉變。",
-    "zhContent": "<p>南非有個很特別的政黨，叫做「非洲民族議會」（ANC）。它可不是一般的政黨喔，以前是由大家都很熟悉的曼德拉先生帶領，成功結束了南非嚴重的種族隔離政策，讓所有人都獲得平等。因為這個偉大的成就，ANC長期以來在南非政壇一直非常強大，幾乎每次選舉都能贏。但最近幾年的狀況很不一樣了，這次選舉結果顯示，越來越多南非的民眾選擇不再把票投給他們。</p><p>到底是什麼原因讓這個曾經英雄般的政黨，突然間不再受到民眾的青睞呢？根據報導，南非民眾對於ANC執政期間的表現感到非常失望。其中最常見的抱怨就是「貪污腐敗」的問題層出不窮，許多政府官員被指控涉及不法行為。另外，國家的「失業率」居高不下，很多年輕人畢業後找不到工作，生活越來越困難。還有，貧富差距越來越大，社會上的不公平感也越來越重。更讓人生氣的是，連最基本的水電、醫療、教育等公共服務，都常常出現問題，讓民眾的生活品質大受影響。</p><p>許多觀察家認為，ANC從一個為了國家自由奮鬥的「解放運動」，轉變成為一個需要治理國家的「執政黨」後，似乎迷失了方向。過去，他們的目標很明確，就是推翻種族隔離。但當這個目標達成後，他們似乎沒有找到新的明確方向，導致黨內開始出現各種派系鬥爭，為了搶奪權力而互相內耗。這也使得他們越來越脫離基層民眾的真實生活，無法有效解決人民最關心的民生問題，慢慢失去了曾經緊密的連結和信任。</p><p>這次的選舉結果對南非政壇帶來了巨大的衝擊。非洲民族議會（ANC）很可能第一次無法單獨取得國會的絕對多數席次。這代表他們必須要和其他的小黨合作，組成一個「聯合政府」才能繼續執政。這對南非來說是一個前所未有的局面，意味著南非的政治版圖將會重新洗牌，未來的政策走向和國家發展，都可能會有很大的變化。這個事件也標誌著南非一個時代的結束，新的政治合作模式即將展開。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "How Mandela’s ANC Lost Its Way and Voters Deserted It in South Africa",
-    "enContent": {
-      "basic": "South Africa's ANC party, once led by Nelson Mandela, is losing support. People are unhappy about corruption and unemployment. Now, the ANC might not win most of the votes, meaning they'll have to work with other parties to run the country.",
-      "intermediate": "The African National Congress (ANC) in South Africa, historically championed by Nelson Mandela for ending apartheid, is facing a significant decline in voter support. Issues like widespread corruption, high unemployment, and failing public services have led to public disillusionment. This election could see the ANC lose its parliamentary majority for the first time, necessitating a coalition government and marking a new era in South African politics.",
-      "advanced": "The once-dominant African National Congress (ANC), Nelson Mandela's liberation movement in South Africa, is experiencing a profound electoral crisis, with voters deserting the party. Decades of governance have been marred by allegations of endemic corruption, persistent high unemployment, profound economic inequality, and the deteriorating quality of essential public services. Analysts suggest the ANC has struggled to transition from a revolutionary movement to an effective governing party, losing touch with its base. This election is poised to strip the ANC of its absolute parliamentary majority, forcing it into unprecedented coalition negotiations and signaling a fundamental realignment of South African political power."
-    },
-    "vocabulary": [
-      {
-        "word": "Apartheid",
-        "zh": "種族隔離：指以前南非政府實行的一種制度，規定不同膚色的人（特別是黑人與白人）必須分開生活，導致黑人受到很多不公平的對待。曼德拉和ANC就是要推翻這個制度。"
-      },
-      {
-        "word": "Coalition",
-        "zh": "聯合政府：當一個政黨在選舉中沒有拿到足夠多的選票，無法自己一個人來管理國家時，他們會和一個或多個其他的小政黨合作，一起組成政府來治理國家，這就叫做聯合政府。"
-      }
-    ],
-    "id": "r-4",
-    "type": "regional",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "非洲",
-    "date": "2026-11-10",
-    "sourceName": "AP News",
-    "sourceLink": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdzhOWlpYU2hGbW9kUjJCMVZERHd4QnQzdWMzZkFxNGRDeGlMMFoyOTdSYnUzbjFWNmI4R3ZNVHFCMWlnM2lRUjF5NTFWMm94T2s1ekdlS2lrSEVVTERvd1dNcGFOSWdsSFJCQU1xQzJCM1BVWTlOcF9FLUR4bVd1ejIyYmJFeGZubC1yQWFZUlAyblBPclAwbDdNQzAySk4yb0l1RTVXdw?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "沙烏地阿拉伯攔截攻擊飛彈：首都利雅德上空傳出戰況",
-    "zhSummary": "胡塞組織攻擊沙烏地阿拉伯的輸油管後，沙烏地軍方成功在首都利雅德上空攔截多枚飛彈。",
-    "zhContent": "<p>最近，沙烏地阿拉伯的首都利雅德經歷了一場緊張的夜晚。就在一個名為「胡塞」的組織攻擊了沙烏地境內的石油輸送管之後，沙烏地阿拉伯的軍方立刻動員起來。他們成功地在城市上空攔截了好幾枚來襲的飛彈，讓大家的心都提到了嗓子眼。這場行動凸顯了該地區持續的緊張情勢。</p><p>根據外國媒體報導，這次事件發生在胡塞組織聲稱對沙烏地阿拉伯東部的兩座主要輸油管設施發動無人機攻擊之後。這兩座輸油管負責將石油從東部地區輸送到紅海港口。幾個小時後，利雅德的居民聽到了爆炸聲，隨後沙烏地國營媒體便發布消息，證實軍方已經成功攔截了向首都發射的彈道飛彈。當時，飛彈的碎片散落在城市的幾個區域。</p><p>這次襲擊並非單一事件。胡塞組織是葉門的一個反政府武裝團體，他們長期以來一直在與沙烏地阿拉伯為首的聯軍作戰。沙烏地阿拉伯介入葉門內戰，支持葉門的合法政府，而胡塞組織則被伊朗支持。因此，胡塞組織經常向沙烏地阿拉伯境內發射飛彈或無人機，作為他們對沙烏地聯軍行動的回應，目標常常是軍事基地、機場或重要的基礎設施。</p><p>沙烏地阿拉伯國防部對外宣布，這次攔截行動完全成功，沒有造成人員傷亡或重大財產損失。他們也強調，將會繼續採取所有必要措施，保護沙烏地阿拉伯的領土和人民安全。這次事件讓大家再次看到中東地區複雜的衝突狀況，以及各方勢力之間持續的對抗。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Saudi Arabia Intercepts Missiles Over Riyadh Following Houthi Pipeline Attack",
-    "enContent": {
-      "basic": "Saudi Arabia successfully shot down missiles aimed at its capital, Riyadh, shortly after Houthi rebels attacked a major oil pipeline. The Saudi military confirmed the interceptions, stating that missile fragments fell in different parts of the city. This event highlights the ongoing conflict between Saudi Arabia and the Houthi group in Yemen. The Houthis claimed responsibility for the drone attacks on two oil pumping stations, which transport crude oil from the east to a Red Sea port. Saudi officials reported no significant damage or casualties from the missile interceptions, assuring that measures are in place to protect the country.",
-      "intermediate": "The capital city of Saudi Arabia, Riyadh, experienced heightened tensions recently as its air defense systems intercepted multiple missiles fired towards the metropolis. This defensive action occurred in the aftermath of drone attacks claimed by Yemen's Houthi rebels on two critical oil pumping stations in eastern Saudi Arabia. These stations are vital for transferring crude oil across the kingdom to its western ports. According to Al Jazeera, the interceptions took place hours after the pipeline attacks, with residents reporting explosions and debris. Saudi authorities confirmed the successful neutralization of the incoming ballistic missiles, emphasizing the ongoing efforts to safeguard national security amidst regional conflicts. The Houthi group frequently targets Saudi infrastructure in retaliation for the Saudi-led coalition's involvement in the Yemeni civil war.",
-      "advanced": "Riyadh, the capital of Saudi Arabia, found itself under a ballistic missile threat that was swiftly neutralized by the Kingdom's defense forces. The interceptions, confirmed by Saudi state media, transpired in the wake of a drone assault on two key oil pumping stations located in the eastern region, an attack for which Yemen's Houthi rebels claimed responsibility. These stations are integral to the trans-peninsular crude oil pipeline network, facilitating oil transport to Red Sea terminals. The incident underscores the persistent and volatile nature of the conflict between the Saudi-led coalition and the Iran-backed Houthi movement in Yemen. While Saudi officials reported no substantial damage or casualties from the missile fragments, the events serve as a stark reminder of the broader geopolitical complexities and security challenges confronting the region."
-    },
-    "vocabulary": [
-      {
-        "word": "Missile",
-        "zh": "飛彈 (一種會自己飛向目標，然後爆炸的武器，通常用來攻擊敵人或重要設施。)"
-      },
-      {
-        "word": "Pipeline",
-        "zh": "輸油管 (用來運送石油、天然氣或其他液體的大管子，通常埋在地下或鋪設在地面上，連接生產地和消費地。)"
-      }
-    ],
-    "id": "r-5",
-    "type": "regional",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "中東與中亞",
-    "date": "2026-11-10",
-    "sourceName": "Al Jazeera",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaGxFOUdxQ2o5dlYtdVRVY242bW5XLW4wQlhsWk92c3QxM1RneTJqTENuYkFza01ORTRrMTNaT0tqZTFIcHVkc2ZkVGxnWXJXX01lSkpXWkNvbFExSFo4cjZwQ21CQXU2bGU1YWRzOF9uRjBkc1I3TFZxU2lGSk4zeThZZVdtRWpKNU5PRzJUTFdPXzFscExmSDBiYlRLLUFBZkh2RkxPMWJoWEljcnZNY1JYUUxMUGFF0gG-AUFVX3lxTE91Tml0Z0VtT3U5OXlDQzBWTGp2WHdKb0dZVzBoU05aOEh1eXhYQXZZYVVNNUQyUlhicy14dm1KR3JkUWh0aHZNa3hOdENYZTdOd2JmbHluRmM0M2NJSHllNzF0Um1qUElNc0h2Rm83Q2RHaXhpMW1WdWhRYWxCZDRWVlRhOUVvZ1pUNlFPend1Mk5DMUZQX0dNOVhmWnUxeEhEblVqOG0ySFNCV0hxeTcxblMyeWtaQTBHSTBSUHc?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "讀懂身體說明書！羅氏推出AXELIOS 1，讓基因檢測更普及",
-    "zhSummary": "全球大藥廠羅氏最近將他們最新、最厲害的基因檢測平台AXELIOS 1，推廣到亞太地區的更多國家。這項技術能幫助醫生和研究人員更快、更準確地「讀懂」我們的基因密碼，未來可能對疾病診斷和治療有很大的幫助喔！",
-    "zhContent": "<p>「羅氏」這名字大家可能不陌生，它是全球數一數二的醫藥公司，常常在研發各種新藥和醫療科技。最近，他們有個大動作：把一套名叫「AXELIOS 1 基因定序平台」的最新儀器，擴大引進到亞洲和太平洋地區的更多國家。這套設備聽起來很高科技，其實簡單來說，它就像是一台超級厲害的掃描器，可以讀取我們身體裡最重要的「說明書」——也就是DNA（基因）。想像一下，它能把我們身體的基因密碼一字一句地解讀出來，讓科學家和醫生能更了解生命的奧秘。</p><p>為什麼這台AXELIOS 1平台這麼重要呢？因為它代表了基因檢測技術的最新進展。過去，讀取這麼大量的基因資料可能需要很多時間和複雜的步驟，但羅氏這款新平台據說能讓整個過程更快、更精確。對醫生來說，這意味著他們或許能更快找到病人生病的真正原因，特別是一些跟基因有關的疾病；對科學家來說，則能更深入地研究基因如何影響我們的健康，甚至發展出更個人化的治療方法，也就是根據每個人的基因特點來設計專屬的藥物或治療計畫。</p><p>羅氏這次之所以選在亞太地區大力推廣AXELIOS 1，也是看中了這裡龐大的醫療需求和發展潛力。他們希望透過這項技術，能幫助亞太地區的醫院和研究機構，提升在基因醫學領域的實力。羅氏公司表示，他們一直致力於將最先進的醫療創新帶給世界各地的患者，而AXELIOS 1的擴大導入，就是這項承諾的具體行動，目標是讓更多人能受惠於精準醫療的進步。</p><p>目前，這套AXELIOS 1基因定序平台正在亞太各地陸續投入使用中。可以預見，未來幾年內，它將在該地區的醫療研究和臨床診斷上扮演重要角色。這項發展的最終目的，是希望讓基因科技不再只是實驗室裡的專業術語，而是能真正走入我們的生活，幫助醫生更好地照顧我們，並為許多難纏的疾病找到新的解決方案。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Roche Rolls Out AXELIOS 1 Sequencing Platform in Asia Pacific to Boost Genetic Testing",
-    "enContent": {
-      "basic": "...",
-      "intermediate": "...",
-      "advanced": "..."
-    },
-    "vocabulary": [
-      {
-        "word": "Sequencing",
-        "zh": "基因定序 (jī yīn dìng xù) - 就像讀取一本超級大的說明書，把生物體內DNA（脫氧核醣核酸）上所有遺傳訊息的排列順序，一個字一個字地找出來、讀懂。這能幫助科學家和醫生了解為什麼我們會生病，或是找到治療疾病的方法。"
-      },
-      {
-        "word": "Platform",
-        "zh": "平台 (píng tái) - 在這裡指的是一套完整的工具或系統。就像一個可以讓你做很多事情的「基地」或「工作站」，它裡面可能包含儀器、軟體和各種相關技術，讓研究人員可以進行基因檢測等複雜的工作。"
-      }
-    ],
-    "id": "r-6",
-    "type": "regional",
-    "category": "科技探索",
-    "tagClass": "tag-tech",
-    "region": "東北亞",
-    "date": "2026-11-10",
-    "sourceName": "BioPharma APAC",
-    "sourceLink": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUGF4RXVhUmhVTHVEVlRvQWo2c010bkpwNUVFZm1LR1JTUnVQaU9tS2RTSnBCT3gtU0ktQ0ZtM25RdVBhVzlYU0lxUTZmb3pnOFY3UkRxWXhfM0FudklsVVNhYTBjd0tybF8wWFJNSHBaUU5Na3hjMjcyYV9kUzd3bmpENDk1eGp2dGEwMXR1c0N4OFdWRFhsTFNoMVJIdWlXbnJRLTlpTUt1SFJWTFZVaw?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "Nvidia捲入「晶片間諜」疑雲：全球科技戰的最新戰場？",
-    "zhSummary": "關於AI晶片巨頭Nvidia最近被捲入一場國際調查，一名來自中國的人被懷疑是間諜，試圖竊取Nvidia的尖端科技，引發外界對國家安全與科技競爭的廣泛關注。",
-    "zhContent": "<p>最近，全球科技界有個消息很熱門，它跟一家超級厲害的公司Nvidia有關。Nvidia專門做那種非常先進的晶片，很多我們手機或電腦裡超強的功能都靠它。現在，這家公司捲入了一場關於國家安全的大調查，因為有人懷疑，有一位來自中國的人可能試圖竊取他們的重要技術秘密。這聽起來就像電影情節一樣，讓人很好奇到底發生了什麼事。</p><p>這項調查的焦點，指向了一位被懷疑是「中國間諜」的人。據報導，這個人被認為和中國政府有關係，涉嫌利用一些不尋常的方式，試圖取得Nvidia在AI（人工智慧）晶片方面的領先技術。這些晶片在現代科技中非常關鍵，許多國家都爭相發展，它們不僅影響我們的日常生活，更關係到國家未來在科技競爭中的地位。所以，這樣的指控當然會引起很大的關注。</p><p>為什麼會出現這種情況呢？其實，在國際上，各國為了保護自己的科技優勢，對於技術外流都非常警惕。特別是像Nvidia這種掌握尖端技術的龍頭企業，他們的研發成果是國家的寶貴資產。這起事件被外國媒體報導，顯示美國政府和情報單位正在密切關注，是否有外國勢力透過個人，來獲取敏感的科技情報。這不只是一般的公司機密，而是上升到國家層面的安全疑慮。</p><p>目前，這項調查還在進行中，相關單位正在努力釐清所有的細節和真相。據了解，這起事件的調查非常複雜，需要仔細蒐集證據。究竟這位被懷疑的人是否真的涉及間諜活動，以及Nvidia的技術是否有受到影響，這些都還在官方的調查釐清中，我們只能等待進一步的消息。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Nvidia Caught in \"Chip Spy\" Suspicions: A New Front in the Global Tech War?",
-    "enContent": {
-      "basic": "...",
-      "intermediate": "...",
-      "advanced": "..."
-    },
-    "vocabulary": [
-      {
-        "word": "Investigation",
-        "zh": "調查：警察或其他機構仔細檢查某件事，找出真相或解決問題的過程。就像偵探在找線索一樣。"
-      },
-      {
-        "word": "Suspected",
-        "zh": "懷疑的：指一個人被認為可能做過某事，但還沒有被證明。就像你覺得某個同學可能偷吃了餅乾，但還沒抓到他。"
-      }
-    ],
-    "id": "r-7",
-    "type": "regional",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "東南亞",
-    "date": "2026-11-10",
-    "sourceName": "BBC",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52OGpJNmYtdGQtbGM4WURFTlZpYXNhR0Q4VURPZnlJTjhTMVdpcTFjMnVIRE9XN1E1WTRqcmJtVGh4VkE0Y1ZWMGlxUTRLeDBPMDZmdzk0b2g?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "美國與太平洋島國將聯手主辦 2030 年橄欖球世界盃！",
-    "zhSummary": "這則新聞宣布了 2030 年橄欖球聯賽世界盃的主辦國，確定由美國和太平洋島國共同承辦這項重要的國際賽事。",
-    "zhContent": "<p>全球運動迷注意啦！一項重要的消息最近公布，那就是 2030 年的「橄欖球聯賽世界盃」（Rugby League World Cup，簡稱 RLWC）主辦權，將由美國和太平洋島國聯手承辦。這表示在幾年後，全球頂尖的橄欖球隊伍將會在這兩個區域展開激烈的對決，對於熱愛這項運動的青少年來說，無疑是個令人期待的消息。</p><p>這個決定是由國際橄欖球聯盟（International Rugby League, IRL）做出的。他們表示，美國和太平洋島國的聯合申辦方案，在多個方面都表現出色。這不僅能將橄欖球這項運動推廣到新的市場，特別是像美國這樣潛力巨大的國家，同時也能鞏固它在太平洋島國的傳統強項地位。太平洋島國如斐濟、薩摩亞、東加等，橄欖球運動非常盛行，擁有一大批熱情的球迷和優秀的球員，他們的加入讓這場世界盃更添精彩。</p><p>據了解，這次的世界盃將會採用一種創新的模式，讓比賽同時在兩個地理位置相距較遠的區域舉行。這對於賽事的籌備和物流來說，會是一個不小的挑戰，但也代表了國際橄欖球聯盟希望透過這種方式，擴大橄欖球運動的全球影響力。他們相信，藉由結合美國的市場規模和太平洋島國的運動熱情，可以為 2030 年的世界盃帶來獨特的體驗，吸引更多年輕人關注這項運動。</p><p>國際橄欖球聯盟已經正式宣布了這項主辦權決定，並預計將在未來幾年內，與美國和太平洋島國的相關單位緊密合作，開始籌備各項賽事細節，包括場地選擇、賽程安排以及相關的基礎設施建置。這項決議標誌著 2030 年橄欖球聯賽世界盃的籌備工作正式展開，全球橄欖球界也將密切關注後續的進展，期待一場精彩的體育盛事。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，2030 年橄欖球聯賽世界盃將在哪些地方舉辦？國際橄欖球聯盟為什麼會做出這樣的決定？",
-      "生活與未來：你覺得這個改變會對相關國家（美國、太平洋島國）的人，特別是熱愛運動的青少年，造成什麼實際影響？",
-      "獨立思考提案：針對這次世界盃將在兩個相距較遠的區域同時舉辦的創新模式，你覺得會遇到哪些挑戰？又有哪些是機會？"
-    ],
-    "enTitle": "US and Pacific Islands to Co-host 2030 Rugby League World Cup",
-    "enContent": {
-      "basic": "The United States and the Pacific Islands have been selected to jointly host the 2030 Rugby League World Cup. This decision was announced by the International Rugby League (IRL).",
-      "intermediate": "The International Rugby League (IRL) has awarded the hosting rights for the 2030 Rugby League World Cup to a joint bid from the United States and the Pacific Islands. This move aims to expand the sport into new markets like the US while strengthening its presence in traditional rugby strongholds in the Pacific.",
-      "advanced": "The International Rugby League (IRL) has formally announced the United States and the Pacific Islands as the joint hosts for the 2030 Rugby League World Cup. This strategic decision seeks to significantly broaden the sport's global reach, leveraging the substantial market potential of the US alongside the fervent passion and established talent bases within Pacific Island nations, promising a unique and expansive tournament format."
-    },
-    "vocabulary": [
-      {
-        "word": "Rugby League World Cup",
-        "zh": "橄欖球聯賽世界盃：這是世界橄欖球聯賽這項運動最高規格的國際比賽，每幾年舉辦一次，來自世界各地的國家隊會互相競爭，爭奪冠軍。"
-      },
-      {
-        "word": "Co-host",
-        "zh": "共同主辦：指兩個或更多的國家或地方，一起負責舉辦一個大型活動或比賽。就像美國和太平洋島國這次要一起舉辦世界盃一樣。"
-      }
-    ],
-    "id": "r-8",
-    "type": "regional",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "大洋洲",
-    "date": "2026-11-10",
     "sourceName": "Taipei Times",
     "sourceLink": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyUGc5TDRDa2VtNTRrY2xlTHZMMHNYcXdMbVFSOE1CUUZuSFhwZnRQWnhqS1NBbVZlcVhvMk5yUFhQRnI0amFzaVdVc1gxTGVDeUNPV1ZYbDZDWGs3S0pYelU3Zm5kY0R1NjVtM28zdlNVOXRKUHFwTg?oc=5",
     "isFeatured": false
