@@ -1,5 +1,426 @@
 [
   {
+    "zhTitle": "國內資安事件連環爆 金管會十月起累積收到六十一件通報",
+    "zhSummary": "金管會公布國內近期資安通報數據，自十月開始到現在，已經收到六十一件相關通報，顯示資訊安全事件的影響範圍正在擴大。",
+    "zhContent": "<p>國內的資訊安全狀況近期受到高度關注，金融監督管理委員會在統計資料中指出，國內的資安風暴目前呈現持續擴大的趨勢。根據官方的統計數據顯示，光是從十月開始計算到目前的這段期間內，金管會已經總共接收到六十一件來自各單位的資安通報案件，數量相當受到外界矚目。</p><p>這波接連不斷的資安事件包含了各種不同規模與型態的網路攻擊與系統異常。在收到通報之後，相關單位的技術人員與主管機關隨即介入了解狀況，並要求發生問題的機構必須按照規定進行系統檢修、漏洞修補以及相關的資料保護措施，以防範狀況進一步惡化。</p><p>針對這六十一件通報案件，金管會與相關的資安防護團隊正在逐一進行調查與分析，試圖釐清這些資安事件背後的原因，包含攻擊的來源、入侵的手法以及受影響的確切資料範圍。各個被通報的單位也必須提交詳細的檢討報告與後續的改善計畫，向主管機關說明應變的處理進度。</p><p>隨著這六十一件通報案的累積與處理進行，金管會目前仍在持續監控國內整體的資安動態，並將各案件的調查結果與處理進度依照相關法規進行後續的列管與追蹤，確保各單位的網路系統與資料安全符合標準。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，金管會統計的通報數量代表了什麼樣的實際狀況？",
+      "生活與未來：當大量資安通報出現時，相關單位通常會採取哪些初步的應變措施？",
+      "獨立思考提案：針對網路與系統安全的維護，你認為機構平時應該做好哪些準備？"
+    ],
+    "enTitle": "Taiwan FSC Receives 61 Cybersecurity Incident Reports Since October",
+    "enContent": {
+      "basic": "The Financial Supervisory Commission in Taiwan received 61 cybersecurity reports since October.",
+      "intermediate": "As the cybersecurity storm expands in Taiwan, authorities have processed over sixty incident reports from various organizations.",
+      "advanced": "Amid an escalating wave of cyber threats, the regulatory body has documented a significant surge in reported security breaches since the beginning of October."
+    },
+    "vocabulary": [
+      {
+        "word": "Cybersecurity",
+        "zh": "資訊安全。指保護電腦、網路、程式和資料不受數位攻擊或未授權存取的技術與做法。"
+      },
+      {
+        "word": "Report",
+        "zh": "通報或報告。在這裡指各單位將發生的資安事件正式呈報給主管機關的記錄。"
+      }
+    ],
+    "id": "t-1",
+    "type": "thematic",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "全球",
+    "date": "2026-12-22",
+    "sourceName": "公視新聞",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hOW03dEEzc0JKRDdTQzJvbHNCQzMtWi1wMFVtNXVCMTFXbjlrYzRna2VaWmg5T2xnUnV3dTJPQWgyRVZZNExYZU9CTktrenc?oc=5",
+    "isFeatured": true
+  },
+  {
+    "zhTitle": "埃及傳奇歌手穆罕默德穆尼爾辭世 享壽七十二歲",
+    "zhSummary": "將埃及努比亞文化帶上主流舞台的知名歌手穆罕默德穆尼爾逝世，享壽七十二歲，各界紛紛表達哀悼。",
+    "zhContent": "<p>埃及著名歌手穆罕默德穆尼爾於近日逝世，享壽七十二歲。路透社報導指出，這位在阿拉伯世界享有盛譽的音樂人，長期以來致力於將埃及南部的努比亞文化推向全國甚至國際舞台，其音樂風格融合傳統與現代，深受跨世代聽眾的喜愛。</p><p>穆尼爾在音樂生涯中發行了多張廣受歡迎的專輯，並以充滿特色的嗓音與融合爵士、雷鬼及傳統努比亞旋律的曲風聞名。他在舞台上的表演充滿活力，不僅在埃及本土累積了龐大的粉絲群體，也在國際樂壇上占有一席之地，被視為推廣埃及多元文化的關鍵人物。</p><p>在其過世的消息傳出後，埃及文化部以及許多音樂界同行紛紛公開發表哀悼聲明，肯定他對國家音樂發展的重大貢獻。許多歌迷也聚集在開羅的街頭或透過社群平台，分享他生前的經典歌曲，紀念這位陪伴許多人成長的音樂巨星。</p><p>目前相關喪禮與追思活動的細節正由其家屬與官方機構共同籌辦中。這位歌手的離去象徵著埃及一個音樂時代的結束，但其留下的作品與文化影響力仍將持續流傳在樂壇之中。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中提到的歌手是如何影響他所屬的文化？",
+      "生活與未來：你覺得跨文化的音樂交流對於不同族群的理解有什麼幫助？",
+      "獨立思考提案：如果你是音樂記者，你會如何向不認識這位歌手的人介紹他的成就？"
+    ],
+    "enTitle": "Egyptian singer Mohamed Mounir, who brought Nubian culture to centre stage, dies at 72",
+    "enContent": {
+      "basic": "Egyptian singer Mohamed Mounir has died at the age of 72. He was famous for bringing Nubian culture to the main stage.",
+      "intermediate": "The legendary Egyptian artist Mohamed Mounir, known for his unique blend of traditional and modern music styles, passed away at 72, leaving a lasting legacy in the music industry.",
+      "advanced": "Tributes poured in following the death of Mohamed Mounir at 72, a pioneering Egyptian vocalist celebrated for championing Nubian heritage and integrating diverse musical elements into mainstream Arabic pop."
+    },
+    "vocabulary": [
+      {
+        "word": "culture",
+        "zh": "文化。指一個社群或民族的生活方式、藝術、習俗與信仰。"
+      },
+      {
+        "word": "legacy",
+        "zh": "遺產或留下的影響。通常指某人在過世後，其生前所作所為對後世產生的長久影響。"
+      }
+    ],
+    "id": "t-3",
+    "type": "thematic",
+    "category": "人文流行",
+    "tagClass": "tag-human",
+    "region": "全球",
+    "date": "2026-12-22",
+    "sourceName": "Reuters",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdW55ZkNYQ1Y4TlJRbjJEb1pwdmR4RnlPQ0QzelE2NTZZN25UVUdEYzltMjA4dzhHeHNfbWxwWFQtSUVhNUQwZThReTlFa0V2N1RiamNqU1FTeGw5QjVINjdjd0ZUTnM1MzhheFlhWUNXTGVxaVlzcElXMWxPdjZaV2hNWjlpNUxzQ3E3aFQ3U3NSTC1aaE1UOGpPbFZvUGtLRGthVnktNHdSLWZHVTlpNi0zR3dMUE9pa3ZKcklKeTZkZXNrUTZYdw?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "美國眾議院通過新法案，進一步收緊對中國的人工智慧晶片出口",
+    "zhSummary": "美國眾議院針對人工智慧晶片出口中國的問題採取行動，投票通過了一項旨在收緊限制的新法案，事件背景牽涉到輝達晶片相關的爭議。",
+    "zhContent": "<p>美國眾議院最近針對高科技產品的出口管制做出新決定，正式投票通過了一項旨在收緊人工智慧晶片出口到中國的法案。這項法案的出現，是在相關晶片大廠輝達捲入某些爭議之後，引發了美國國會議員的高度關注，因而促成了這次的立法行動。</p><p>根據外媒報導的內容，這項法案的主要目的在於堵住現行出口管制的漏洞。過去雖然已經有一些針對高效能運算晶片的出口限制，但議員們認為現行的規定還不夠嚴格，無法完全防止敏感技術流向特定的海外市場，因此透過這次的眾議院投票，試圖建立更為嚴密的審查與禁止機制。</p><p>在投票過程中，這項法案獲得了跨黨派的關注與討論。支持這項法案的議員主張，人工智慧晶片屬於關鍵的戰略資源，必須在出口政策上採取更強硬的態度。另一方面，相關企業與產業界則持續評估這些更嚴格的規定，對於全球供應鏈以及晶片銷售會帶來什麼樣的具體改變。</p><p>隨著眾議院的投票通過，這項法案接下來將會送交參議院進行審議。如果參議院也順利通過並經由總統簽署，就會正式成為美國的聯邦法律，屆時所有涉及人工智慧晶片的出口廠商都必須嚴格遵守這項新的限制規定。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中提到的眾議院投票，主要目的是為了限制什麼東西的流向？",
+      "生活與未來：你覺得科技產品的出口管制，對於全球的科技公司會產生什麼樣的實際影響？",
+      "獨立思考提案：針對國家安全與商業貿易之間的平衡，你認為政府應該採取什麼樣的做法？"
+    ],
+    "enTitle": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+    "enContent": {
+      "basic": "The US House voted to make rules for selling AI chips to China stricter.",
+      "intermediate": "Amid a scandal involving Nvidia, the US House passed a bill to tighten the export of artificial intelligence chips to China.",
+      "advanced": "Following recent controversies involving Nvidia, the United States House of Representatives has voted in favor of legislation designed to further restrict the export of artificial intelligence microchips to China."
+    },
+    "vocabulary": [
+      {
+        "word": "Export",
+        "zh": "出口。指把本國的商品或技術賣到其他國家去的商業行為。"
+      },
+      {
+        "word": "Legislation",
+        "zh": "立法。指國會議員起草、討論並投票通過法律的過程。"
+      }
+    ],
+    "id": "t-4",
+    "type": "thematic",
+    "category": "科技探索",
+    "tagClass": "tag-tech",
+    "region": "全球",
+    "date": "2026-12-22",
+    "sourceName": "Al Jazeera",
+    "sourceLink": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTdQNVFpM0dRaEE1WmZHNkt1cTN4V1R6ZFhLdWk2Y3NnVmN0V3hSdUkxS2FsXzFLY2V5V0pjN3N5anNONjI1dzgtaENUcFhuWmtFVXozd1JiRkRtVUwyUnFwbFExZ1Q0eC1LNUh3cWhmd3ZyY1VHaFJWQ0VrOEZnQVE1MlJTV0p2R2dzTEVUTjN2UFlVWjAyUFdreU8wR19zVzdGWXZXSGJvLWI3TFJfTDF30gG3AUFVX3lxTE9OdFhENy0yT3YzUHB6MmR3MzZmOE1fR243VGJxUVdNWHpWakNCOUlldTNmcVhNOUJmX2xObFNoNHZHQWxzSXV5UGh1ZUg3U2I2dmh5VXZDU2l3UkhJWGZKSUU0WVFKSkpuRHdkRVQzSTZXbnJnWXZnR3E1WnJLRk5FUkxPWWlOZnBOVFdsODdzbmtjT0xpVVNFdXpXWk45M0ZfMWtNYjhFZXpHX2JaUXRpemtQdFhfVQ?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "快樂時光為什麼總是過得特別快？科學家找到答案了",
+    "zhSummary": "BBC Science Focus Magazine 報導了一項最新科學研究，揭示了為什麼人類在感到快樂時會覺得時間過得特別快，而原因並非過去大家所想像的那樣。",
+    "zhContent": "<p>你一定有過這樣的經驗：當你在打電動、和朋友聊天或是做自己喜歡的事情時，手錶上的指針彷彿轉得特別快，回過神來已經過了幾個小時。BBC Science Focus Magazine 最近報導了一項關於人類時間感知的科學研究，專門探討為什麼人們在玩樂時會產生時間飛逝的錯覺。過去很多人以為，這是因為大腦在專注於愉快的活動時，忙著處理各種刺激，導致我們失去了對時間流逝的追蹤能力。</p><p>不過，來自英國與其他地區的研究團隊透過實驗發現，實際情況和大家原本想像的不太一樣。研究人員找來了一群受試者，安排他們進行不同程度的趣味任務，並在過程中記錄他們對時間長短的估算。實驗結果顯示，人們在經歷好玩的事情時，主觀感受上的時間縮短，並不是因為大腦被動地漏掉了時間的訊息，而是大腦的主動注意力分配機制產生了變化。</p><p>科學家進一步分析數據後指出，當人類的全副心力都投入在眼前高度吸引人的事物上時，大腦會優先處理這些快樂的體驗，進而壓縮了負責計時的神經資源。這意味著，並非時間真的變快了，而是大腦在不知不覺中，減少了分配給「記錄時間」的容量。當你不再分心去注意滴答作響的時鐘，大腦內部的時鐘運作頻率就會受到主觀情緒的影響而放慢。</p><p>這項研究目前已經正式發表在相關的科學期刊上。研究人員表示，這個發現有助於科學界更進一步理解人類的大腦如何處理主觀經驗與客觀時間之間的關係，並且為未來研究知覺心理學提供了新的方向與數據支持。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，科學家是透過什麼方式來研究人類對時間的感知？",
+      "生活與未來：你覺得大腦主動分配注意力的方式，還會影響我們日常生活中的哪些行為？",
+      "獨立思考提案：如果可以利用這個研究發現，你認為能應用在生活中的哪些地方？"
+    ],
+    "enTitle": "Time really does fly when you’re having fun, experts find – but not for the reason you think",
+    "enContent": {
+      "basic": "Scientists found out why time flies when you are having fun. It is not because you forget the time. It is because your brain focuses on the fun thing.",
+      "intermediate": "A recent report by BBC Science Focus Magazine explains that time passing quickly during enjoyable activities is linked to how the brain allocates its attention, rather than just being a passive loss of time tracking.",
+      "advanced": "Researchers have discovered the underlying neurological mechanisms behind the common phenomenon that time seems to accelerate during pleasurable experiences, revealing that active attention distribution plays a primary role in subjective time perception."
+    },
+    "vocabulary": [
+      {
+        "word": "perception",
+        "zh": "感知、看法。指人類透過感官接收資訊並在大腦中形成解讀的過程。"
+      },
+      {
+        "word": "experiment",
+        "zh": "實驗。科學家為了驗證某個假設而進行的科學測試與觀察活動。"
+      }
+    ],
+    "id": "t-5",
+    "type": "thematic",
+    "category": "趣味溫馨",
+    "tagClass": "tag-fun",
+    "region": "全球",
+    "date": "2026-12-22",
+    "sourceName": "BBC Science Focus Magazine",
+    "sourceLink": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wN2tjQ1RQZzZjYXBNNjJfUjh2VURMZWlQTzRCYzJ3VTRjR3VnT0djbWMyYzB4RkNlcmJuX1R5V2xTSEZxX05mZDdLN25OYTg5b1JoRWNoaXQ3VjI1aVhrTktjMlQteEY3Ym5EaWtNX19aOG8?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "衛報記者年度大挑戰：你能打敗專業新聞工作者嗎？",
+    "zhSummary": "英國知名媒體《衛報》舉辦了年度新聞問答挑戰賽，邀請大眾來測試自己對過去一年政治時事的了解程度，看看一般讀者是否能贏過每天追蹤新聞的專業記者。",
+    "zhContent": "<p>英國媒體《衛報》最近推出了一項名為年度問答的特別活動，這是一個針對過去一年國內外政治局勢與重大事件的測驗。這個測驗的設計初衷，是為了檢視大眾對於過去十二個月裡發生在政壇上的各種變化、選舉結果以及重大政策的熟悉程度。主辦單位整理了整年度最具代表性的新聞事件，製作成一系列具有挑戰性的題目，並將測驗發布在網站上供所有讀者挑戰。</p><p>這項測驗的題目範圍相當廣泛，涵蓋了英國本土的國會動態、主要政黨的政策轉變，以及國際間的重要地緣政治事件。從各國領袖的公開談話、選舉投票的得票率，到影響深遠的法案通過與否，都成為測驗中的考題。這些題目並非單純考記性，很多細節需要平時有在關注新聞脈絡才能答得出來，因此難度有一定的水準，考驗著參與者對政治新聞的敏銳度。</p><p>有趣的是，《衛報》的政治線記者們也親自參與了這個年度測驗，並公開了他們的答題分數。這些記者每天的工作就是追蹤政壇的最新消息、採訪政治人物並分析政策，照理說應該對這些事件瞭如指掌。然而，測驗結果出來後，外界得以將一般讀者的得分與專業記者的表現進行對比，看看長期投入新聞工作的專業人士是否能在自家出的題目中拿到滿分，或者是讀者們也有機會超越記者的成績。</p><p>這項年度問答活動目前已經在網路上正式上線，開放所有民眾進行作答。參與者只要點開網頁就能開始回答一系列的選擇題，並在測驗結束後立即知道自己的總得分。活動並未設置任何贏過記者的實質獎品，主要是提供一個有趣的互動方式，讓讀者在年末時刻回顧過去一年發生的政治新聞，同時檢驗自己對這個世界的關注程度。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，《衛報》用什麼方式來讓讀者參與回顧過去一年的政治大事？",
+      "生活與未來：你平常會透過哪些管道關注國內外的政治與社會新聞？",
+      "獨立思考提案：如果你來出一題關於今年最重要新聞的考題，你會選擇哪一個事件？"
+    ],
+    "enTitle": "Quiz of the year: can you do better than the Guardian's journalists?",
+    "enContent": {
+      "basic": "The Guardian made a quiz about the year's news. Anyone can play it.",
+      "intermediate": "The Guardian launched its annual news quiz, inviting readers to test their knowledge of the past year's political events and see if they can beat the scores of professional journalists.",
+      "advanced": "The Guardian has released its comprehensive year-in-review political quiz, offering the public an opportunity to evaluate their grasp of major domestic and international events while benchmarking their scores against those of veteran political journalists."
+    },
+    "vocabulary": [
+      {
+        "word": "Journalist",
+        "zh": "記者，指專門收集資料、調查並撰寫新聞報導的專業工作者。"
+      },
+      {
+        "word": "Quiz",
+        "zh": "小測驗，指用來測試某人對特定主題了解程度的問答活動。"
+      }
+    ],
+    "id": "r-1",
+    "type": "regional",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "北美洲",
+    "date": "2026-12-22",
+    "sourceName": "The Guardian",
+    "sourceLink": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLWcwS0taUjdPeHM1TFE4RGtpZDJNNWdfemdyN2dVUjlyaHp5WkhVQ2FsT3kyNEF6eS13VWNJNEhxMVphN2tHcnh1WkFPM0s5Z3R6eTY0cmVJbkpmQ3RYZElIa2hZY2NqLW9BSF9sNXR6OW93TmYtYUN4LXg2Mnd0VWtuOG1PN3lGcXBqeW5nV283aVhhaGJJM3d3eXRGUm1nT3BiSm5PRlg5MEE3UVhQcVJfMkszYmZEakJhdmVfbENHU1hvSVNxRDBWUlZwS0NMMmc?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "點亮南方的夜空：BBC帶你看最吸睛的聖誕燈飾",
+    "zhSummary": "BBC報導了英國南方各地居民精心布置的聖誕燈飾，這些充滿創意的家庭裝飾成為當地冬日街頭的熱門焦點。",
+    "zhContent": "<p>隨著冬季到來，英國南部的許多家庭紛紛亮起華麗的聖誕燈飾。根據BBC的報導，這項每年吸引許多民眾關注的民間活動，今年依然展現了極高的水準與創意。從屋頂上垂掛的巨型燈網，到庭院裡各種造型的發光馴鹿與雪人，這些家庭用上千顆燈泡將自家房屋與花園裝點得閃閃發光。</p><p>這些精心設計的燈光展示並非隨意擺設，許多屋主往往在幾個月前就開始著手規劃。根據參與者的分享，有些家庭是為了延續家族傳統，有些則是為了籌措資金支持公益團體。當夜晚降臨，這些燈飾吸引了無數鄰居與外地遊客特地前往駐足觀賞，甚至形成了街道上的塞車景象。</p><p>BBC在報導中指出，雖然這些燈光秀帶來了濃厚的節慶氛圍，但也伴隨著實際的問題。隨著電費成本上升，部分屋主選擇改用更省電的LED燈泡，或者縮短每天燈光亮起的時間。即便如此，這些家庭燈飾依舊吸引了大量人潮，成為當地社區在寒冬中不可或缺的視覺焦點。</p><p>這些南方的聖誕燈飾展示活動在各個社區的互相分享下持續進行，相關的影像與照片也在網路上流傳，讓無法親自前往的人也能透過報導欣賞到這些獨特的冬季景致。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則報導中，你認為這些家庭花時間與金錢布置燈飾的主要動機是什麼？",
+      "生活與未來：如果你的社區也有這樣的活動，你覺得它會為周遭環境帶來什麼樣的實際轉變？",
+      "獨立思考提案：面對能源成本與節慶氣氛的平衡，你覺得主辦或參與的人可以採取什麼折衷辦法？"
+    ],
+    "enTitle": "Christmas lights: The best home displays across the South",
+    "enContent": {
+      "basic": "People across the South of England decorate their homes with Christmas lights to celebrate the season.",
+      "intermediate": "BBC features the most impressive home lighting displays in the southern region, showcasing creative decorations and community involvement.",
+      "sub_intermediate": "Homeowners invest time and resources into elaborate festive displays, balancing holiday traditions with modern energy considerations.",
+      "advanced": "The annual tradition of residential holiday lighting in the South attracts widespread attention, highlighting both the cultural significance of festive decorating and the practical adjustments made by participants amid changing economic conditions."
+    },
+    "vocabulary": [
+      {
+        "word": "display",
+        "zh": "展示、陳列。在此指居民將聖誕燈飾布置並呈現出來的畫面。"
+      },
+      {
+        "word": "festive",
+        "zh": "節日的、歡樂的。用來形容充滿節慶氣氛的活動或裝飾。"
+      }
+    ],
+    "id": "r-2",
+    "type": "regional",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "南美洲",
+    "date": "2026-12-22",
+    "sourceName": "BBC",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkMnlCX0hEVU13ZTVBUDhqNjluY3dBeFluZlpNZzVSVER5MTJBRUNxcHZvMGFrQlVRMkNnQWU0aXIyMFN4VHRVTGg2OUJ4YW5pRXpfcnliUHFURms?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "德國女子手球隊戰績亮眼，但國內訓練環境仍面臨挑戰",
+    "zhSummary": "德國女子手球國家隊在國際賽場上頻傳捷報，但根據外媒報導，她們在國內的訓練結構和資源分配上，依然面臨著許多實際的挑戰與困難。",
+    "zhContent": "<p>最近在國際體壇上，德國女子手球代表隊的表現非常出色，在多場重要的比賽中都打出了相當亮眼的成績。她們靠著精湛的球技與團隊合作，一路過關斬將，贏得了許多球迷的關注與喝采。這支球隊在國際舞台上的競爭力不斷提升，讓外界看到她們在球場上的實力與企圖心。</p><p>不過，德國媒體指出，雖然國家隊在球場上的表現十分出色，但她們回到國內之後，卻面臨了不太一樣的狀況。在國內的訓練環境、俱樂部資源以及整體的運動結構方面，球員與教練們仍然需要克服不少阻礙。這些問題包含了訓練場館的設備更新、青少年選手的培訓系統，以及女子手球運動在國內受到的關注度與資金投入。</p><p>相關的體育官員與球隊教練表示，雖然國家隊頂尖球員在國際賽事中證明了自己，但基層的發展基礎如果沒有打穩，長久下來可能會影響整體運動項目的永續發展。許多俱樂部在培養新秀時，常常面臨經費不足或是場地排班困難的窘境，這使得優秀的運動員在銜接上出現了斷層，也讓國內的競技環境無法提供最完整的支持。</p><p>目前德國手球協會與相關單位正在針對這些國內結構性的問題進行評估與討論，希望能找出改善的方法。隨著國家隊在國際賽事的能見度增加，外界也期待這些討論能夠轉化為實際的行動，逐步解決國內訓練環境所面臨的各項挑戰。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中提到了國際戰績與國內環境的落差，你認為這兩者之間有什麼關聯？",
+      "生活與未來：你覺得當一個運動項目的國家隊表現很好時，國內的訓練環境應該要具備哪些條件？",
+      "獨立思考提案：如果你是體育政策的管理者，你會優先把資源分配在哪些地方？"
+    ],
+    "enTitle": "Germany women's handball is on a run, but structures at home remain a challenge",
+    "enContent": {
+      "basic": "The German women's handball team is doing very well in international matches, but they face problems at home.",
+      "intermediate": "While the national team is achieving great results on the global stage, domestic training structures and resources still need improvement.",
+      "advanced": "Despite their remarkable momentum in international competitions, the German women's handball program continues to grapple with systemic and structural challenges within its domestic framework."
+    },
+    "vocabulary": [
+      {
+        "word": "handball",
+        "zh": "手球。一種兩隊互相傳球並把球投進對方球門的球類運動。"
+      },
+      {
+        "word": "structure",
+        "zh": "結構、體制。在這裡指國內運動發展的組織、系統與資源分配方式。"
+      }
+    ],
+    "id": "r-3",
+    "type": "regional",
+    "category": "人文流行",
+    "tagClass": "tag-human",
+    "region": "歐洲",
+    "date": "2026-12-22",
+    "sourceName": "DW.com",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR19MMTZtdldDMG1jM3NGTEItSXNGRmIwRXRsY2xyQzZ0cVhqTm9UUThUcktVUHVPbkwzTmdEbWUtQXlmUmVOSkdrb0UtM0NWcWxsY244ZnZWYXFDSjRsaFljaVV1NWl2bno3Nmxhai0yajZhQ0c5dHEtZG1wQ3Nnby1XZ2pMOWh5S0oyOVh2NU8zcWVjY2xmV3hxZ0gwWXRqWDJZ0gGjAUFVX3lxTE92YzZMekJOVTcwdVMzR3E3QnpYYm1EMGV5MWhuUmNNNVdHOUd2eDB3Zm5uMXQ4Ti1MNDJtMkFaQUg2b1pGcFp1VGRCN2ZOaW5OSjFoMHlTM2V4R0s2TUFfVEJwNkRqUkN2V0tIMmFVRkRpcGRnY2MycFhsMEh6UU50MGFjY3dfUDlmSDgtN0V1UXUwX2xPUDVFemNzTGpoTF92MVU?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "南非在G20爭端後：維持與肯亞和奈及利亞的外交關係",
+    "zhSummary": "南非與肯亞及奈及利亞在G20峰會期間出現意見分歧，但南非官方表示這不會影響雙方長期的外交與經濟夥伴關係。",
+    "zhContent": "<p>國際外交舞台上常常充滿各種意見的交流與碰撞。最近，南非政府公開對外表示，儘管在之前的二十國集團峰會期間，南非與同為非洲重要國家的肯亞和奈及利亞發生了外交爭端，但南非依然會繼續維持與這兩個國家的友好關係。這項官方聲明主要是為了消除外界對於非洲主要經濟體之間可能出現外交裂痕的擔憂。</p><p>這起事件的起因源於二十國集團峰會上的某些政策討論與投票立場。在會議期間，南非與肯亞、奈及利亞的代表團對於部分國際議題的處理方式持不同意見，雙方的溝通在當時並未達成共識，因而引發了外界的關注與媒體報導。這些分歧主要集中在區域經濟政策以及國際組織的決議方向上。</p><p>面對外界對於非洲內部團結的質疑，南非外交部隨後發布了正式說明。官方強調，外交政策本來就允許不同國家在特定議題上有各自的立場與考量。肯亞與奈及利亞長期以來都是南非在非洲大陸上非常關鍵的貿易夥伴，彼此在許多經貿與安全領域都有深厚的合作基礎，短期的政策討論歧見並不等於全面性的外交衝突。</p><p>根據南非官方目前的最新說法，雙方已經透過正常的外交管道持續進行溝通。南非與肯亞、奈及利亞之間的航班往來、雙邊貿易協定以及各項區域合作計畫目前都維持正常運作，沒有受到這次G20峰會爭端的影響，兩國關係也持續保持在穩定的狀態。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中，南非面對與其他國家的外交意見分歧時，選擇用什麼方式來對外說明？",
+      "生活與未來：你覺得當好朋友之間對事情有不同看法時，保持溝通為什麼很重要？",
+      "獨立思考提案：針對國際組織裡的意見不合，你覺得國家之間通常會怎麼處理？"
+    ],
+    "enTitle": "South Africa maintains ties with Kenya, Nigeria despite G20 dispute",
+    "enContent": {
+      "basic": "South Africa says it still has good relations with Kenya and Nigeria after a G20 disagreement.",
+      "intermediate": "Despite some policy disputes during the G20 summit, South Africa has confirmed that its diplomatic and economic ties with Kenya and Nigeria remain strong.",
+      "advanced": "The South African government has officially reiterated its commitment to bilateral cooperation with Kenya and Nigeria, downplaying the recent disagreements that arose during the G20 discussions and emphasizing ongoing regional stability."
+    },
+    "vocabulary": [
+      {
+        "word": "Dispute",
+        "zh": "爭端或衝突。在這裡指國家之間在開會時產生的意見不合或爭執。"
+      },
+      {
+        "word": "Diplomatic",
+        "zh": "外交的。指國家與國家之間進行官方互動、交流與處理關係的方法。"
+      }
+    ],
+    "id": "r-4",
+    "type": "regional",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "非洲",
+    "date": "2026-12-22",
+    "sourceName": "APAnews - Agence de Presse Africaine",
+    "sourceLink": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVNJV0d0TVhnOVhiLS1uUDZ4dmoyWnktTm13Vkc4VlNxc2RjNnlScE9vR1J3NmttN3FpallZaEhROUFwWXRVSXVOYktRcVB4eXl3SmFoSzZoZ3lrS3YybS1LcHdKNWlKc0VXZU5vSURXWTU0WGpKejRnT253SWoyWkIyOXFBZWxJNDdqQXZDbXY?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "沙烏地阿拉伯的油庫遭到無人機攻擊",
+    "zhSummary": "由沙烏地阿拉伯領導的聯軍證實，葉德阿青年運動組織發射無人機攻擊吉達的石油設施，導致儲油槽起火燃燒。",
+    "zhContent": "<p>根據半島電視台報導，由沙烏地阿拉伯領導的軍事聯盟在當地時間週五表示，葉門的青年運動組織對沙烏地阿拉伯西南部港口城市吉達的一處石油設施發動了無人機攻擊。這起攻擊事件發生在國營石油公司沙烏地阿美旗下的石油設施區域，攻擊引發了現場的劇烈爆炸與火災。</p><p>聯軍發言人透過官方媒體指出，遭受攻擊的是吉達的北部的油品設施，現場的儲油槽在遭到無人機擊中後隨即起火。從網路上流傳的影片與目擊者拍攝的畫面可以看到，事發地點冒出巨大的黑色濃煙與熊熊火光，直衝夜空，顯示出攻擊造成的破壞力道相當猛烈。</p><p>針對這起事件，沙烏地官方表示，消防人員在獲報後迅速趕往現場進行灌救，火勢隨後已經獲得控制，沒有造成人員傷亡的報告。這座遭到攻擊的石油設施主要負責儲存油品，是當地重要的能源供應據點，攻擊發生後，相關單位也立刻對設施受損情況進行詳細評估。</p><p>葉門的青年運動組織隨後也承認發動了這波攻擊。該組織發言人透過管道表示，他們針對沙烏地阿拉伯境內的數個重要設施發射了多枚彈道飛彈與無人機，除了吉達的石油設施之外，攻擊目標還包括首都利雅德以及其他地區的軍事與能源據點。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞報導中，各方消息來源分別提供了哪些具體的事實？",
+      "生活與未來：你認為跨國的軍事衝突通常會透過哪些管道影響全球的能源供應？",
+      "獨立思考提案：當重大基礎設施遭到攻擊時，相關單位第一時間需要處理哪些關鍵任務？"
+    ],
+    "enTitle": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+    "enContent": {
+      "basic": "A drone hit a gas facility in Jeddah, Saudi Arabia. It caused a big fire, but no people were hurt.",
+      "intermediate": "The Saudi-led coalition confirmed that Houthi rebels launched a drone attack on a petroleum products distribution plant in Jeddah, causing a massive fire at the site.",
+      "advanced": "According to state media, the Arab coalition fighting in Yemen reported that Houthi drone strikes targeted a fuel depot in Jeddah, resulting in significant containment operations by emergency responders without any reported casualties."
+    },
+    "vocabulary": [
+      {
+        "word": "Facility",
+        "zh": "設施、設備。指為了特定目的而建造或設置的建築物或硬體裝備。"
+      },
+      {
+        "word": "Coalition",
+        "zh": "聯合陣線、聯盟。指多個國家或團體為了共同的目標而組成的臨時組織。"
+      }
+    ],
+    "id": "r-5",
+    "type": "regional",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "中東與中亞",
+    "date": "2026-12-22",
+    "sourceName": "Al Jazeera",
+    "sourceLink": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVnFmb2ZhSnljX3pESVoyZExXTTdlbUwwZWpseXJGM1FHS0lQa2RRUHJwRVFSaGFybG4wS25rT1BJQ0RiQXlzNWJsMk9kdFJLMzl3NnJ0bW1UZndDd1ZsT3ZlTnJkNW5QQV9GMHJBNlh2SGczc3FTc1JuckVwVTlETU92LUpEbzFzQWhQeUhyRkZTZGZHeGpNRXNtZDBvcG1ySnRfbkhjc9IBrAFBVV95cUxPa3FpZm8tdERfakdRbE1abFNpdG1TbjUybXJ4c205R1ItWkxMT3REVXR4Y29aSU5yeUd0YXBGYVd5eHpzem5PdHpVbWhXelhGcllqdmw3dk9GUEZXbmZBNEJwNERHZW85X2tYVEdPSHRYV1Awck1lbGZ2WkhwWnFLZXhuNkdkb3Buc3F3czVid25aYVl6T01VN3hhdUx2SmlMckpvaUZLVDZrTE9R?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "南韓行動支付巨頭 Kakao Pay 與美國加密貨幣交易所 Coinbase 攜手合作",
+    "zhSummary": "南韓支付平台 Kakao Pay 宣布與加密貨幣交易所 Coinbase 展開合作，計畫共同推動以南韓圜為發行基礎的穩定幣計畫。",
+    "zhContent": "<p>南韓知名的行動支付業者 Kakao Pay 在近期有了全新的業務動作。根據路透社的報導，Kakao Pay 已經正式與美國大型加密貨幣交易所 Coinbase 建立合作關係，雙方將會共同攜手推進一項以南韓圜為貨幣支持背書的穩定幣計畫，這項跨國合作引起了金融與科技市場的關注。</p><p>在這次合作中，Kakao Pay 與 Coinbase 結合各自在支付市場與加密貨幣技術領域的資源。所謂以南韓圜為支持的穩定幣，指的是一種數位代幣，其價值預計與南韓政府發行的法定貨幣南韓圜保持相對穩定的對應關係，讓數位資產的價值波動幅度可以大幅降低，方便使用者在數位世界中進行交易與流通。</p><p>根據外媒報導的細節指出，這項合作計畫旨在探索區塊鏈技術在日常金融支付中的實際應用可能性。雙方透過技術串接與市場資源的整合，希望能夠在符合相關法規的前提下，測試穩定幣在跨境支付以及其他金融服務場景中的運作效率，藉此擴大雙方在數位金融領域的業務版圖。</p><p>目前這項合作計畫已經由兩家公司對外公佈，雙方正依照既定的時程與計畫推進相關技術開發與合規評估。隨著這項以南韓圜為基礎的穩定幣計畫逐步展開，後續的實際測試成果與市場反應將會是各界觀察數位貨幣發展的重要指標。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中，Kakao Pay 與 Coinbase 合作的核心項目是什麼？",
+      "生活與未來：你覺得以法定貨幣為基礎的穩定幣，和一般的加密貨幣有什麼差別？",
+      "獨立思考提案：當大型支付公司開始接觸加密貨幣技術時，你認為會為現有的金融系統帶來什麼樣的改變？"
+    ],
+    "enTitle": "South Korea's Kakao Pay partners with Coinbase on won-backed stablecoin initiative",
+    "enContent": {
+      "basic": "South Korean payment platform Kakao Pay has partnered with Coinbase to launch a won-backed stablecoin project.",
+      "intermediate": "Kakao Pay and Coinbase are teaming up to explore blockchain technology and test a stablecoin tied to the South Korean won.",
+      "advanced": "The collaboration between Kakao Pay and Coinbase marks a significant step in combining mainstream mobile payments with cryptocurrency infrastructure through a won-backed stablecoin initiative."
+    },
+    "vocabulary": [
+      {
+        "word": "stablecoin",
+        "zh": "穩定幣。這是一種數位貨幣，它的價值通常會和某種法定貨幣（例如美元或南韓圜）綁定，所以價格波動不會像一般加密貨幣那麼大。"
+      },
+      {
+        "word": "partnership",
+        "zh": "夥伴關係或合作。指的是兩個或多個單位為了共同的目標而攜手合作，結合彼此的資源來推動業務。"
+      }
+    ],
+    "id": "r-6",
+    "type": "regional",
+    "category": "科技探索",
+    "tagClass": "tag-tech",
+    "region": "東北亞",
+    "date": "2026-12-22",
+    "sourceName": "Reuters",
+    "sourceLink": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVUFSNnBmd1RTcXctSFhCamxPTTRhOGpydDc2V0NrN0N3SHNvdWVaWXdRTzd3WDR6Z3dBZENxVTFQdFpaNDZ2bEd2Wjk4UlJ5dUFGQzNvQ3FKV19qaGgxcldIeHpnZVY1WGZfMjZYdVNpWHRoVG5QSlJxZUZ1QlZtbUhfelJzWEFIdlVvbDhBOVpvZXdMeXIxaGowQ0dCV0JaVXBVTl9Wd2xOUTdFeW1qYjZUTjJnVU1XWmZZY2w0dlh2WV9nS3ZucVZhOVhvZw?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "新加坡擴大調查！Megaspeed 弊端風暴再捲入三家企業",
+    "zhSummary": "新加坡當局針對 Megaspeed 相關案件展開更廣泛的調查，目前又新增了三家公司遭到鎖定，以釐清其中的違法情事。",
+    "zhContent": "<p>新加坡的監管單位最近有了最新動作，針對先前引發關注的 Megaspeed 案件，官方決定擴大調查範圍。根據路透社的報導，調查人員在深入追查過程中，發現除了原本涉案的對象之外，還有更多企業可能牽涉其中，因此決定把雷達掃向更多目標，試圖找出整個事件的全貌與所有相關細節。</p><p>在最新一波的行動中，當局正式將調查名單擴大，把另外三家公司也納入調查對象。這三家企業目前都已經被官方要求配合調查，相關單位正在檢視他們的商業記錄、交易往來以及資金流向，藉此確認這些公司在 Megaspeed 相關業務中扮演什麼角色，以及是否有違反當地法律或相關規定的行為。</p><p>面對這起不斷擴大的調查案件，相關企業與新加坡官方目前都依照既定的司法與行政程序在處理。調查人員持續透過調閱文件和詢問相關人員來收集證據，而案件涉及的具體公司名稱與詳細的違法指控細節，官方也正一步步對外釐清中，沒有放過任何可能的蛛絲馬跡。</p><p>隨著調查的進展，這起事件牽涉的範圍比原本預期的還要廣泛。新加坡有關部門表示，將會繼續針對這三家新增的企業以及整起 Megaspeed 案件進行徹底的清查，直到所有事實浮現為止，目前的調查工作仍在持續進行中。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，官方擴大調查的具體作法是什麼？",
+      "生活與未來：你覺得當局要求企業配合調查時，通常會需要檢視哪些關鍵資料？",
+      "獨立思考提案：面對跨企業的複雜調查，你認為調查人員最需要克服的困難是什麼？"
+    ],
+    "enTitle": "Singapore widens Megaspeed probe to three more companies",
+    "enContent": {
+      "basic": "Singapore has expanded its investigation into the Megaspeed case, adding three more companies to the probe.",
+      "intermediate": "Authorities in Singapore are looking deeper into the Megaspeed scandal by targeting three additional firms as part of an ongoing investigation.",
+      "advanced": "The regulatory probe in Singapore surrounding Megaspeed has broadened significantly, with investigators formally incorporating three additional corporate entities into their active inquiries."
+    },
+    "vocabulary": [
+      {
+        "word": "investigation",
+        "zh": "調查。指官方為了找出事情的真相，而進行的詳細檢視與蒐證過程。"
+      },
+      {
+        "word": "company",
+        "zh": "公司、企業。從事商業活動或商業服務的組織。"
+      }
+    ],
+    "id": "r-7",
+    "type": "regional",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "東南亞",
+    "date": "2026-12-22",
+    "sourceName": "Reuters",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQXRmYllCNkxUMVZBZjBuSTQ5cGMzWU5sNHZpV3hmSzZ6RURDRmIyc1ctNFpkMFpkMXRYRVlLRjVxdWVQVExEbnZEY3NDY3l5UkxYLXE3TUF4ek5VTmFzRF9EQTB0ckNvNzFzNkI4LVljTHdzZGJoNWo4MmY3bDhoQWhtY240czVnTjhSLURLR0p3bzFJVkpXREE5QmdJbHRlTlBCLVBCLVpsME9KSTh5QVVzVDRNZ3dr?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "打破十年紀錄！紐西蘭田徑新星創下百米佳績",
+    "zhSummary": "一名青少年跑者打破了紐西蘭維持十年的女子百米短跑紀錄，引起田徑界的關注。",
+    "zhContent": "<p>在紐西蘭的田徑場上最近出現了一個新面孔，成功打破了一項保持長達十年的全國紀錄。這項原本由知名短跑選手佐伊霍布斯（Zoe Hobbs）所保持的紀錄，在最近的一場田徑賽事中被一名年輕選手刷新，這項消息隨即在當地的體育圈傳開，成為大家討論的話題。</p><p>這名打破紀錄的青少年選手在比賽當天的預賽與決賽中都有相當出色的表現。根據現場計時與官方裁判的確認，她在百米賽跑項目中跑出了突破以往的最佳成績，不僅超越了自己過去的個人紀錄，更正式將這項懸掛十年的全國分齡紀錄寫下新的一頁。</p><p>面對這樣的成績，教練團與現場觀賽的田徑迷都感到相當振奮。回顧過去這十年來，佐伊霍布斯的名字一直與這個紀錄綁在一起，並且不斷在國際賽場上推升紐西蘭短跑的水準。如今有年輕選手能達到這個高度，顯示出當地新生代運動員的實力正在逐漸成長。</p><p>隨著這場比賽結束，官方已經正式承認並登錄了這項新的紀錄。這名青少年選手接下來將繼續備戰接下來的國內外各項賽事，朝著下一個目標邁進。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，運動員是透過什麼樣的努力來達成打破紀錄的目標？",
+      "生活與未來：你覺得長期保持一項紀錄被打破後，對原紀錄保持人或新紀錄保持人會產生什麼影響？",
+      "獨立思考提案：如果你是這名年輕選手，面對外界的關注，你會怎麼調整自己的心態？"
+    ],
+    "enTitle": "The teenager who broke Zoe Hobbs' 10-year-old record",
+    "enContent": {
+      "basic": "A young runner broke a ten-year-old athletics record in New Zealand.",
+      "intermediate": "A talented teenager recently shattered a long-standing national sprinting record previously held by Zoe Hobbs.",
+      "advanced": "A rising athletic prodigy made headlines by eclipsing Zoe Hobbs' decade-old sprinting benchmark in a stellar track performance."
+    },
+    "vocabulary": [
+      {
+        "word": "Record",
+        "zh": "紀錄。指在某個領域或運動中做出的最高或最佳成績。"
+      },
+      {
+        "word": "Sprint",
+        "zh": "短跑。指運動員以最快的速度進行短距離奔跑的徑賽項目。"
+      }
+    ],
+    "id": "r-8",
+    "type": "regional",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "大洋洲",
+    "date": "2026-12-22",
+    "sourceName": "RNZ",
+    "sourceLink": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa1RCZl93OUR5YWlwTXdZaVluQS1pNmwtckRlV1UyYmtycTdfaEx5WW1kdVBkYnNTSjVRZV9xVkcyRXNfYWtTbE5RTjFmT3JzMmw1a3YxTG9xRTB0Y0M4blNoM2NKalFTM185OFotZDlEX1FtMWw0R1JPN1F0eS1WUjQwdDBvZUhoZk5SYXBBOGFzUjkxTjVJ?oc=5",
+    "isFeatured": false
+  },
+  {
     "zhTitle": "世界年鑑最新上市 掌握全球AI競賽與強權角力",
     "zhSummary": "最新出版的世界年鑑聚焦於全球人工智慧競賽與各國之間的強權角力，透過詳實資料記錄國際局勢的最新變化。",
     "zhContent": "<p>近期出版的2027世界年鑑引發了外界關注，這本書籍主要記錄了當前全球發展的關鍵趨勢，其中核心焦點擺在人工智慧技術的快速發展，以及各國之間在科技領域的競爭。隨著科技成為國家實力的重要象徵，這本年鑑詳細梳理了各國政府與大型企業在相關領域的佈局。</p><p>除了科技競賽，這冊年鑑也深入記錄了國際間的強權角力。書中透過大量的數據與事件梳理，呈現了不同國家在政治、經濟與外交上的互動關係。這些內容包含了近年來國際貿易政策的轉變，以及主要國家在關鍵資源上的爭奪與合作。</p><p>出版單位表示，這本年鑑的編纂過程涵蓋了過去一段時間內全球發生的重大事件，透過有系統的整理，提供讀者一個全面了解國際局勢的管道。書中同時收錄了各領域專家的分析報告，客觀呈現目前國際社會面臨的實際狀況與挑戰。</p><p>隨著這本年鑑的正式上市，目前已經在各大通路販售，提供給需要查閱國際局勢與科技發展數據的民眾參考使用，相關的銷售與內容資訊也可以在各大書店與官方網站查詢。</p>",
@@ -9548,391 +9969,6 @@
     "date": "2026-11-22",
     "sourceName": "The Guardian",
     "sourceLink": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzRGY2lnbVNtNGxtc0ZLTWxNZ25zcXlkNmd5OXZpdExIN1VMR3JwQ29zY0MtRXpjc1NiMC1XTVFON3ZMZzU2ZTFtTFlHMWVkTUdQc2VtYk5xZmpvNmYwMjV6cEpuU0lUajNpRl83TFpWYUc4aUcxQXJIbVh2QjZLNUNDVVpPVWNGNFlRVExBZWNoU3hUUVpZ?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "三大國領袖高峰會 為什麼沒有「驚人進展」？",
-    "zhSummary": "美國、中國和俄羅斯這三個超級大國的領導人開了一場會議，本來大家很期待他們能談出什麼大結果，但美國媒體卻報導說，這次的峰會沒有取得重大的突破，因為每個國家都有自己的考量。",
-    "zhContent": "<p>最近，國際間有一場受到大家關注的會議，主角是世界上三個很有影響力的國家：美國、中國和俄羅斯。這三個國家的最高領導人——美國總統川普、中國國家主席習近平和俄羅斯總統普丁，齊聚一堂，討論許多重要的議題。不過，根據美國媒體的報導指出，這場大家本來以為會有很多重大宣布的峰會，最終並沒有取得任何「重大突破」。</p><p>你可以想像，這三個國家在世界上的影響力非常巨大，他們所做的任何決定，都可能影響到全球的和平、經濟甚至是我們每個人的生活。所以，當他們三位領導人坐下來談判的時候，全球的目光都集中在他們身上，期待他們能針對一些複雜的國際問題，找出共同的解決方案，或是達成一些新的重要協議。</p><p>那為什麼這次會議沒有什麼「驚天動地」的成果呢？新聞報導提到，主要的原因是川普、習近平和普丁，他們各自代表自己的國家，都帶著不同的「盤算」前來。換句話說，每個國家都有自己最看重的利益、想要解決的問題和希望達成的目標，這讓他們在談判的過程中，很難找到一個能夠讓所有人都滿意的共同點。</p><p>所以，儘管有這場受到高度矚目的高層次會議，但最終並沒有像大家所期待的那樣，帶來什麼劃時代的決定或重大的合作方案。美國媒體的報導很清楚地指出，這次三國領導人的峰會，就是沒有達成任何重大的突破。會議結束後，三位領導人各自返回自己的國家，繼續處理各自的事務。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Leaders' Summit of Three Superpowers Yields No Major Breakthrough",
-    "enContent": {
-      "basic": "Leaders from the US, China, and Russia recently met. People hoped for big news, but American media reported that the summit didn't have any major breakthroughs. Each country had its own plans.",
-      "intermediate": "A high-level summit involving the leaders of the United States, China, and Russia recently took place. While there was anticipation for significant outcomes, US media indicated that the meeting concluded without any major breakthroughs. This was largely attributed to each nation's leaders having their own strategic considerations and priorities.",
-      "advanced": "The recent trilateral summit involving the heads of state from the United States, China, and Russia – President Trump, President Xi Jinping, and President Putin, respectively – garnered considerable international attention. Despite widespread anticipation for substantial policy shifts or collaborative agreements, US media reports have indicated that the gathering ultimately failed to yield any major breakthroughs, primarily due to each leader's individual national agendas and strategic calculations."
-    },
-    "vocabulary": [
-      {
-        "word": "Summit",
-        "zh": "峰會 (fēng huì)：指國家或國際組織的高層領導人舉行的大型重要會議。想像成班上所有班長集合起來開會討論學校的大事。"
-      },
-      {
-        "word": "Breakthrough",
-        "zh": "突破 (tú pò)：指在某個領域取得了重要的進展、發現或解決了長期存在的問題。就像你在玩遊戲時，突然想到一個全新的方法，成功過關！"
-      }
-    ],
-    "id": "t-1",
-    "type": "thematic",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "全球",
-    "date": "2026-11-21",
-    "sourceName": "中央社 CNA",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yekI0bENXVTRqVkhlM29wN1NZS2s1UjcyUkJKbDJENm1VMTNFTDFtU2RLRktvUmMzc0lqcERvX29CWlNKNjVIeVNvRTBXR3BIZEE4djVralJGYzZTTGZF?oc=5",
-    "isFeatured": true
-  },
-  {
-    "zhTitle": "「COP31」最後倒數！全球為「化石燃料」吵翻天，氣候大會成果險觸礁！",
-    "zhSummary": "聯合國氣候大會COP31在會議尾聲，因各國對「化石燃料」的去留爭執不休，最終協議一度難產。許多國家主張應「逐步淘汰」，但也有國家考量經濟衝擊，希望措辭更彈性，讓會議在緊張氣氛中尋求妥協。",
-    "zhContent": "<p>聯合國氣候大會「COP31」在最後關頭陷入了超級緊張的氣氛！來自世界各國的代表們，為了「化石燃料」的問題爭論不休，甚至讓整場大會的成果幾乎要觸礁。這場攸關地球未來的重要會議，在討論到石油、天然氣、煤炭等能源該怎麼辦時，陷入了膠著狀態。大家都知道這些燃料燃燒後排放的溫室氣體，是讓地球越來越熱、導致氣候變遷的元兇之一，但要如何減少，甚至完全捨棄它們，卻是個讓各國傷透腦筋的超級難題。</p><p>這次爭論的焦點，是最終的協議文件裡，該不該明確寫下「逐步淘汰」（phase out）化石燃料的目標。一些國家，特別是那些受到氣候變遷影響最深的島嶼國家和開發中國家，堅決要求必須清楚表態，希望世界能徹底擺脫這些會污染地球的燃料。他們認為，只有這樣才能真正避免更嚴重的氣候災難。但另一部分國家，特別是那些經濟高度依賴石油、天然氣的生產國，或是本身還在大量使用這些能源的國家，則希望語氣可以更溫和一些，或者只提到「逐步減少」（phase down）或「轉型」（transition away），擔心一下子禁止會對他們的經濟造成巨大衝擊。</p><p>這背後的原因其實很複雜。對於許多國家來說，化石燃料不僅是經濟的命脈，也關係到國家的能源安全和人民的生活。從工廠運作到交通運輸，甚至家裡的電力供應，都離不開這些燃料。要找到既能滿足龐大能源需求，又能同時兼顧環保的替代方案，並不是一件容易的事。開發再生能源需要時間和大量的資金投入，許多開發中國家也認為，如果沒有足夠的國際支援，他們很難一步到位。因此，各國代表在談判桌上，不只是在討論環保，更是在權衡各自的國家利益和未來的發展方向。</p><p>隨著COP31的「最後幾個小時」倒數，談判的氣氛越來越緊張。儘管各方意見相左，但為了能達成一份共同的協議，大家都在努力尋找妥協的空間。報導指出，會議主席團與各國代表日以繼夜地磋商，希望能在最後一刻找到一個平衡點，既能回應環境保護的迫切性，又能顧及各國實際的經濟狀況。最終結果將會是一份文字措辭經過仔細推敲的文件，它或許不能讓所有人都百分之百滿意，但至少會是國際社會在面對氣候變遷問題上，共同邁出的一小步。這場關於化石燃料的激烈戰鬥，也預示著未來氣候談判仍將是條崎嶇之路。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，你觀察到各國在哪些關鍵點上意見不合？是什麼原因讓他們難以達成共識？",
-      "生活與未來：如果最終決議是逐步淘汰化石燃料，你覺得對生產這些燃料的國家、使用這些燃料的產業，以及我們日常的生活會有什麼實際影響？",
-      "獨立思考提案：針對各國在化石燃料議題上的分歧，你認為除了現有的討論方式，還有什麼創新的方法或策略可以幫助大家更快達成共識，同時兼顧不同國家的需求？"
-    ],
-    "enTitle": "COP31 Climate Summit: Fossil Fuel Fight Dominates Final Hours",
-    "enContent": {
-      "basic": "The COP31 climate meeting was in its final hours, and countries were arguing a lot about fossil fuels like oil and gas. Some countries wanted to stop using them completely to protect the planet. Others, who rely on these fuels for their money and energy, wanted to go slower. It was hard to agree, but everyone tried to find a way forward to make a plan for the future.",
-      "intermediate": "As the COP31 climate conference drew to a close, intense negotiations dominated its final hours, primarily centered on the future of fossil fuels. Developing nations and island states pushed for a clear commitment to \"phase out\" these fuels, citing urgent climate threats. However, fossil fuel-dependent economies sought more flexible language, such as \"transition away\" or \"phase down,\" worried about the economic impact of a rapid shift. This tension highlighted the complex balance between environmental protection and national economic interests.",
-      "advanced": "The 31st Conference of the Parties (COP31) reached a critical juncture in its concluding hours, with deliberations largely deadlocked over the contentious issue of fossil fuel regulation. Delegates from climate-vulnerable nations advocated for a decisive commitment to \"phase out\" all fossil fuels within the final agreement, emphasizing the imperative to avert catastrophic climate change. Conversely, states with significant economic reliance on hydrocarbon production or consumption urged for more nuanced phrasing, such as a \"transition away\" or \"phase down,\" to mitigate severe economic disruptions and ensure energy security during the shift to renewables. The arduous negotiations underscored the profound challenge of reconciling disparate national interests with global environmental objectives."
-    },
-    "vocabulary": [
-      {
-        "word": "Fossil Fuels",
-        "zh": "化石燃料：像是煤炭、石油和天然氣這些，是好久好久以前的動植物遺骸在地底下經過壓力跟高溫形成的。我們燃燒它們來發電或當作交通工具的燃料，但燃燒時會排放很多溫室氣體，造成地球暖化。"
-      },
-      {
-        "word": "Compromise",
-        "zh": "妥協：當兩邊有不同意見，各退一步，找到一個雙方都能接受的方案。就像你跟朋友選電影，你喜歡動作片他喜歡喜劇片，最後你們決定看一部帶有喜劇元素的動作片，這就是一種妥協。"
-      }
-    ],
-    "id": "t-2",
-    "type": "thematic",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "全球",
-    "date": "2026-11-21",
-    "sourceName": "DW.com",
-    "sourceLink": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWldnaGE2WW9Ed0hzZUt5RXc1TXY1d04zNU1rSU04X3RpVDJyMlpaSjNwZ0FYZ0lKXzhQT3dYdWlBa2VfbktxSG1mMURTeVVmV2dGRnJrU0U4U2dCS2FsVTMyd21Gdm9xcTczaU5lYjJOdUxVMnNFbjV5NmMtNW9HMDl6Y1FRcUw2SVJWVDBFVE0yQlZwaGg2MDlJTQ?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "AI界震盪！Anthropic數學大突破，市場卻還是有點抖？",
-    "zhSummary": "人工智慧公司Anthropic宣稱在數學領域取得重大突破，有望讓AI更聰明。但即使有這項好消息，外媒指出整個AI市場的「緊張情緒」依然存在，大家對AI的未來發展既期待又謹慎。",
-    "zhContent": "<p>嗨，大家好！最近有個AI的大新聞，一家叫Anthropic的公司宣布，他們在人工智慧領域有了一項「數學上的重大突破」。這消息就像一顆石頭投入平靜的水面，馬上在科技圈引起了討論。但特別的是，即使有這麼厲害的發現，整個AI市場的氣氛，卻還是有點說不出的「緊張」。</p><p>Anthropic並沒有公開太多技術細節，但從「數學突破」這個說法來看，這很可能意味著他們的AI模型在處理某些非常複雜的數學問題、邏輯推導或是抽象概念上，有了前所未有的進步。你可以想像，這就像是AI的腦袋突然開竅，能夠理解並解決以前對它來說很難的高難度挑戰，這對於未來發展出更強大、更聰明的AI來說，無疑是一大步。</p><p>有趣的是，即便有這樣的技術大躍進，外媒《經濟學人》觀察到，全球AI市場的「緊張情緒」並沒有完全消失。這可能是因為，雖然AI技術每天都在突飛猛進，但大家對於這些新的AI能力要如何穩定地變成實際的產品、如何賺錢、以及AI產業未來會如何演變，都還存在很多不確定性。所以，投資人和企業在面對AI新發展時，依然抱持著謹慎的態度，不會輕易因為一個好消息就完全放鬆下來。</p><p>總之，Anthropic這次的數學突破，確實為人工智慧的潛力畫下了一個新的可能。他們展現了AI在更深層次領域的探索能力。不過，這個消息並沒有完全消除市場對於AI產業未來走向的顧慮。目前看來，科技前沿的突破與實際市場的反應之間，仍舊存在著一種微妙的平衡，這種情況就是現在AI市場的真實面貌。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，為什麼Anthropic的數學突破沒有讓AI市場完全放鬆呢？",
-      "生活與未來：你覺得AI技術如果真的在數學和邏輯推理上變得更強大，會對我們的日常生活帶來什麼樣的改變？",
-      "獨立思考提案：針對AI技術的快速發展與市場的謹慎態度，你覺得企業或政府還可以怎麼做，才能讓大家對AI的未來更有信心？"
-    ],
-    "enTitle": "Anthropic's Mathematical Breakthrough Amidst AI Market Jitters",
-    "enContent": {
-      "basic": "Anthropic, an AI company, says they've made a big discovery in math that could make AI much smarter. But even with this exciting news, the AI market is still a bit nervous. People are wondering how these new AI ideas will actually be used and if they will make money. So, while the technology is growing fast, the market is taking a cautious approach.",
-      "intermediate": "AI company Anthropic has announced a significant \"mathematical breakthrough,\" suggesting their models could tackle more complex problems. This development is is seen as a major step forward for artificial intelligence. However, despite this advance, \"The Economist\" notes persistent \"AI market jitters.\" This reflects ongoing uncertainty about the practical applications, profitability, and future trajectory of AI technologies, leading investors and industries to remain cautious even with promising new claims.",
-      "advanced": "Anthropic has claimed a profound mathematical breakthrough, which implicitly suggests enhanced capabilities in complex reasoning and abstract problem-solving for their AI models. This announcement, coming from a significant player in the AI landscape, signifies a potential acceleration in the development of more sophisticated artificial intelligence. Nevertheless, juxtaposed against this technological optimism, The Economist highlights sustained \"AI market jitters.\" This caution stems from unresolved questions regarding the commercial viability, ethical implications, and scalable integration of burgeoning AI advancements, indicating a nuanced environment where innovation and market pragmatism are constantly re-evaluating each other's pace."
-    },
-    "vocabulary": [
-      {
-        "word": "Breakthrough",
-        "zh": "重大突破：意思是在某個領域有了非常重要的發現或進展，解決了一個長期以來難以克服的問題，就像是突然開啟了一扇新的大門。"
-      },
-      {
-        "word": "Jitters",
-        "zh": "緊張不安：意思是指因為對某件事情感到不確定或擔心，而產生的一種緊張、不安的情緒，特別是指市場上投資人對未來感到猶豫或信心不足的狀況。"
-      }
-    ],
-    "id": "t-4",
-    "type": "thematic",
-    "category": "科技探索",
-    "tagClass": "tag-tech",
-    "region": "全球",
-    "date": "2026-11-21",
-    "sourceName": "The Economist",
-    "sourceLink": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM1ZmUmtfcXdRcHRkaWZ2YzRzWDg3XzQ1NzRMdFFLc1Vad1ZkaFV0X0xzTmFnNnhqX0FsT3hQdEpQRHQ3Tk5sX1RnLVFHekgwV3pJejRZX3ZwbUMzVlBFaHcwczlqUVU4QTNjeFdCWGFwS0JKUkNrUGl0YTBoN2p0YWNJb3FVZHRnUWpINTUzb3kyT3AtTjhv?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "「大到不能倒」？超級科技巨頭在特定經濟體中的影響力大公開！",
-    "zhSummary": "這篇新聞探討了NVIDIA創辦人黃仁勳在某些政府掌控較多的經濟體中，NVIDIA這類掌握關鍵技術的超級企業，可能因為太重要而讓政府也難以輕易使其失敗的現象。",
-    "zhContent": "<p>最近啊，你們可能都有聽過NVIDIA這家很厲害的科技公司，他們的創辦人黃仁勳先生，最近在國際新聞上又被討論了。這次討論的重點是，在一些政府管得比較多的經濟體中，像NVIDIA這麼大的公司，會不會因為太重要了，反而政府也沒辦法隨便動它，甚至得去保護它呢？這就是經濟學者羅伯特·賴希在《衛報》上提出的有趣觀點。</p><p>羅伯特·賴希這位經濟學者指出，在某些政府對經濟活動有著高度控制的環境裡，一般來說政府會有很多方法來影響或管理企業。但當遇到像NVIDIA這樣，在某些高科技領域扮演關鍵角色的巨型企業時，情況可能就變得非常複雜了。這些企業的力量大到可能影響整個國家的經濟走向，讓政府不能輕易放手，甚至可能必須採取措施來確保它們的穩定。</p><p>黃仁勳和NVIDIA在人工智慧（AI）晶片領域的地位非常關鍵。這些晶片是許多現代科技發展的基礎，從先進的電腦、資料中心到未來的機器人技術，都離不開它們。對於一個追求科技自主與經濟成長的國家來說，像NVIDIA這樣提供核心技術的公司，其重要性不言而喻。因此，即便在政府權力較大的經濟體中，如果這些公司對國家發展有著不可替代的作用，政府在制定政策或進行監管時，就必須非常謹慎，避免影響到自身的科技發展。</p><p>所以，羅伯特·賴希提出的這個觀點，並不是說黃仁勳或NVIDIA真的面臨了失敗，而是指出在這種特殊的經濟模式下，像他們這樣掌握著全球最先進技術的企業，其影響力可能已經大到讓政府在做任何決策時，都必須仔細權衡。這也代表了，這些科技巨頭在特定經濟體中，享有著一種獨特的地位，他們的成敗不僅是自己的事，更與國家的科技未來緊密相連。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "In an authoritarian economy, Jensen Huang may be too big to fail | Robert Reich - The Guardian",
-    "enContent": {
-      "basic": "Jensen Huang, the CEO of NVIDIA, is so important in some economies that the government might not be able to let his company fail, even if they usually control businesses closely. This idea comes from an article by Robert Reich in The Guardian.",
-      "intermediate": "Economist Robert Reich, writing for The Guardian, explores the idea that in authoritarian economies, where governments heavily influence businesses, powerful tech giants like NVIDIA and its leader, Jensen Huang, might become \"too big to fail.\" This means their contributions to technology and the economy are so crucial that the government may be compelled to protect them, rather than risk their collapse through strict control.",
-      "advanced": "In an analysis for The Guardian, economist Robert Reich examines the complex dynamic between state control and corporate power within authoritarian economic systems, using NVIDIA CEO Jensen Huang as a focal point. Reich posits that certain indispensable tech enterprises, due to their critical role in national technological advancement and economic stability, may attain a status where they are considered \"too big to fail.\" This strategic importance could compel governments to prioritize their survival and operations, even when implementing broader economic policies or regulatory measures, highlighting a unique interplay of economic clout and political imperative."
-    },
-    "vocabulary": [
-      {
-        "word": "authoritarian",
-        "zh": "專制/權威式的: 指的是一種政府擁有很大權力，對人民生活和經濟活動有很多限制或控制的社會或國家。"
-      },
-      {
-        "word": "imperative",
-        "zh": "非常重要/必須的: 形容某件事非常非常重要，甚至到了非做不可的程度，沒有它就可能會有問題。"
-      }
-    ],
-    "id": "r-1",
-    "type": "regional",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "北美洲",
-    "date": "2026-11-21",
-    "sourceName": "The Guardian",
-    "sourceLink": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc1UtOE10YXRaZHp6RlFTMG5KX2dQS2M1dUhidXg0VTh4blcxTTlCRngzc3VySXpBcjhGbExKVjItVEt3UERBTUFRdmZmNk1PWXFONEtVajY5MWxMQUF1N3Z0SnE4eEdBaklsd2YyY1dmc2ZIaFZJVG5MM3ZONnpCWVQ5Nkp0amJEdENUM3NYaGhNUQ?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "「夢想成真」！南非 DJ 作品將登上 GTA 6 嗨翻全球",
-    "zhSummary": "南非一位 DJ 興奮宣布，他的音樂作品將被收錄在全球最受期待的遊戲《俠盜獵車手6》中，這對他來說是人生的一大里程碑，也是音樂走向國際的重要機會。",
-    "zhContent": "<p>嘿，同學們！你們知道現在遊戲界最轟動的八卦是什麼嗎？答案就是《俠盜獵車手6》（Grand Theft Auto VI，簡稱 GTA 6）！這款讓全世界玩家都超級期待的超級大作，最近有一個超酷的消息，讓一位南非的 DJ 興奮到不行，直呼「夢想成真」呢！究竟是怎麼回事？原來啊，這位才華洋溢的 DJ，即將在遊戲中佔有一席之地，這可不是隨便誰都能有的機會喔！</p><p>想像一下，你的作品能被數百萬人聽到，那感覺有多棒？對這位南非 DJ 來說，這次被選中進入 GTA 6 的世界，就代表著他創作的音樂，將會透過遊戲的廣播電台，傳遍整個虛擬的城市，甚至是現實世界中無數玩家的耳中。眾所周知，GTA 系列的遊戲總會收錄許多超有名的歌曲，讓玩家在開車探索廣闊地圖時，能邊聽音樂邊享受。能被選中，證明了他的音樂很受歡迎，更是世界級的曝光機會。</p><p>這對一位來自南非的 DJ 而言，意義更是非凡。全球知名的遊戲大作能把目光投向非洲大陸的音樂人，不僅是對他個人才華的肯定，也讓更多南非乃至非洲的音樂文化，有機會躍上國際舞台。許多人都知道，要在國際音樂圈闖出一片天非常不容易，而像 GTA 6 這樣擁有超高人氣的平台，簡直就是一個巨大的加速器，可以讓他的音樂迅速被全球年輕世代認識。</p><p>目前，這位 DJ 已經迫不及待地在社群媒體上分享他的喜悅，他興奮地表示，這真的是他人生中的一個重要里程碑。雖然《俠盜獵車手6》還要一段時間才會正式跟大家見面，但光是這個消息，就已經讓玩家們對遊戲內容的豐富性充滿期待，也讓這位南非 DJ 的粉絲們感到無比驕傲。大家都在等著遊戲上市那天，好好體驗在虛擬世界裡聽著他的音樂奔馳的樂趣呢！</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，為什麼這位南非 DJ 會如此興奮？被收錄進像 GTA 6 這樣的遊戲，對一個音樂人來說，通常會帶來哪些影響？",
-      "生活與未來：你覺得這個改變會對相關的人（例如：這位 DJ 的粉絲、南非的音樂圈）造成什麼實際影響？你身邊有朋友因為遊戲而認識新音樂或文化嗎？",
-      "獨立思考提案：如果有一個機會，能讓你喜歡的某個作品（例如：一首歌、一部短片、一幅畫）被超級熱門的遊戲收錄，你最想讓什麼樣的作品被選中？為什麼？"
-    ],
-    "enTitle": "'It's a dream come true': South African DJ celebrates featuring in GTA 6",
-    "enContent": {
-      "basic": "A South African DJ is celebrating because their music will be featured in the highly anticipated video game, Grand Theft Auto 6. They called it a 'dream come true' moment, seeing it as a huge opportunity for global exposure.",
-      "intermediate": "A South African DJ has announced their excitement over being included in the upcoming Grand Theft Auto 6. This significant achievement means their music will be played on the game's in-car radio stations, reaching millions of players worldwide. The DJ expressed that this opportunity feels like a 'dream come true' due to the game's massive global influence.",
-      "advanced": "The global entertainment sphere is buzzing as a prominent South African DJ confirmed their inclusion in the highly anticipated Grand Theft Auto VI, a development they've described as a 'dream come true.' This significant feature will see their music integrated into the game's expansive soundtrack, offering unparalleled exposure to an audience of millions worldwide. For an artist from the African continent, such a platform represents a monumental leap in global recognition and cultural dissemination through one of the most impactful media franchises."
-    },
-    "vocabulary": [
-      {
-        "word": "feature",
-        "zh": "收錄／特別呈現：指將某人或某物特別包含在一個作品或活動中，讓它被看見或聽到，就像把你的作品放進遊戲裡一樣。"
-      },
-      {
-        "word": "celebrate",
-        "zh": "慶祝：當一件值得高興的事情發生時，用快樂的方式來紀念或分享喜悅，例如開派對、大聲歡呼等等。"
-      }
-    ],
-    "id": "r-2",
-    "type": "regional",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "南美洲",
-    "date": "2026-11-21",
-    "sourceName": "BBC",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RQTFYUUNWbWRxVHh5QWx2RlhJU1NhdU1MR1puSy1uNUF4ZnA2Nmc0Q0J0blhXZ2VmcU9fTm9fSW13bDhvUnQ4VHlHQW1fbUJ0dVV4aFI2Znh2Tjg?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "英國歐盟「重啟」關係！大和解新協議達成，兩邊關係有望更順暢！",
-    "zhSummary": "英國首相府宣布，英國和歐盟已經就脫歐後的一些棘手問題，特別是北愛爾蘭邊境貿易，達成了一項新的「重新啟動」協議，希望為雙邊關係帶來更穩定、友好的新局面。",
-    "zhContent": "<p>「英國和歐盟終於要來個大和解了！」這個消息，是從英國首相府唐寧街傳出來的。他們說，英國跟歐盟之間，針對之前一些比較麻煩的問題，終於達成了一個新的協議，要讓彼此的關係「重新啟動」，就像電腦重開機一樣，希望能讓一切運作得更順暢。這個消息一出來，讓很多人都鬆了一口氣，覺得兩邊的關係可以有個新的開始。</p><p>這個新協議主要是想解決英國脫離歐盟後，一些關於貿易和北愛爾蘭地區的複雜狀況。你知道嗎？英國裡面有一個地方叫做北愛爾蘭，它跟歐盟成員國愛爾蘭共和國是接壤的，所以脫歐後，那裡的貨物進出變得超級麻煩。新的協議，就是要簡化這些程序，讓貨物在英國大不列顛島和北愛爾蘭之間移動時，可以更輕鬆。他們希望減少那些讓人頭痛的檢查和文件，讓商家和當地居民的生活都方便很多。</p><p>為什麼需要這個「重新啟動」的協議呢？其實，自從英國幾年前決定離開歐盟後，兩邊的關係就一直有點尷尬，特別是在北愛爾蘭邊界的問題上。因為大家都希望維持和平，又不能設一個硬梆梆的邊界，所以一直喬不攏。英國首相和歐盟的代表們，過去好長一段時間都在努力談判，希望能找到一個平衡點，既能尊重英國脫歐的選擇，又能確保北愛爾蘭的特殊地位和當地居民的權益。這個協議的達成，顯示雙方都想向前看，結束過去的爭執。</p><p>根據英國首相府的說法，這個「重新啟動」的協議已經拍板定案了。這意味著英國和歐盟之間，在許多重要的合作領域，包括經濟、安全等方面，都有機會開啟一個更穩定、更友好的新篇章。這不是終點，而是新的開始，但至少目前，雙方已經達成共識，準備一起面對未來的挑戰。這對英國和歐盟來說，都是一個重要的里程碑。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "UK-EU Reset Deal Agreed: Downing Street Announces New Agreement",
-    "enContent": {
-      "basic": "...",
-      "intermediate": "...",
-      "advanced": "..."
-    },
-    "vocabulary": [
-      {
-        "word": "reset",
-        "zh": "重新啟動 (chóngxīn qǐdòng) - 就像電腦當機了，我們按一下重新啟動鍵，讓它從頭開始，希望可以解決舊問題，讓一切變得更好。"
-      },
-      {
-        "word": "deal",
-        "zh": "協議 (xiéyì) - 這是兩方或多方坐下來討論後，達成的一個共同決定或承諾，大家說好要一起遵守的規則或方法。"
-      }
-    ],
-    "id": "r-3",
-    "type": "regional",
-    "category": "人文流行",
-    "tagClass": "tag-human",
-    "region": "歐洲",
-    "date": "2026-11-21",
-    "sourceName": "Reuters",
-    "sourceLink": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMFZfOXJRS2RFTTlMenB0cXUxNG1mNnVFaThZUGVfM0J0cnY5ckZmRTZDbWZGVWtWSFBhR3lHMF9ZZWVMOHpOSFNMZjNROTc0Z3JFSkJzaUdXYVpQWmg2T1E5ckIyYk82bXpHUzUzTTRkc1dTX2hzYi12RHVVYUxPM0ExbDRNb29tcVhPdEJaZ3RrUQ?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "特別的觀賽派對：被禁教練邀請球迷一起看南非橄欖球賽",
-    "zhSummary": "南非橄欖球隊的教練伊拉斯謨（Rassie Erasmus）因為過去的行為被禁止參與比賽。但在一場重要的國際賽事中，他想出一個特別的方法，邀請球迷和他一起觀看比賽，展現他與隊伍和球迷的連結。",
-    "zhContent": "<p>南非橄欖球隊有一位非常受歡迎的教練，名叫拉西·伊拉斯謨（Rassie Erasmus）。不過，他因為在過去的比賽中，對裁判的判決發表了比較激烈的言論，而被國際橄欖球總會處罰，禁止參與球隊的任何官方活動，時間長達一年。這表示他不能出現在球場邊、不能指導球員，甚至不能在比賽時坐在替補席上。</p><p>然而，當南非國家隊（他們也被稱為「跳羚隊」或「Boks」）準備迎戰強敵愛爾蘭隊時，伊拉斯謨教練想出了一個創意十足的辦法。他透過社群媒體發布消息，邀請所有支持南非隊的球迷，不是到體育場看球，而是來跟他一起觀看這場備受矚目的國際大賽。他將這個活動取名為「觀賽派對」（watchalong），希望在被禁期間也能和大家一起為心愛的球隊加油。</p><p>這次的禁賽條款，不僅限制了伊拉斯謨教練的在場權利，也讓他不能在比賽期間透過任何方式與球隊進行溝通，包括發送訊息或提供建議。但這次特別的「觀賽派對」，讓教練和球迷們能有個非官方的聚會，一起感受比賽的緊張氣氛。儘管他無法親自到場指導，但他以這種獨特的方式，繼續表達他對球隊的熱情與支持。</p><p>這個活動在球迷間引起了不小的迴響，許多人都覺得這是一個很有趣的點子。伊拉斯謨教練用這種方式，巧妙地繞過了禁令的部分限制，同時也保持了他與廣大球迷之間的聯繫。目前，伊拉斯謨的禁令依然生效，但他透過這種互動，展現了即使身處困境，也能找到方法與大家站在一起的精神。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，伊拉斯謨教練被禁賽的原因是什麼？他又想出什麼方法來「繞過」禁令？",
-      "生活與未來：你覺得伊拉斯謨教練舉辦的「觀賽派對」會對球迷、球隊或他自己造成什麼實際影響？",
-      "獨立思考提案：針對這類因為言行不當而受罰的運動員或教練，你覺得除了禁賽，還可以有什麼更積極的做法來幫助他們改進並繼續貢獻？"
-    ],
-    "enTitle": "Banned Rugby Coach Hosts 'Watchalong' Event for Fans",
-    "enContent": {
-      "basic": "South Africa's rugby coach, Rassie Erasmus, was banned for a year after criticizing referees. For an important match, he invited fans to watch the game with him, creating a special 'watchalong' event to stay connected with supporters and the team.",
-      "intermediate": "Rassie Erasmus, the South African rugby coach, received a one-year ban from official team activities due to his critical comments about match officials. Despite the ban, he organized a unique 'watchalong' event, inviting fans to join him in viewing the national team's crucial game against Ireland, finding a creative way to engage with the rugby community.",
-      "advanced": "Sanctioned for a year following contentious remarks regarding referee decisions, South Africa's Director of Rugby, Rassie Erasmus, orchestrated an unconventional fan 'watchalong' during the Springboks' significant clash with Ireland. This initiative allowed him to circumvent the official ban's limitations on direct team involvement while maintaining a public presence and fostering connection with the supporter base."
-    },
-    "vocabulary": [
-      {
-        "word": "Banned",
-        "zh": "被禁止的，被禁賽的。意思是某人因為做錯事或違反規定，而被限制不能做某件事或參加某個活動。"
-      },
-      {
-        "word": "Coach",
-        "zh": "教練。指在體育運動中，負責訓練和指導運動員，幫助他們提升技能和比賽表現的人。"
-      }
-    ],
-    "id": "r-4",
-    "type": "regional",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "非洲",
-    "date": "2026-11-21",
-    "sourceName": "AP News",
-    "sourceLink": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMEJoczJiX2g4WnFPM0VoMG1KdjREaHNJUE4tR2hvTTY5OTZRb2pQY3hyRlc4Q0JhREQ1a0VpUEJUQUhLX2g1ajdzTThPUS0yUVRCbGotNlp1NVV2MXp5THN0S1FBejRTUzRfODR6T1dnZmVnVktsV2xVWGdObW1ib01iV2VlcERWV19UT2drUTN4VVdHemd6akloOTkwTUVD?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "紅海港口風雲變色！沙烏地聯軍與葉門叛軍互撂狠話",
-    "zhSummary": "中東地區的葉門衝突持續升溫，沙烏地阿拉伯領導的聯軍與胡塞（Houthi）叛軍之間，因為對紅海關鍵港口的控制權，彼此發出嚴厲的轟炸威脅，讓當地情勢更加緊張。",
-    "zhContent": "<p>最近中東那邊又不太平靜了。根據外國媒體報導，在葉門內戰裡對峙的兩大勢力，也就是沙烏地阿拉伯領導的多國聯軍，還有葉門的胡塞（Houthi）叛軍，他們因為控制重要的紅海港口問題，突然開始互相撂狠話，威脅要對對方的港口進行轟炸，讓本來就很緊張的局勢更加緊繃。</p><p>這場嘴上交鋒，是從沙烏地聯軍這邊先開始的。他們先向胡塞叛軍發出警告，表示如果胡塞組織繼續利用紅海沿岸的港口，特別是像荷台達（Hodeidah）這樣的戰略港口來發射飛彈或無人機，威脅周邊地區的安全，那麼聯軍將被迫採取軍事行動，摧毀這些港口設施。隨後，胡塞叛軍也不甘示弱地回擊，他們宣稱如果沙烏地聯軍真的敢攻擊他們控制的港口，他們也會把沙烏地阿拉伯的關鍵港口當作攻擊目標。</p><p>之所以會這樣劍拔弩張，主要是因為這些港口在葉門的內戰中扮演了非常重要的角色。紅海的港口是葉門人道救援物資進口的主要通道，同時也是軍事補給和武器運輸的關鍵據點。沙烏地聯軍指控胡塞叛軍把港口當作軍事基地，從那裡發動攻擊。而胡塞叛軍則認為聯軍的封鎖行動，是為了切斷葉門的物資供應，導致人道危機加劇。</p><p>目前，雖然雙方只是口頭上互相警告，並沒有立即傳出轟炸行動，但這種互相威脅的舉動，已經讓國際社會對葉門衝突的走向感到非常擔憂。這場持續多年的內戰，已經導致當地數百萬人流離失所，而這次的港口危機，更可能讓原本就已經很嚴峻的人道情勢雪上加霜，也讓解決衝突的道路看起來更加遙遠。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Saudi Coalition and Houthis Exchange Threats to Bomb Key Red Sea Ports",
-    "enContent": {
-      "basic": "In Yemen, the Saudi-led coalition and Houthi rebels are threatening to bomb each other's important Red Sea ports. The coalition warned the Houthis not to use ports like Hodeidah for attacks, or they would destroy them. The Houthis then said they would attack Saudi ports if their own were targeted. These ports are crucial for aid and military supplies in the ongoing war, and the threats make the conflict even more serious.",
-      "intermediate": "Tensions in Yemen have escalated as the Saudi-led coalition and Houthi rebels have publicly exchanged threats to bomb strategic Red Sea ports. The coalition issued a warning that if Houthi forces continue to launch missiles or drones from ports such as Hodeidah, they would undertake military action to neutralize these facilities. In response, the Houthi movement declared their readiness to target key Saudi ports should their own be attacked. These ports are vital lifelines for humanitarian aid and military logistics in the prolonged conflict, and the recent threats are heightening international concerns about the war's trajectory and its impact on the humanitarian crisis.",
-      "advanced": "The protracted conflict in Yemen has reached a new apex of volatility as the Saudi-led coalition and Houthi rebels engage in a perilous exchange of threats concerning the bombing of critical Red Sea ports. The coalition's ultimatum posits that continued utilization of strategic ports like Hodeidah by Houthi forces for offensive launches would necessitate retaliatory military action, including the destruction of port infrastructure. The Houthi response was immediate and unequivocal, asserting their intent to target prominent Saudi ports if their own are subjected to attacks. These maritime gateways are indispensable for both humanitarian aid ingress and military resupply in the ongoing civil war, and this latest escalation intensifies international apprehension regarding the conflict's trajectory and the exacerbation of the already dire humanitarian situation."
-    },
-    "vocabulary": [
-      {
-        "word": "coalition",
-        "zh": "聯軍：指由幾個國家或團體為了共同的目標而組成的聯合隊伍。就像大家為了玩遊戲或完成一個任務，集合起來一起行動一樣。"
-      },
-      {
-        "word": "escalate",
-        "zh": "升級：表示情況變得越來越嚴重或更激烈。就像本來只是小爭吵，結果變成大吵架一樣，狀況從輕微變成更嚴重。"
-      }
-    ],
-    "id": "r-5",
-    "type": "regional",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "中東與中亞",
-    "date": "2026-11-21",
-    "sourceName": "Al Jazeera",
-    "sourceLink": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR0lyUzFUbGtKdUpJRmQ5eE1DT3c1QmE1RFdHOTdDNjRHNkVQSEIwSTN6eXVtUllIMFJWM3pWd0g0RTRRRUhhazlIVlY1Y29nelc5Sk93X3hyVng0b1BmV3ZOMWN3bnhNU0NNaGJoaV8wWnNRc01lakY2Zy1ZSWRILXdid2U1cW1Kby05ZkxDTW9XWWNJTG0zMVFEdjk1ZGdURktjODJkWdIBrAFBVV95cUxQUzJzcWRXOGZtQU81NmZYaFNzaklQYzhtdHNUZWVWMUFjVHlPa1dmb0RCN1AxSVZEV0plazBYS09oYmhGNXY4WFZvcVZKU05JT1JMekpfR2pFNWpnUVJ5bHpsbl8xZFRreGdtUkhkWkE2cWZnVEYtbmc0X2VpeldEc21LaXdwU0cteVYtaUlSeFk4bmNYekpXYVc5UUdxd01SMVhGXy1BMXhJcXNx?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "日本科技巨頭軟銀「慘摔」！背後原因竟是「AI退燒」？",
-    "zhSummary": "日本科技投資巨頭軟銀（SoftBank）最近經歷了兩年多來最糟糕的一天，股價大幅下跌。這主要是因為投資人對人工智慧（AI）相關股票的熱情冷卻，在亞洲市場掀起了一波「AI賣壓」，許多科技公司的股票都受到影響。",
-    "zhContent": "<p>嘿，同學們！最近財經新聞有個大事件，就是日本超級有名的科技投資公司「軟銀集團」（SoftBank）的股票，在某一天經歷了兩年多以來最慘的一次下跌。你可以想像，這就像一支表現很好的球隊，突然在一場比賽裡大比分輸掉，讓大家嚇了一跳。這次的股票大跌，其實背後有個重要原因，那就是跟「人工智慧」（AI）相關的股票，在全球市場上突然出現了一股「賣壓」。</p><p>所謂的「賣壓」，就是很多投資人同時決定賣出手上關於AI公司的股票。當這麼多人都在賣的時候，股票的價格自然就會往下掉。而軟銀這家公司，大家都知道它在世界各地投資了非常多跟科技有關的公司，其中當然也包括了許多AI領域的潛力股。所以，當AI相關股票的熱潮開始減退，投資人開始「退場」的時候，軟銀的股票就特別容易受到衝擊，才會在短時間內出現這麼大的跌幅。</p><p>這波「AI賣壓」不只影響了軟銀，其實也波及到了整個亞洲的科技股市場。你可以想成是，當一個流行的趨勢開始改變，相關的東西就會跟著受影響。前一陣子，全球對於AI技術的發展非常看好，許多AI公司的估值都被推得很高，股價也跟著水漲船高。但是，就像任何市場一樣，有時候熱情會太過頭，投資人就會開始重新評估，是不是這些公司的價值真的有那麼高。</p><p>於是，這種重新評估就導致了投資人選擇賣出股票，讓軟銀和許多亞洲科技公司的股價一起下跌。這次事件直接導致了軟銀的市場價值大幅縮水，也提醒了大家，在金融市場裡，即使是再大的公司，也會因為整體趨勢的變化而受到影響。這就是最近發生在日本和亞洲科技市場的一個重要新聞，大家都在密切關注後續的發展。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，軟銀股票下跌的主要原因是什麼？「AI賣壓」又代表什麼意思？",
-      "生活與未來：你覺得這個現象會對投入大量資源發展AI技術的公司造成什麼實際影響？他們會如何應對？",
-      "獨立思考提案：針對這次的「AI賣壓」，你認為投資人或科技公司在面對未來的新興科技趨勢時，可以如何更好地評估風險與機會？"
-    ],
-    "enTitle": "SoftBank Stock Plunges as AI Sell-off Hits Asian Tech",
-    "enContent": {
-      "basic": "SoftBank, a big Japanese investment company, had its worst day on the stock market in over two years. This happened because many investors started selling their shares in companies that focus on Artificial Intelligence (AI). This 'AI sell-off' affected many tech companies in Asia. SoftBank invests a lot in tech and AI, so its stock price dropped a lot when investors sold off these types of shares.",
-      "intermediate": "Japanese tech investment giant, SoftBank, recently experienced its most significant single-day stock decline in over two years. This sharp drop was primarily attributed to a broader market trend known as an 'AI sell-off,' where investors began divesting from Artificial Intelligence-related stocks across Asian markets. Given SoftBank's substantial portfolio of investments in tech and AI companies globally, its shares were particularly vulnerable to this shift in investor sentiment, leading to a considerable decrease in its market value.",
-      "advanced": "SoftBank, the prominent Japanese investment conglomerate, recorded its steepest stock depreciation in over two years, a downturn largely catalyzed by an 'AI sell-off' that permeated Asian technology markets. This phenomenon, characterized by a widespread divestment from Artificial Intelligence-centric equities, directly impacted SoftBank due to its extensive and diversified investment holdings in the global tech and AI sectors. The reassessment of AI company valuations by investors prompted a significant capital outflow, underscoring the interconnectedness of market sentiment with the performance of major investment firms deeply embedded in emerging technological landscapes."
-    },
-    "vocabulary": [
-      {
-        "word": "sell-off",
-        "zh": "賣壓：想像一下大家在拍賣會上突然都把手上的東西賣掉，而不是買進。這就會讓商品的價格快速下跌。在股票市場，當投資人大量賣出某種股票，導致股價下跌，我們就說有「賣壓」。"
-      },
-      {
-        "word": "stocks",
-        "zh": "股票：股票就像你買了一小部分的公司的所有權。如果你買了某家公司的股票，你就是這家公司的小股東。當公司賺錢或大家看好它，股票價格就會上漲；反之，則會下跌。"
-      }
-    ],
-    "id": "r-6",
-    "type": "regional",
-    "category": "科技探索",
-    "tagClass": "tag-tech",
-    "region": "東北亞",
-    "date": "2026-11-21",
-    "sourceName": "CNBC",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV0Z3OWtzZHlQVU5iZEZqYV91VG00Vnd6M2J3dk12bUhiSmNRN21Vc3Z3Q3YyVjZLRDZjZmF4d0t3QWJDNTJzX0VfNzh6QmhueTIyUndyRkRkdWFpclpEcmVsVFpMTjRHeml3UEtQSklzcy12VVRlQ1F6WjcyNEh1UVN3b190d28zY2fSAY8BQVVfeXFMT3pEcUJ3Qmgwb3NFM3BNd1p2Rk5DYmZSaHVZcUxMeWFJZW9DQldzTXlaOHdBQ3Y4ZHhRbWVEZ0xwSVJnT1hOSWhJc0FOXzVvS3JsTWxibE9zc0xTRXlFcThPWkZHb1Fvd2pvNXM4eEtSejFMcm9oYWZXbUFzTWxEaE11ZzlCaWNYRktQUTAyLWM?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "APEC峰會重大消息：越南與俄羅斯同意加深能源合作！",
-    "zhSummary": "越南和俄羅斯兩國領導人在亞太經濟合作會議（APEC）上達成協議，承諾將深化彼此在石油、天然氣等能源領域的合作關係。",
-    "zhContent": "<p>根據國際知名媒體路透社的報導，最近在一個重要的國際會議上，也就是「亞太經濟合作會議」（APEC），越南和俄羅斯這兩個國家的最高領導人碰面了。他們不是聊家常，而是討論了一件對兩國都很重要的事情：如何讓他們在能源方面的合作關係變得更緊密、更深入。</p><p>你可能會問，「能源合作」究竟是什麼意思呢？簡單來說，就是兩個國家一起來處理跟石油、天然氣、電力等資源有關的事情。這次兩國領導人達成的協議，可能是指他們將來會在這些領域有更多的合作，例如共同開發能源項目，或是互相提供技術支援。這項重要的會面與協議是在APEC這個國際大舞台上進行的，代表著這項合作得到了兩國最高層級的確認和承諾。</p><p>國家之間之所以會想加強能源合作，通常是為了確保自己國家的能源供應能夠穩定，不會輕易受到外在因素的影響。對越南來說，這或許意味著能有更可靠的能源來源，來支持國家未來的發展；而對俄羅斯而言，這可能是一個鞏固與亞洲國家關係、並推廣自家能源技術的好機會。這類型的協議往往會牽涉到長期的規劃和大量的投資。</p><p>所以，從這次路透社的報導中我們可以清楚知道：越南和俄羅斯的高層已經達成共識，決定進一步深化他們在能源領域的合作。這項宣布是在國際矚目的APEC會議上發布的，顯示出兩國對這份合作關係的重視。至於這些合作會如何具體執行，以及未來的進展，我們就得持續關注媒體的後續報導了。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Vietnam, Russia leaders agree to deepen their energy cooperation at APEC",
-    "enContent": {
-      "basic": "Vietnam and Russia leaders met. They talked about energy. They agreed to work more together on energy. This happened at a big meeting called APEC.",
-      "intermediate": "The leaders of Vietnam and Russia recently met at the APEC conference. During their meeting, they discussed ways to improve their energy partnership. Both countries agreed to deepen their cooperation in energy sectors like oil and gas. This agreement shows their commitment to stronger ties.",
-      "advanced": "At the recent Asia-Pacific Economic Cooperation (APEC) summit, the top leadership from Vietnam and Russia convened, reaching a significant accord to intensify their collaborative efforts in the energy sector. This strategic decision aims to bolster energy security and foster mutual economic growth between the two nations, signaling a robust commitment to long-term bilateral engagement in critical energy resources."
-    },
-    "vocabulary": [
-      {
-        "word": "cooperation",
-        "zh": "合作：兩個或多個團體、個人一起努力完成某件事。就像同學們分組做報告，大家一起分工努力，就是合作。"
-      },
-      {
-        "word": "leaders",
-        "zh": "領導人：一個國家、組織或團體中，負責帶領大家、做重要決策的人。例如學校的校長或班級的班長，都是一種領導人。"
-      }
-    ],
-    "id": "r-7",
-    "type": "regional",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "東南亞",
-    "date": "2026-11-21",
-    "sourceName": "Reuters",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTDR4ZGYwb28xTWNONkVTUVYtMnVLWUJPVXpRNm1IZEROeGdlaThycDZOSjVUQkRNeUFwSVB4MnRwNzBEWHJJdXdVeUU4SVduMnppR2lQSjVKWGE5LWRCVzdMMTV1a2owN2xiRS1XNmg2ZVBpUXJmdVlzTlhKVXp1NkpadENidnpPTkJtOFVneXljdi1ZRE85eDZxVlBsbTFSUnhWallwNnZMZVFtbnJodzFUX1NMX0RL?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "熱帶氣旋沙維爾來襲！庫克群島那索島進入緊急狀態",
-    "zhSummary": "庫克群島政府為應對即將登陸的強烈熱帶氣旋「賽克隆沙維爾」，宣布對那索島進入緊急狀態，全力保障當地居民的生命財產安全。",
-    "zhContent": "<p>南太平洋的島國庫克群島最近繃緊了神經，因為一個威力強大的熱帶氣旋「賽克隆沙維爾」（Cyclone Xavier）正快速逼近，目標直指群島中的那索島（Nassau）。面對這場即將到來的自然災害，庫克群島政府已經採取了最高層級的應變措施，正式對那索島發布了「緊急狀態」的宣告，以保護島上居民的安全。</p><p>宣布進入緊急狀態，代表著情況非常危急，政府必須立刻動員所有資源來應對。對於那索島的居民來說，這項宣告意味著他們需要盡快做好防颱準備，包括加固房屋、儲備足夠的糧食和飲用水，並配合政府的指示進行可能的撤離。緊急狀態也讓當局有權力執行必要的管制措施，像是疏散居民到安全避難所，或者限制交通，都是為了在風暴來襲時，把人員傷亡和財產損失降到最低。</p><p>那索島是一個地勢較低、面積不大的小島，面對像賽克隆沙維爾這樣強大的風暴，特別容易受到巨浪、暴雨和強風的影響。這些自然力量可能導致嚴重的淹水、建築物損壞，甚至切斷對外交通和通訊。庫克群島的政府與相關單位密切關注著賽克隆沙維爾的移動路徑和強度變化，不斷更新最新的氣象資訊，並透過電台與緊急廣播系統，提醒那索島的居民務必提高警覺。</p><p>目前，那索島的居民已經在政府的協調下，開始進行各項防災準備工作，島上的緊急救援隊伍也嚴陣以待，準備隨時提供協助。隨著賽克隆沙維爾的逼近，那索島的緊張氣氛越來越濃，所有人都希望能平安度過這次的危機。庫克群島政府將持續監測風暴的動態，並在第一時間發布最新的消息，確保居民能根據情況採取最合適的應變行動。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，庫克群島政府為什麼要對那索島宣布緊急狀態？緊急狀態通常會有哪些應變措施？",
-      "生活與未來：你覺得如果一個地方長期受到類似「賽克隆沙維爾」這樣的強烈風暴威脅，當地居民的生活方式會有哪些實際的改變？",
-      "獨立思考提案：針對這次庫克群島那索島的緊急應變，你覺得除了政府現有的措施之外，還可以怎麼做會讓防颱工作更完善，或讓居民更有安全感？"
-    ],
-    "enTitle": "Cook Islands Declares State of Emergency for Nassau as Cyclone Xavier Approaches",
-    "enContent": {
-      "basic": "The Cook Islands in the South Pacific recently declared a state of emergency for Nassau island. This happened because a strong tropical storm, called Cyclone Xavier, is heading straight for it. The government wants to keep everyone on the island safe from the coming storm. Declaring a state of emergency means the situation is very serious. The government can use all its power to help. People on Nassau need to get ready, like making their homes strong and having enough food and water. They might also need to move to a safer place if the government tells them to. Nassau is a small, low island, so it can get badly hit by big waves and strong winds. The Cook Islands government is watching the cyclone closely and telling people what to do. Everyone hopes to stay safe during this time.",
-      "intermediate": "The South Pacific nation of the Cook Islands is on high alert as powerful tropical cyclone Xavier rapidly approaches its small island of Nassau. In response to the impending natural disaster, the Cook Islands government has initiated its highest level of preparedness, officially declaring a 'state of emergency' for Nassau island to ensure the safety of its residents. This declaration signifies a critical situation, empowering the government to mobilize all necessary resources. For the residents of Nassau, it means they must swiftly prepare for the storm, including securing their homes, stocking up on essential supplies like food and water, and complying with potential evacuation orders. Authorities gain the power to enforce critical measures, such as moving residents to shelters or restricting movement, aiming to minimize casualties and damage when the storm hits.",
-      "advanced": "The remote South Pacific nation of the Cook Islands has issued a comprehensive state of emergency for its vulnerable Nassau island as powerful tropical cyclone Xavier bears down on the atoll. This proactive measure, announced by the government, underscores the severe threat posed by the approaching storm and activates the highest level of national preparedness. The declaration grants authorities extensive powers to coordinate a rapid response, including mandatory evacuations, the establishment of emergency shelters, and the implementation of stringent safety protocols. Residents of Nassau are urged to fortify their homes, secure provisions, and adhere strictly to official directives, which may include relocation to designated safe zones. Given Nassau's low-lying topography and limited infrastructure, it is particularly susceptible to the devastating impacts of storm surges, torrential rainfall, and destructive winds. The Cook Islands Meteorological Service is providing continuous updates on Cyclone Xavier's trajectory and intensity, with public safety campaigns being broadcast across the islands to ensure all residents are informed and prepared for the imminent natural hazard. Emergency services are mobilized and poised to render assistance throughout the duration of the crisis, emphasizing the government's commitment to safeguarding lives and property."
-    },
-    "vocabulary": [
-      {
-        "word": "Cyclone",
-        "zh": "賽克隆：它是一種很強的風暴，通常在海洋上形成，會帶來非常大的風、豪雨和巨浪。在亞洲我們常叫它『颱風』，但在不同地區會有不同的稱呼喔！"
-      },
-      {
-        "word": "State of emergency",
-        "zh": "緊急狀態：當一個地方遇到非常嚴重的事情（像是大災害、瘟疫或暴動），政府會宣布「緊急狀態」。這表示情況很危急，政府可以動用特別的權力，做出比平常更嚴格的規定，像是強制大家撤離或限制出入，都是為了趕快解決問題，保護大家的安全。"
-      }
-    ],
-    "id": "r-8",
-    "type": "regional",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "大洋洲",
-    "date": "2026-11-21",
-    "sourceName": "RNZ",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVi1GRzFnX19VckxPTFVqV3Jfak5Pa29MVzVQNWZCOU96ak5oOWQ0SXJNV0tpeDlkWEFaSVlxeURQdHhmS3AtNFBlUjg4WE1hMW5yUGVxZm5oNUZRWmc4SDl3MGtYM0IwSzd5T3p2VVp6T0NTVFBZNTVDOXg5TVhURkVMbXMxOHFyMkJFSHljbEJoNm1oUzl4ZDhzUGl6QWVzck9nN3QtRXJZU1ZETHpuYlVtQlJza0VPM3Z0VGlPZnk?oc=5",
     "isFeatured": false
   }
 ]
