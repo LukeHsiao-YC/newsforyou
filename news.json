@@ -1,5 +1,460 @@
 [
   {
+    "zhTitle": "國內資安風暴持續擴大 金管會統計十月至今已收到六十一件通報",
+    "zhSummary": "金管會公布國內資安通報最新統計，自十月份開始至今，已經累積收到六十一件資安事件通報，顯示相關防護狀況受到各界關注。",
+    "zhContent": "<p>國內的資訊安全防護近期面臨不少挑戰，根據金融監督管理委員會的最新統計數據顯示，從今年十月份開始計算到目前為止，官方已經總共收到高達六十一件的資安事件通報。這些通報涵蓋了不同規模與類型的資安狀況，引起了主管機關與相關單位的密切注意。</p><p>在這些通報案件當中，包含了各種不同形式的系統異常與網路安全威脅。金管會指出，收到通報後，相關單位都依照既定的標準作業流程進行處理與追蹤，確認這些資安事件對整體系統造成的實際影響範圍，並要求受影響的單位採取相對應的補救與防範措施。</p><p>隨著數位工具與網路系統在日常生活與商業活動中的普及，資訊安全的防護難度也隨之增加。這次累積達到六十一件的通報數字，反映出目前在資訊系統的日常維護與防禦上面臨的現實狀況，相關單位正持續檢視並掌握各項通報的後續處理進度。</p><p>針對這波持續累積的資安通報案件，金管會表示將會繼續要求各相關機構落實資訊安全防護工作，並依據相關法規與程序處理後續事宜，確保整體系統的運作能夠維持在安全與穩定狀態。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，主管機關公布的通報數量代表了什麼樣的現況？",
+      "生活與未來：你覺得頻繁發生的資安事件，會如何影響人們使用數位服務的習慣？",
+      "獨立思考提案：面對越來越多的網路安全威脅，你認為機構應該優先加強哪些部分的防護？"
+    ],
+    "enTitle": "Taiwan Financial Regulator Receives 61 Cybersecurity Incident Reports Since October",
+    "enContent": {
+      "basic": "The financial regulator in Taiwan has received sixty-one cybersecurity reports since October.",
+      "intermediate": "Data shows that the regulatory body has accumulated sixty-one security incident reports, prompting ongoing responses.",
+      "advanced": "The Financial Supervisory Commission reported a total of sixty-one cybersecurity incidents since October, highlighting current digital protection challenges."
+    },
+    "vocabulary": [
+      {
+        "word": "Cybersecurity",
+        "zh": "網路安全與資訊安全。指的是保護電腦系統、網路和資料不被未授權的攻擊或竊取。"
+      },
+      {
+        "word": "Regulator",
+        "zh": "主管機關或監管機構。負責制定規則並監督特定行業是否遵守法律的官方組織。"
+      }
+    ],
+    "id": "t-1",
+    "type": "thematic",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "全球",
+    "date": "2026-12-24",
+    "sourceName": "公視新聞",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hOW03dEEzc0JKRDdTQzJvbHNCQzMtWi1wMFVtNXVCMTFXbjlrYzRna2VaWmg5T2xnUnV3dTJPQWgyRVZZNExYZU9CTktrenc?oc=5",
+    "isFeatured": true
+  },
+  {
+    "zhTitle": "世界氣象組織警告：兩千零二十六年將破高溫紀錄，明年可能更熱",
+    "zhSummary": "世界氣象組織最新發布的報告指出，受溫室氣體與聖嬰現象影響，兩千零二十六年將成為有記錄以來最熱的年份之一，而兩千零二十七年甚至可能創下更高的溫度紀錄。",
+    "zhContent": "<p>世界氣象組織近日發布了一項最新的氣候觀察報告，指出地球的氣溫正在持續往上升高。根據他們的數據模型與觀測資料分析，接下來的幾年將會打破過去的氣溫紀錄，其中兩千零二十六年確定會名列史上最熱的年份之一，而緊接著的兩千零二十七年，氣溫更有可能超越前一年，達到更高的數字。</p><p>這份官方報告詳細說明了造成這個現象的主要原因。專家指出，除了人類活動排放的溫室氣體持續累積在大氣中之外，自然發生的聖嬰現象也是推升全球均溫的重要因素。這些因素相互疊加，使得地球系統儲存了更多的熱量，直接反映在世界各地的陸地與海洋溫度測量結果上。</p><p>科學家在報告中強調，全球平均氣溫上升的趨勢並沒有停歇的跡象。過去幾年的氣溫已經不斷刷新歷史紀錄，而這次針對兩千零二十六年與兩千零二十七年的預測，是基於世界各地氣象站長年收集的數據以及超級電腦的模擬計算所得出的客觀結果，並非單純的猜測。</p><p>世界氣象組織公布這項預測數據的同時，也將相關的氣候監測資料提供給各國政府與研究機構作為參考。這項最新的氣候趨勢預測已經正式對外發布，成為目前國際社會掌握未來幾年地球環境變化最重要的官方依據。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，世界氣象組織是依據什麼資料來預測未來兩年的氣溫？",
+      "生活與未來：你覺得氣溫持續升高這件事，會如何直接影響到你每天的生活作息？",
+      "獨立思考提案：面對氣象組織公布的這類科學預測數據，你認為一般人可以從哪些管道進一步了解背後的科學原理？"
+    ],
+    "enTitle": "2026 to be one of warmest years on record, 2027 could be even hotter: World Meteorological Organisation",
+    "enContent": {
+      "basic": "The World Meteorological Organisation says 2026 will be very warm. Next year, 2027, might be even hotter.",
+      "intermediate": "According to a new report from the World Meteorological Organisation, 2026 is on track to be one of the warmest years in history, and 2027 could break those records.",
+      "advanced": "The World Meteorological Organisation has announced that combined factors of greenhouse gas emissions and natural climate patterns mean 2026 will rank among the warmest years on record, with 2027 potentially exceeding those temperature highs."
+    },
+    "vocabulary": [
+      {
+        "word": "temperature",
+        "zh": "溫度。用來表示物體冷熱程度的測量數值，這則新聞主要在討論全球氣溫的變化。"
+      },
+      {
+        "word": "organization",
+        "zh": "組織或機構。指由一群人或國家為了特定目的所組成的團體，例如新聞中提到的世界氣象組織。"
+      }
+    ],
+    "id": "t-2",
+    "type": "thematic",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "全球",
+    "date": "2026-12-24",
+    "sourceName": "CNBC TV18",
+    "sourceLink": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQWJrbVV6VGJ5aDlHR0ZYMGpydUI0OGtXbS01ZHZ0blREVGpMaXNFUmtsVjFYZjIyQ08yQjhHOXhnRmRzZDBYdDlhVDM5Z1RTQkJXMG1vb19Hc0JtRFViZlBzcVh4SHFBc2tmVzhVYmtNY016bS1iZUZtbk5MY1dBWTVJQVUtRENYWk9Ra1lHc1d4cWhNUEVIRW5wZmZndms4REtFNWZVeHRzYng0WVlVc1R0UXQtd210R1Ixck16dlp4VVd6NnBJM1RkVkdoSWJFM1Z4S3ZpNmlMV0FNWllndXFwY3ZKbkJ6aEk1dlc1cEVfWUpMQmdoUNIB_gFBVV95cUxNcEhoSThQNEY5aEdUejBoUlM1dkNmTG1VVlJhdDVEekpDUHliWEkxVGxQazhvbGNkdVJMbVhGakVSR1RRNTR0alhQZ0JxX3dwZmRRdGJ1cTUwR0FzOElETnpYaUZoT19xanBsbG5kem1qZmZ1V1ZoNkU4NkNrLU9IYlFDOG05WjhzUWp1VFZFLUtCVDRaLVBiU216V093NkFfUEpVaTB1UXZaNXJtSTlKRVFTdlNtdlE3VFFNNHR6V2FMOUlDZDJ6RGQ0WHphRENCLXgwRWphVVNvRURLR0RURzZ2c2RyR1h4SENXN04tMDFpUjFXQ1NIYmJnNG51Zw?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "川普時期的美國教育轉變：新國會該如何面對？",
+    "zhSummary": "報導美國前總統川普在任內對國家教育體系造成的重大改變，以及面對這些變革，即將上任的新國會面臨的實際局勢與工作。",
+    "zhContent": "<p>美國公立學校系統在過去幾年經歷了顯著的政策轉向。根據美國公共廣播電台NPR的報導，在前總統川普執政期間，聯邦政府對教育領域的方針和資金分配方式出現了許多重大調整。這些政策不僅改變了學校的日常運作，也引發了各界對於聯邦政府在教育上應該扮演什麼角色的激烈討論。</p><p>在川普主政的四年裡，教育部的政策重點產生了明顯變化。當時的政府大力推動學校選擇權，鼓勵學生使用公共資金前往私立學校或宗教學校就讀。此外，聯邦官員也試圖減少聯邦政府對地方學校的干預，並在課程內容、學生權益以及防疫規範等議題上，與許多州政府及地方學區產生了意見分歧與法律訴訟。</p><p>隨著美國政治局勢的更迭，新一屆的國會議員即將走馬上任，教育政策再度成為華府討論的焦點。國會議員們必須面對川普時期留下的各種教育爭議，包含聯邦預算的編列、學生貸款的處理方式，以及學校是否應該教授特定歷史議題等法案。共和黨與民主黨在這些問題上各有堅持，雙方對於聯邦教育經費的流向有著截然不同的看法。</p><p>目前，新國會的委員會正在審查各項與教育相關的法案，並準備針對聯邦教育部的未來職能展開辯論。隨著黨派協商的進行，這些政策將直接影響全美各地的學校預算分配與行政運作，而國會最終通過的法案將決定美國教育體系接下來的發展方向。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中提到的教育政策改變，主要牽涉到哪兩個政治黨派的意見衝突？",
+      "生活與未來：你覺得聯邦政府減少對地方學校的干預，會對學生在學校上課的內容造成什麼實際影響？",
+      "獨立思考提案：針對學校選擇權的政策，你認為公立學校的經費是否應該分給私立學校？"
+    ],
+    "enTitle": "Trump upended education in America. What can a new Congress do about it?",
+    "enContent": {
+      "basic": "Former President Trump made big changes to education in America.",
+      "intermediate": "During his term, the administration shifted education policies, pushing for school choice and less federal control.",
+      "advanced": "Now, the newly elected Congress faces the challenge of addressing these profound shifts in federal education policy and budget allocation."
+    },
+    "vocabulary": [
+      {
+        "word": "Congress",
+        "zh": "國會。美國負責制定法律的最高立法機構，由參議院和眾議院組成。"
+      },
+      {
+        "word": "Policy",
+        "zh": "政策。政府、政黨或機構為了處理特定事務而訂定的方針或計畫。"
+      }
+    ],
+    "id": "t-3",
+    "type": "thematic",
+    "category": "人文流行",
+    "tagClass": "tag-human",
+    "region": "全球",
+    "date": "2026-12-24",
+    "sourceName": "NPR",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFRxREZOcEVuY2dDRFZuMHp6ZElWZFFQWVVGQy1FdmNvdzVFRk1rR0gxOTlnenZHRF9sSDNzOEtLTEVaV0tBWXlMdjlMYWNmUWlkVFFzMjdyVlpBdmYzQVAxQ01ZVnZGYzEwTkdSX2Roa05mTlBPTk1ySFBZTUdkSzRzbnJxaE1OeVFvMmZjbWJWWC1HT25POXI3VDZremRnV1E?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "歐洲打算靠工廠實力，在AI機器人賽局中迎戰美中兩國",
+    "zhSummary": "歐洲正試圖利用其在工業製造領域的深厚經驗，發展人形機器人，藉此在由美國與中國主導的AI人工智慧與機器人競賽中急起直追。",
+    "zhContent": "<p>在全球人工智慧與機器人技術的發展浪潮中，歐洲正將目光轉向自己最擅長的領域。根據路透社的報導，歐洲各國與相關企業正試圖利用數十年累積下來的工廠製造經驗與技術，投入人形機器人的研發與生產，希望能在目前主要由美國和中國領先的機器人競賽中，找到屬於自己的競爭優勢與突破口。</p><p>長期以來，美國在人工智慧軟體與核心演算法的開發上占據優勢，而中國則在硬體製造的速度與規模上表現亮眼。相較之下，歐洲雖然在純軟體領域的聲量較小，但在機械工程、精密儀器製造以及汽車與工業自動化等傳統工廠技術上擁有扎實的根基。許多歐洲工程師與新創公司認為，將這些精細的工廠技術與先進的AI軟體結合，正是歐洲追趕美中兩國的最佳機會。</p><p>報導指出，歐洲的多家新創公司已經開始實踐這個策略，他們專注於開發能夠直接在工廠產線工作的雙足或多足機器人。這些機器人不僅需要依靠AI來理解周遭環境，更需要具備歐洲製造業向來重視的精確度與耐用性。透過與各大傳統製造工廠合作，這些機器人能夠在真實的生產環境中進行測試與學習，累積大量的實際運作數據。</p><p>目前，這場由歐洲推動的製造業轉型與機器人研發計畫仍在持續進行中。各家企業正積極爭取資金與技術整合，試圖證明傳統工業基底能夠成功轉化為迎戰次世代AI機器人浪潮的關鍵籌碼，為全球機器人市場帶來新的變數。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中，歐洲選擇了什麼樣的優勢來對抗美中兩國在機器人領域的領先？",
+      "生活與未來：你覺得傳統工廠的製造經驗，對於發展新型態的人形機器人會有什麼實際的幫助？",
+      "獨立思考提案：面對不同國家在科技發展上的強項，你認為一個地區該如何找出自己的獨特定位？"
+    ],
+    "enTitle": "Europe bets on factory know-how in AI robot race against US, China",
+    "enContent": {
+      "basic": "Europe is using its manufacturing experience to build AI robots to compete with the US and China.",
+      "intermediate": "To catch up in the global robot race dominated by the US and China, European companies are leveraging their deep industrial know-how and factory expertise to develop advanced AI-powered humanoid robots.",
+      "advanced": "Seeking to carve out a competitive edge in the global artificial intelligence landscape, European industries are banking on their legendary engineering and factory heritage to develop humanoid robots that can rival innovations from the United States and China."
+    },
+    "vocabulary": [
+      {
+        "word": "manufacturing",
+        "zh": "製造業或製造過程。指將原材料透過加工或組裝變成商品的產業。"
+      },
+      {
+        "word": "humanoid",
+        "zh": "人形的。用來形容外觀或動作像人類的機器人。"
+      }
+    ],
+    "id": "t-4",
+    "type": "thematic",
+    "category": "科技探索",
+    "tagClass": "tag-tech",
+    "region": "全球",
+    "date": "2026-12-24",
+    "sourceName": "Reuters",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "快樂的時光為什麼總是過得特別快？科學家揭開時間感知的真實原因",
+    "zhSummary": "BBC Science Focus Magazine 報導了一項最新科學研究，揭示當人們感到快樂時，主觀上的時間過得比較快，但原因並非過去大家所猜想的那樣。",
+    "zhContent": "<p>你一定有過這樣的經驗，當你在玩電動或是和朋友開心聊天的時候，會覺得時間好像瞬間就溜走了。這句俗諺說快樂的時光總是過得特別快，現在科學家透過實驗證實了這確實是人類大腦運作的普遍現象，而且他們找到了背後的實際運作機制。</p><p>來自英國與其他地區的研究團隊針對人類的時間感知能力展開了一系列實驗。在過去，心理學界普遍認為這種現象是因為大腦在專注於好玩的事情時，分心了，導致我們沒有去計算時間的流逝。科學家找來了受試者，透過追蹤他們在進行不同樂趣活動時的腦部活動與主觀時間估算，來檢驗這個長久以來的假設。</p><p>研究結果發現，真實的原因跟我們原本想像的不太一樣。大腦並不是因為單純的分心而漏掉了時間的計數，而是當人們處於高度正向的情緒狀態時，大腦內部的處理速度與注意力分配方式會發生改變。這種改變直接影響了我們的主觀感受，使得鐘錶上的物理時間在我們的感覺裡被大大壓縮了。</p><p>這項研究的負責人表示，這項發現釐清了情緒如何直接干擾人類大腦的時間測量系統。實驗數據顯示，不管參與者進行的是哪一種休閒活動，只要愉悅程度達到一定標準，時間過得比較快的現象就會穩定出現，這項成果已經發表在相關的科學期刊上。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則科學報導中，科學家是透過什麼方式來驗證人類對時間的感覺？",
+      "生活與未來：你平常在做哪些事情的時候，會感覺時間過得特別快或特別慢？",
+      "獨立思考提案：如果人類可以自由控制大腦對時間的感知，你覺得這項能力會帶來什麼樣的改變？"
+    ],
+    "enTitle": "Time really does fly when you are having fun, experts find - but not for the reason you think",
+    "enContent": {
+      "basic": "Scientists found out why time flies when we are having fun.",
+      "intermediate": "A recent study in BBC Science Focus Magazine explains that our brain changes how it measures time when we experience happy emotions.",
+      "advanced": "Researchers have discovered the neurological mechanisms behind the common phenomenon where enjoyable activities make subjective time pass much faster than it actually does."
+    },
+    "vocabulary": [
+      {
+        "word": "perception",
+        "zh": "感知。在這裡指大腦接收並解釋外在資訊與時間的方式。"
+      },
+      {
+        "word": "mechanism",
+        "zh": "機制。指事情是如何運作或發生的背後原理。"
+      }
+    ],
+    "id": "t-5",
+    "type": "thematic",
+    "category": "趣味溫馨",
+    "tagClass": "tag-fun",
+    "region": "全球",
+    "date": "2026-12-24",
+    "sourceName": "BBC Science Focus Magazine",
+    "sourceLink": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wN2tjQ1RQZzZjYXBNNjJfUjh2VURMZWlQTzRCYzJ3VTRjR3VnT0djbWMyYzB4RkNlcmJuX1R5V2xTSEZxX05mZDdLN25OYTg5b1JoRWNoaXQ3VjI1aVhrTktjMlQteEY3Ym5EaWtNX19aOG8?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "美國耶誕節禮物價格上漲！玩具通膨現象席捲而來",
+    "zhSummary": "根據半島電視台報導，美國今年的耶誕節禮物價格受到通膨影響而全面上漲，許多家長在購買玩具時面臨更高的花費。",
+    "zhContent": "<p>近期美國媒體報導了一個名為玩具通膨的新現象，這個詞彙是用來形容今年耶誕節禮物價格的明顯上漲。隨著年底購物季的到來，許多準備購買禮物的民眾發現，市面上的熱門玩具價格比過去還要昂貴，這讓許多家庭在挑選禮物時必須重新計算預算。</p><p>根據外媒報導，造成這波價格上漲的原因主要與整體經濟環境有關。過去一段時間裡，商品的製造成本、運輸費用以及原物料價格都出現了波動。這些累積的成本最終反映在零售價格上，導致玩具製造商和商家不得不調高商品的售價，以維持營運成本。</p><p>玩具產業的相關分析指出，不只是大型的電子玩具或進口玩具受到影響，連一些日常常見的積木、桌遊和絨毛娃娃，其價格也都有所調整。零售商為了應對這些成本壓力，紛紛減少了往年常見的折扣幅度，使得消費者在結帳時很難像過去一樣買到便宜的商品。</p><p>面對價格上漲的情況，美國的家長和消費者組織紛紛調整了他們的購物計畫。有些人選擇提前在特價活動時購買，有些人則開始尋找價格較為親民的替代品，來因應今年耶誕節禮物價格上漲帶來的實際開銷壓力。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中提到的玩具通膨現象，主要是受到哪些具體因素的影響？",
+      "生活與未來：你覺得這個價格改變會對一般家庭的過節習慣造成什麼實際影響？",
+      "獨立思考提案：面對商品價格上漲，你覺得消費者和商家可以採取什麼樣的因應方式？"
+    ],
+    "enTitle": "Toyflation hits Christmas gift prices in US",
+    "enContent": {
+      "basic": "Toy prices in the US are going up for Christmas because of inflation.",
+      "intermediate": "A new phenomenon called toyflation is affecting Christmas gift prices across the United States, making popular items more expensive for shoppers.",
+      "advanced": "Recent reports from Al Jazeera highlight how broader economic pressures and rising production costs have converged to drive up holiday toy prices in the US market."
+    },
+    "vocabulary": [
+      {
+        "word": "Inflation",
+        "zh": "通貨膨脹。指的是整體物價水準在一段時間內持續上漲，導致錢的購買力變少。"
+      },
+      {
+        "word": "Retailer",
+        "zh": "零售商。指直接將商品賣給一般消費者的商店或企業。"
+      }
+    ],
+    "id": "r-1",
+    "type": "regional",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "北美洲",
+    "date": "2026-12-24",
+    "sourceName": "Al Jazeera",
+    "sourceLink": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMDUwUnl4eFJhS3p0RUs3eXJQM0dmQ2xPaWFzRFFOZlFDNy1xMG1VV3poeXpmc25DOUNsMnZjRjdMbHJhSHc3RURlQVlkQjh4dlJjYmpzMzB5SUM5SWF6UGtOUUplejJ2NTdqOV84c05EVEhUZmdNaTNuQzJrekViV2g5RFpMN0x5X3hiTzlxb1NRc3FmOFQ0aEdtQdIBoAFBVV95cUxNUl9NWTZQa2MzQ2xqNENVb1BjYXZYekw2S3BZSU55ZmM5bUY4ZGpxaEJBTnhVU2RsVzFSdVcwWjVhSDNSazk0N2RJRnZ1bXZTUWNkQnNDWGpvZ05QdmVBT0JzS2xSU0Z3UFRkR0w4WXpHR0NjbGpSei04WEFYMHdzRnpvSEhTclFrOEJvREhzSy1IdDRQbkdEbWxzTUZkbWg2?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "美國工作許可證大塞車，國際畢業生面臨茫然未來",
+    "zhSummary": "近期許多從美國大學畢業的外國學生，因為官方核發工作許可證的時間嚴重延誤，導致他們在尋找工作與留下來的計畫上面臨極大的不確定性。",
+    "zhContent": "<p>對許多選擇到美國留學的國際學生來說，畢業後留在當地累積工作經驗是人生規劃的重要一步。然而，根據英國廣播公司的報導，美國政府負責處理外國畢業生工作許可證的相關單位，近期正面臨嚴重的行政延誤。這使得大批剛步出校園的年輕人，在等待官方文件的過程中，陷入了無法順利上工的窘境。</p><p>按照美國的規定，持有學生簽證的外國畢業生如果在畢業後想留在美國實習或工作，必須向移民局申請俗稱工作許可證的文件。過去這項申請雖然需要時間審核，但通常都能在合理的期限內完成。但從去年開始，申請案件數量激增，加上審核人力不足與行政流程的調整，導致等待時間大幅拉長，許多學生的審核期甚至超過了原本預期的好幾個月。</p><p>面對這樣的狀況，許多企業雖然願意錄用這些國際畢業生，卻因為他們無法在期限內提供合法的工作證明，而不得不暫緩錄用程序，甚至取消工作機會。對畢業生來說，這不僅打亂了他們的職涯起步，也讓他們必須面對簽證過期必須離境的壓力。美國移民局則表示，他們已經注意到案件積壓的問題，並正在嘗試透過增加人手與優化數位系統來加快處理速度。</p><p>儘管官方單位承諾會盡快處理積壓的案件，但對於目前正在等待許可證的畢業生而言，每天依舊充滿變數。有些人因為遲遲等不到證件而耗盡了積蓄，有些人則被迫放棄好不容易爭取到的工作機會，打包行李返回原籍國。這場行政延誤所造成的影響，目前仍在持續擴大當中。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，國際畢業生面臨的最大困難是什麼？",
+      "生活與未來：你覺得行政效率的延誤會對個人的生活計畫造成什麼樣的實際影響？",
+      "獨立思考提案：如果你是處理這類行政事務的主管機關，你會採取什麼具體措施來解決案件積壓的問題？"
+    ],
+    "enTitle": "International graduates in US face uncertain futures amid work permit delays",
+    "enContent": {
+      "basic": "International graduates in the US are facing work permit delays, causing uncertainty for their future jobs.",
+      "intermediate": "A massive backlog in work permit processing by US immigration authorities has left many international graduates stranded without legal documents to work.",
+      "advanced": "Amid unprecedented administrative bottlenecks and surging application volumes, international graduates in the United States are confronting precarious career trajectories as work permit authorizations stall indefinitely."
+    },
+    "vocabulary": [
+      {
+        "word": "Graduates",
+        "zh": "畢業生。指完成學校學業、獲得學位的人。"
+      },
+      {
+        "word": "Permit",
+        "zh": "許可證。官方發給的正式文件，允許某人做某事。"
+      }
+    ],
+    "id": "r-2",
+    "type": "regional",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "南美洲",
+    "date": "2026-12-24",
+    "sourceName": "BBC",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44MGZvQ0VNZDdmdF8wd2lEeWg1MEQxbzdRWjF0ZVl0enNJLU1pTHYxZlBzMVRKR2xjTVRzMFg2ZDNrRmt3d0hqcjBzTGE1ZDRsWld5Z3F2U0ktaUU?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "歐盟向美國發聲：反對限制人工智慧晶片的新規定",
+    "zhSummary": "歐盟近期公開表達對美國最新人工智慧晶片出口管制措施的不滿，認為這些限制超出了合理範圍。",
+    "zhContent": "<p>最近在科技界發生了一場關於人工智慧晶片的國際討論。事件的起因是美國政府為了國家安全與技術領先，計畫推出更嚴格的出口管制措施，限制特定高效能人工智慧晶片流向特定國家與地區。這些晶片是目前訓練大型人工智慧系統不可或缺的核心硬體，因此相關規定一出，立刻引起了全球科技產業的高度關注。</p><p>面對美國的最新舉動，歐盟官方近期正式向美國表達了反對與擔憂。歐盟貿易部門官員指出，這些由美國單方面制定的出口限制，不僅可能干擾全球半導體的正常供應鏈，也直接影響到歐洲企業在全球市場上的公平競爭權利。歐盟認為，科技發展應該基於國際合作與透明的規則，而不是透過單邊的出口禁令來影響其他國家的商業運作。</p><p>在實際細節方面，美國的管制草案擴大了對晶片設計軟體、製造設備以及高算力晶片的出口審查。這意味著許多跨國企業在銷售或運送相關產品時，必須獲得美國政府的特別許可。歐盟官員在與美方交涉時強調，這種做法會增加歐洲企業的行政負擔，並可能促使其他國家加速發展自主的半導體技術，從而改變原有的全球科技生態。</p><p>目前這項爭端仍在持續協商中，雙方的貿易代表正透過外交管道試圖尋找共識。美國強調國家安全考量不容妥協，而歐盟則堅持維護自身經濟利益與多邊貿易規則。這項政策最終會如何調整，仍需視後續雙邊官方會談的進展而定。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，歐盟反對美國新規定的主要理由是什麼？",
+      "生活與未來：你覺得跨國之間的科技規定會如何影響日常使用的電子產品？",
+      "獨立思考提案：當國家安全與自由貿易發生衝突時，你認為應該如何平衡？"
+    ],
+    "enTitle": "EU pushes back against new US export controls on AI chips",
+    "enContent": {
+      "basic": "The European Union is objecting to new US rules on exporting AI chips.",
+      "intermediate": "The EU has raised concerns over the latest US export restrictions targeting artificial intelligence hardware, arguing it impacts global supply chains.",
+      "advanced": "Brussels has formally pushed back against Washington's unilateral export controls on advanced semiconductors, highlighting potential disruptions to international trade and market competition."
+    },
+    "vocabulary": [
+      {
+        "word": "Export",
+        "zh": "出口。指將自己國家的商品或技術賣到其他國家去的商業行為。"
+      },
+      {
+        "word": "Semiconductor",
+        "zh": "半導體。一種導電能力介於導體與絕緣體之間的材料，是製作電腦晶片和電子產品的核心元件。"
+      }
+    ],
+    "id": "r-3",
+    "type": "regional",
+    "category": "人文流行",
+    "tagClass": "tag-human",
+    "region": "歐洲",
+    "date": "2026-12-24",
+    "sourceName": "DW.com",
+    "sourceLink": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWN3Yk82dlNUVzJUd09ENUhCZV9Tbk5udnI5ZXJsVWQ1OHlmSVRkNlpDYzZrREE2aTdsc3VKOVNsa1ktWnVaVzBfLUt1LWp4clM4S3N3TmhidzIxcndmam1SSFRuOG53Ym5iVk5DeWtfWDVqLVdoQ0RWaEprWkhNZ2poZkY1akNnXzRlU3JyMEtTdWs00gGUAUFVX3lxTFBzVzYzZTM0QXRRMzBaaFZUQzRhMHZYNFNGMi1OX3B3Rzl6WVJOR3BqV19GUjhhYVZjcUxweE5qUEI0amVEVVlQQW5ucTF6MzNYTW5EeFVoSHVuVVJISXBmSW5WYWV2V1ZCenlsbUktWFBjLW9QQVBfblo2SjV3d21CT0Q3X3Y2eVlScXdId0xXZEJJQmM?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "南非酒莊傳出農藥殘留爭議：歐盟禁用藥物卻在農場工人身上驗出",
+    "zhSummary": "外媒報導指出，南非部分酒莊的農場工人經檢驗後，體內被發現含有歐盟早已禁止使用的農藥成分，引發外界對雙重標準與勞工健康的關注。",
+    "zhContent": "<p>英國衛報近期報導了一則關於南非葡萄酒產業的調查新聞。根據人權組織與研究人員的檢測結果顯示，南非部分酒莊的農場工人在工作過程中，體內殘留了特定農藥成分。這些被驗出的化學物質，事實上已經在歐盟地區遭到全面禁止使用，原因是由於這些農藥對人體健康與環境存在潛在風險。</p><p>這項調查針對南非多個主要葡萄酒產區的農場進行採樣與檢驗。檢測報告指出，長期在葡萄園工作的員工，在日常噴灑農藥與農事作業中，經常接觸到含有這些有害成分的化學藥劑。由於防護裝備不足或缺乏完整的安全宣導，導致這些有毒物質透過皮膚接觸或呼吸道進入工人體內。</p><p>面對這樣的檢測結果，相關人權團體與勞工權益組織公開批評這是一種雙重標準。批評者認為，歐盟國家一方面禁止在自己國內使用這些高風險農藥以保護當地環境與消費者，另一方面卻又從使用這些禁藥的國家進口農產品，這形同將農藥帶來的健康風險轉嫁給勞動條件相對弱勢的南非工人。</p><p>不過，南非當地的葡萄酒產業協會與部分酒莊業者則對此數據提出不同看法。他們表示，當地的農業操作一直符合南非國家法規的標準，並且強調正在積極改善農場的勞動安全與衛生條件。目前相關調查與各方的協商仍在持續進行中，以釐清具體的責任歸屬與後續的改善方案。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，歐盟與南非在農藥使用上存在什麼樣的差異？",
+      "生活與未來：你覺得跨國農產品貿易中，對於勞動權益與健康標準應該由誰來把關？",
+      "獨立思考提案：針對不同國家法規標準不一致的情況，你認為可以透過什麼方式來解決？"
+    ],
+    "enTitle": "South African wine farm workers test positive for pesticides banned in EU",
+    "enContent": {
+      "basic": "Workers on some South African wine farms were found to have banned pesticides in their bodies.",
+      "intermediate": "A recent investigation revealed that farm workers in South Africa tested positive for chemicals that are illegal in the European Union.",
+      "advanced": "The Guardian reported a blatant double standard as South African vineyard workers showed traces of pesticides prohibited within the EU due to health concerns."
+    },
+    "vocabulary": [
+      {
+        "word": "Pesticide",
+        "zh": "農藥。用來殺死害蟲以保護農作物的化學藥劑。"
+      },
+      {
+        "word": "Banned",
+        "zh": "被禁止的。官方因為安全或法律考量，不允許使用的狀態。"
+      }
+    ],
+    "id": "r-4",
+    "type": "regional",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "非洲",
+    "date": "2026-12-24",
+    "sourceName": "The Guardian",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUEtwLWZmYjF0QnZKZEctaXZ5eUoxVkZSTFF1ZTZTM0lZVmZlV0dqN2MzYXIzVTdKb19nRDdNZm5Rc0lhcXF1dnRWdU5hb05QTGdjLWxmOHhoX18tcmtTSHFIejB4ZnpvUlV2bXZzeDI5bVM5VGFhVTBwS21MVUhCaGZib2lySm5xcWNVem1DTUxlOE9kYlBfc2FESHpEZTE2VS0zMloxcGc4LUhyaEx6eHdBN3pPbnpsSjVZMlR4WXpvWXVYNlQtc2IyNA?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "沙烏地領導的多國聯機空襲葉門胡塞武裝，聯合國警告塔伊茲面臨飢荒",
+    "zhSummary": "沙烏地阿拉伯領導的多國聯軍針對葉門胡塞武裝組織發動空襲，同時聯合國發出嚴重警告，指出葉門城市塔伊茲正面臨嚴重的飢荒威脅。",
+    "zhContent": "<p>阿拉伯半島南端的葉門局勢持續緊張，沙烏地阿拉伯領導的多國聯軍近日針對葉門境內的胡塞武裝組織目標發動了多起空襲行動。這次軍事行動是當地長期武裝衝突的一部分，雙方在多個地區展開激烈的交火與對抗，導致區域情勢進一步升級。</p><p>在軍事衝突不斷擴大的同時，聯合國針對葉門的人道主義狀況發布了最新警告。聯合國官員指出，葉門西南部的重要城市塔伊茲目前正面臨極度嚴峻的飢荒危機。由於持續的戰鬥與封鎖，當地的糧食、醫療物資以及飲用水都極度缺乏，居民的基本生活陷入困境。</p><p>聯合國的報告顯示，當地的衝突嚴重阻礙了救援物資的運送。人道救援機構無法順利進入塔伊茲等受災最嚴重的地區，導致許多平民無法獲得足夠的食物與藥品。國際組織多次呼籲衝突各方開放人道走廊，讓救援物資能夠順利送達需要幫助的平民手中。</p><p>面對國際社會的呼籲，沙烏地領導的多國聯軍與胡塞武裝組織目前仍未達成停火協議。軍事行動與人道危機在葉門同時上演，當地的局勢發展仍然受到國際社會的持續關注。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，軍事衝突如何直接影響到當地一般平民的日常生活？",
+      "生活與未來：當救援物資無法順利送達時，你認為國際組織通常會採取哪些實際步驟來協調？",
+      "獨立思考提案：如果你是國際人道救援組織的工作人員，面對戰亂地區，你會優先處理哪一種物資的運送？"
+    ],
+    "enTitle": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+    "enContent": {
+      "basic": "The Saudi-led coalition launched airstrikes against Houthi targets in Yemen as the UN warned of a famine in Taiz.",
+      "intermediate": "Amid ongoing military conflicts between the Saudi-led coalition and Houthi forces, the United Nations has raised alarms over severe food shortages and potential famine in the city of Taiz.",
+      "advanced": "The escalation of hostilities involving the Saudi-led coalition and Houthi positions has severely hampered humanitarian efforts, prompting the United Nations to issue dire warnings regarding imminent famine conditions in Taiz."
+    },
+    "vocabulary": [
+      {
+        "word": "Coalition",
+        "zh": "聯合陣線或同盟。在此新聞中指由多個國家組成的軍事聯盟。"
+      },
+      {
+        "word": "Famine",
+        "zh": "飢荒。指某個地區長時間嚴重缺乏食物，導致許多人面臨飢餓與生存危機。"
+      }
+    ],
+    "id": "r-5",
+    "type": "regional",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "中東與中亞",
+    "date": "2026-12-24",
+    "sourceName": "Al Jazeera",
+    "sourceLink": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeHd2dnQ0TmpvM2w0amJqeHhHSlh4bHo0dVBFVkg1aHBodFRHY212R1dZTWJMRjI1S0Jwa2RzbFNRZzFtOFZvV2l6OVRFRUdJZUZFdVc0a1lUZWhMaU9GeHRCdGJTdE8yOVJUX1JySUpkSkl4aWpJaTdOVEk5WWdzdlVBRWVZYkF5TDZlVXNUT0s0Rk5kSlR1dUtpRDczWGpCNTdoTU1zazA3RDByalpQMtIBtgFBVV95cUxObmlobFRXbk9rckpBdDJIdEFsOFU1eXdFSU0xbzRvcEtPWEkyZ25XR0p1VTU0R216d3dXbERYN2pEcjZGQjN4OUY0XzhjWkJGXzl5U1BSMWliWHlDM1Rncy1veENrbDRwZ3RGYWNtdUJNM0poTzFvektOU2VnU1BZakRZaHBBQXRUMlU1RHZZT3ExaW1vdzk1RFhRMEpvRl81dEhFT3BhdkpjQldIT1lQcWRNTEQydw?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "機器人走入亞洲日常生活：一場正在發生的科技競賽",
+    "zhSummary": "CNBC報導指出，亞洲各地正掀起一股將機器人帶入日常生活與工作場域的熱潮，從餐廳服務到日常雜務，各大企業與新創公司都在積極推進這項技術的實際應用。",
+    "zhContent": "<p>根據CNBC的報導，亞洲各國正在加速推動機器人技術進入日常生活。這項發展不再只是停留在實驗室裡的科幻想像，而是實際出現在街頭、餐廳和辦公大樓裡的商業活動。許多科技公司和新創團隊正投入大量資源，開發能夠協助人類處理日常事務的機器人系統，試圖在市場中搶佔先機。</p><p>在實際應用方面，這些機器人出現在各種不同的場景中。有些被設計來負責餐飲業的送餐與清潔工作，有些則在物流倉庫中協助搬運貨物。報導指出，推動這股競賽的主要原因包括勞動力短缺以及自動化技術的成熟。企業為了維持營運效率，開始尋求機器人來分擔重複性高或勞動強度大的工作。</p><p>不過，要將機器人全面融入日常社會仍面臨不少挑戰。開發商必須確保機器人在公共空間運作時的安全性，同時也要克服高昂的製造成本和技術維護問題。許多工程團隊正針對這些障礙進行改良，透過人工智慧與感測技術的升級，讓機器人能夠更靈活地應對複雜的人類環境。</p><p>目前，這場競賽的最終格局尚未底定。各大企業仍在不斷測試市場反應並調整產品功能，各國政府對於相關技術的法規和標準也還在逐步建立中。這項發展正持續改變亞洲多個城市的商業運作模式與服務型態。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中提到的機器人應用，主要解決了哪些現實生活中的問題？",
+      "生活與未來：你覺得將機器人導入日常服務，會對我們的生活帶來什麼實際上的轉變？",
+      "獨立思考提案：針對機器人走入日常所帶來的挑戰，你認為開發商應該優先解決哪一個問題？"
+    ],
+    "enTitle": "Beyond the hype: The race to bring robots into everyday life in Asia",
+    "enContent": {
+      "basic": "Asia is racing to bring robots into everyday life.",
+      "intermediate": "Companies are competing to integrate robots into daily services and workplaces across Asia.",
+      "advanced": "The pursuit of deploying practical robotics in everyday scenarios highlights a major shift in Asian industries facing labor constraints."
+    },
+    "vocabulary": [
+      {
+        "word": "Robot",
+        "zh": "機器人。指能夠自動執行複雜操作或日常工作的機械裝置。"
+      },
+      {
+        "word": "Automation",
+        "zh": "自動化。指使用機器或電腦系統來代替人力完成工作。"
+      }
+    ],
+    "id": "r-6",
+    "type": "regional",
+    "category": "科技探索",
+    "tagClass": "tag-tech",
+    "region": "東北亞",
+    "date": "2026-12-24",
+    "sourceName": "CNBC",
+    "sourceLink": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrWVVvT3UtQnEySFRoSEpGZ3VFN0xnZzNVbTR3Wmk5cHFjbEE2UVhaR3RLdlNZdThSWHdJRlhFU3ZYWndRR1pmTHRqd1NkLWsxTDNyV2dPTnNuZjJQNjZmYUJnTkYyR1o0allKU2Vn0gFzQVVfeXFMTVBycVN4OFZOOE9BN2djNmVEcW9nSmp3ZVlIWWVzRmx0RVE2Yk1lRk1jQldJaXlUVWpxWmpNc09GODNsemRVaE1XOVF2d2owcmVxSEFTWjZQRU9hYTNGUlJ1bFQ2dWttVW5HdlJwUl9SRmJ3NA?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "泰國央行維持利率不變，暗示明年可能調整",
+    "zhSummary": "泰國中央銀行宣佈維持基準利率在百分之二點五不變，並表示隨著經濟情勢變化，明年的貨幣政策有可能會做出調整。",
+    "zhContent": "<p>泰國中央銀行在最近的例行會議中做出決定，維持關鍵的基準利率不變。這項決策符合許多市場分析師此前的預期，讓當前的借貸成本暫時維持在相同的水平，沒有向上調升也沒有調降。</p><p>在公布利率決策的同時，泰國央行官員對外說明了目前的經濟狀況。他們評估了國內外的各種經濟數據，包含通膨率的變化以及觀光業和出口等主要經濟動能的表現，認為現階段維持利率是合適的作法。</p><p>不過，泰國央行也透過官方聲明透露了接下來的政策動向。官方表示，考量到未來全球經濟局勢的波動以及國內市場的實際需求，貨幣政策在明年確實存在調整的可能性，端看接下來的數據表現而定。</p><p>隨著這項決策出爐，泰國的基準利率目前暫時定格。市場與相關金融機構將繼續密切關注泰國央行後續發布的經濟預測，以及明年實際的利率調整動向。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中，泰國央行調整利率的依據是什麼？",
+      "生活與未來：你覺得基準利率的變動會如何影響一般人的貸款與存款？",
+      "獨立思考提案：如果你是央行官員，在面對經濟數據變化時，你會如何決定利率？"
+    ],
+    "enTitle": "Bank of Thailand holds key rate, says changes possible next year",
+    "enContent": {
+      "basic": "The Bank of Thailand kept its main interest rate the same. They said the rate might change next year.",
+      "intermediate": "The Bank of Thailand decided to hold its key interest rate steady at the latest meeting. Officials stated that policy adjustments could happen next year depending on economic conditions.",
+      "advanced": "The central bank of Thailand opted to maintain its benchmark interest rate, while signaling that monetary policy adjustments remain a possibility in the upcoming year as economic circumstances evolve."
+    },
+    "vocabulary": [
+      {
+        "word": "Interest rate",
+        "zh": "利率。借錢時要多付的利息百分比，或是把錢放在銀行可以得到的利息比例。"
+      },
+      {
+        "word": "Central bank",
+        "zh": "中央銀行。負責管理一個國家或地區貨幣政策與金融體系的最高官方機構。"
+      }
+    ],
+    "id": "r-7",
+    "type": "regional",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "東南亞",
+    "date": "2026-12-24",
+    "sourceName": "Reuters",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPakhmdEFvNEdSNVJJZFFwdjRyQ2NLemN4R2NkSjVSY3doaW52Ri1Nalk5YzBSVHpXVDRxNUpuLXlocFhLallJa19HQWRpbU9NRldGbUdLckQ2ajM0RHVyR1hxY1RDbXh1V2JYaE52eG0tcmdFNXZKOGJuS1BnZlNuSlY5bHRCcEJIZVcwejNwSV9RaTlVajMzdlk3Uzd1OU9BYmc?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "斐濟首都發生大白天持械搶劫 警方迅速逮捕六名嫌犯",
+    "zhSummary": "斐濟首都蘇瓦發生一起大白天持械搶劫案，當地警方在案發後迅速展開行動，目前已經逮捕了六名涉案男子。",
+    "zhContent": "<p>南太平洋島國斐濟的首都蘇瓦最近發生了一起引人注目的治安事件。當地時間的一天白天，市區內突然發生了一起持械搶劫案，嫌犯在光天化日之下公然行搶，造成了當地社會的關注。由於案發時間是人來人往的白天，這起事件立刻引起了警方的高度重視，並且迅速啟動了調查程序。</p><p>根據當地警方公布的案情經過，這起搶劫案涉及多名嫌犯使用武器進行犯罪。警方在接獲報案之後，立刻調閱了相關監視器畫面，並且動員了大批警力在案發周邊進行搜查。透過目擊者的證詞以及線索追查，警方很快鎖定了幾名可疑男子的行蹤，並在短時間內展開追捕行動。</p><p>在警方的高效率搜查下，這場追捕行動很快有了實質進展。警方循線找到了涉案人員的藏匿地點，並且順利將涉案的六名男子全數逮捕歸案。除了將嫌犯帶回警局偵訊之外，警方也正在清查遭到劫持的財物下落，並試圖找回在搶劫過程中被使用的武器。</p><p>隨著這六名嫌犯落網，這起白日搶劫案的初步搜捕行動已經告一段落。斐濟警方表示，目前案件正在進一步調查中，警方將會持續釐清這六名男子背後是否還有其他同夥，或者是否涉及其他未破的案件，並將依法把嫌犯移送法辦。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中，警方在面對突發的持械搶劫案時，採取了哪些具體的行動來追捕嫌犯？",
+      "生活與未來：你認為在人來人往的白天發生這樣的案件，對當地的治安會產生什麼樣的影響？",
+      "獨立思考提案：如果你是負責報導這則新聞的記者，你還會想了解哪些關於這起案件的細節？"
+    ],
+    "enTitle": "Police arrest six men over armed daylight robbery in Fiji's capital",
+    "enContent": {
+      "basic": "Police in Fiji's capital arrested six men after an armed robbery happened in broad daylight.",
+      "intermediate": "Law enforcement authorities in Suva acted quickly following an armed daylight robbery, successfully taking six suspects into custody.",
+      "advanced": "Fiji police swiftly apprehended six individuals connected to an armed daylight robbery in the capital city, and the investigation remains ongoing."
+    },
+    "vocabulary": [
+      {
+        "word": "robbery",
+        "zh": "搶劫、強盜案。指使用暴力或威脅手段非法奪取他人財產的犯罪行為。"
+      },
+      {
+        "word": "capital",
+        "zh": "首都。指一個國家或地區的政治、政府所在地與核心城市。"
+      }
+    ],
+    "id": "r-8",
+    "type": "regional",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "大洋洲",
+    "date": "2026-12-24",
+    "sourceName": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "sourceLink": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nc3hWcllmZXctRmE5THdmTnY5N2JCeG9hZ09rOE90S3NEZmhqNGsydGhJTUk0bjlGOGF6WEdGUlVGanlYcUw3Zll3UFEtUkFSS1VMNmlRczdob2Z4RE5RR1V3M0Q5RXhXdU9QS3JzWGZFdVpMZ1JLdzlBYlpUS1E?oc=5",
+    "isFeatured": false
+  },
+  {
     "zhTitle": "國內資安風暴持續擴大，金管會十月至今已收到六十一件通報",
     "zhSummary": "國內金融資安狀況近期受到高度關注，根據金融監督管理委員會統計，從十月開始到現在，已經累積收到六十一件資安事件通報，顯示相關防護面臨不小的挑戰。",
     "zhContent": "<p>國內的資訊安全狀況近期迎來一波明顯的挑戰，根據金融監督管理委員會最新公布的統計數據顯示，從十月開始計算到目前為止，官方已經累積接獲高達六十一件的資安事件通報。這項數據反映出國內各類金融與相關機構在面對網路攻擊或系統異常時，頻繁回報相關狀況，引起主管機關與社會大眾的關注。</p><p>在這一連串的通報案件中，包含了各種不同形式的資安狀況。根據金管會的說明，這些通報內容涵蓋了系統異常、資料外洩疑慮以及遭受外部網路攻擊等多元狀況。相關機構在發現問題後，必須依照規定在第一時間向主管機關進行通報，以便官方能夠掌握整起事件的規模與可能造成的影響範圍。</p><p>針對這波通報熱潮，金管會相關部門持續針對各個案件進行檢視與追蹤。主管機關要求發生問題的單位必須確實執行防禦與修補程序，避免資安漏洞繼續擴大。同時，相關單位也必須釐清事件發生的確切原因，確認是否有民眾或客戶的個人資料遭到不當外洩，並採取相對應的補救措施來降低損害。</p><p>隨著這六十一件通報案陸續進入處理程序，金管會表示將持續監督各單位的資安防護水準。這些案件的後續處理進度以及各機構是否落實資安法規，將是主管機關接下來檢視的重點，整個事件目前仍按照相關法規與標準程序進行調查與善後。</p>",
@@ -9763,457 +10218,6 @@
     "date": "2026-11-24",
     "sourceName": "ABC News & Headlines – Australian Broadcasting Corporation",
     "sourceLink": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1FFdUhHR3gyVnFudnM4cnY3Z0hrWDZHX2M4ekNaYnFuT0hwU3lQSjNZYzdueE5QZ1otWUxoelozZnhFTVR3ZWIwdWVLVEtEWVNWU0VRZ1E5aEhxOFp3NG9UdkxqeEYzN2tvQ3hReFRTekRLWTctWUJkbVBWR0ItSU5xZjQ?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "美中俄峰會》三大國領袖見面！結果竟然沒有「超大進展」？",
-    "zhSummary": "最近，美國、中國和俄羅斯這三個超級大國的領袖開了一場重要的會議。大家原本以為會有什麼重大決定，但美國媒體報導說，這次會議並沒有達成什麼大突破，因為每個國家都有自己的考量和計畫。",
-    "zhContent": "<p>最近，國際上有一場備受關注的會議，主角是美國、中國和俄羅斯這三個在世界上很有影響力的國家。他們的最高領導人——美國總統川普、中國國家主席習近平和俄羅斯總統普丁，難得地聚在一起進行峰會。大家本來期待能為全球帶來一些「大突破」，解決重要國際問題，但根據美國媒體報導，這次見面並沒有取得太大進展，大家各自心裡都有自己的打算。</p><p>為什麼會這樣呢？報導中指出，雖然三位領導人坐下來面對面溝通，但每個國家都有自己最關心的議題和目標。例如，美國可能更看重自家的經濟或安全問題；中國則專注於自身發展和主權維護；俄羅斯也許有它在區域政治上的考量。當這些不同的「盤算」同時存在時，要快速達成大家都滿意的共識，甚至是大刀闊斧的決策，確實不是一件容易的事。</p><p>歷史上，大國領導人之間的峰會很常見，有時候會談出成果，有時候則只是例行性交流，或者像這次一樣，沒有立即顯著的突破。這反映了國際政治的複雜性。每個國家都有權利維護自己的利益，而國際合作往往需要長時間的協商和妥協。因此，在這樣一場由美中俄三大強國主導的會議中，各方有不同立場和期待，是相當自然的事情。</p><p>總體來說，這次的美中俄峰會並沒有像外界期待的那樣，在重大議題上出現什麼戲劇性的轉變或協議。美國媒體的結論是，三國領導人各自帶著原來的計畫與考量離開，會議結束後，也沒有發布任何具有里程碑意義的共同聲明或合作計畫。這場峰會就像是各方再次表明了立場，然後繼續各自的國際策略，沒有出現預期中的「重大突破」。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "US-China-Russia Summit: Three Major Leaders Meet, But No 'Super Progress'?",
-    "enContent": {
-      "basic": "The leaders of the US, China, and Russia met, but American news said they didn't agree on big things. Everyone had their own plans.",
-      "intermediate": "A summit took place between the US, China, and Russia's leaders. US media reported no major breakthroughs, as each country's leader had their own agenda and priorities.",
-      "advanced": "Despite a highly anticipated summit involving the heads of state from the United States, China, and Russia, American media outlets concluded that no significant breakthroughs were achieved, largely due to the distinct and often divergent national interests pursued by each leader."
-    },
-    "vocabulary": [
-      {
-        "word": "Summit",
-        "zh": "峰會：這是指國家元首或政府首腦（也就是一個國家最高領導人）之間，舉行的一場非常重要的會議。通常會討論一些對國際很有影響的大事情。"
-      },
-      {
-        "word": "Breakthrough",
-        "zh": "突破：意思是突然間有了很大的進展、重要的發現，或者成功解決了一個長期以來的困難。在這裡，就是指沒有達成重大的協議或解決方案。"
-      }
-    ],
-    "id": "t-1",
-    "type": "thematic",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "全球",
-    "date": "2026-11-23",
-    "sourceName": "中央社 CNA",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yekI0bENXVTRqVkhlM29wN1NZS2s1UjcyUkJKbDJENm1VMTNFTDFtU2RLRktvUmMzc0lqcERvX29CWlNKNjVIeVNvRTBXR3BIZEE4djVralJGYzZTTGZF?oc=5",
-    "isFeatured": true
-  },
-  {
-    "zhTitle": "氣候大會沒談成重要協議，極端天氣怎麼辦？",
-    "zhSummary": "聯合國氣候大會最近在討論如何應對全球暖化，但各國代表卻沒能達成一項重要的協議。這讓大家很擔心，因為全球的極端天氣現象正在變得越來越糟糕。",
-    "zhContent": "<p>各位青少年朋友，你們可能聽過「全球暖化」、「氣候變遷」這些詞，它們正默默地改變著我們的地球。最近，來自世界各地的代表們齊聚一堂，參加了一場由聯合國舉辦的「氣候大會」，就是希望能一起想辦法解決這些迫在眉睫的問題。然而，最新的消息指出，這場備受全球關注的會議，最後卻沒有成功達成一項大家期待的「重大協議」。這讓許多人都感到有些失望。</p><p>這種「重大協議」通常會包括各國要如何設定目標，積極減少排放溫室氣體，以避免地球繼續升溫超過危險的界限。同時，也會深入討論富裕國家要怎麼提供資金和技術，去幫助那些較貧窮的國家，讓他們能有能力適應氣候變遷帶來的影響，例如興建防洪設施、開發耐旱作物或是改善農業技術等等。這次的談判雖然持續了很長時間，各方也提出了許多建議，但卻沒有辦法讓所有國家都點頭同意，設定出一個明確又強而有力的共同行動計畫。</p><p>為什麼會談不攏呢？通常在這種牽涉全球利益的大型國際會議上，每個國家都有自己的考量和困難點。例如，有些發展中國家可能會覺得，如果現在就大幅減少碳排放，可能會嚴重影響到他們的經濟發展，讓人民的生活變差。而一些已開發國家則認為，他們已經投入了大量資金和技術，希望其他國家也能共同承擔。這些複雜的意見和利益衝突，讓原本就困難重重的談判，變得更加膠著，最終無法讓所有人都滿意地簽下一份「大合約」。</p><p>這次氣候大會未能達成重要的協議，讓許多長期關注環境議題的環保人士和科學家都感到非常憂心。因為大家都很清楚，現在全球的「極端天氣」現象正變得越來越嚴重，例如破紀錄的高溫熱浪、更強的颱風、持續更久的乾旱，以及無預警的洪水災害。如果國際間不能更快地達成共識並採取具體行動，未來的極端天氣狀況可能還會持續加劇，對人類社會造成更大的衝擊。雖然這次會議結束了，但解決氣候變遷的巨大挑戰，還需要世界各國和每一個人繼續努力。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，聯合國氣候大會沒談成「重大協議」，請問這個「重大協議」通常會包含哪些面向的討論？",
-      "生活與未來：會議沒能達成重大協議，你覺得這可能會對全球的「極端天氣」現象產生什麼樣的影響？",
-      "獨立思考提案：如果這次你是參與會議的代表，在各國利益衝突的情況下，你會提出什麼樣的建議來促成共識？"
-    ],
-    "enTitle": "Why the failure to reach a major deal at UN climate talks matters as extreme weather worsens",
-    "enContent": {
-      "basic": "The United Nations held climate talks, but countries couldn't agree on a big plan to stop global warming. This is worrying because bad weather like floods and droughts is getting worse everywhere.",
-      "intermediate": "At a recent UN climate conference, global leaders failed to finalize a significant agreement on combating climate change. This outcome is concerning given the increasing severity and frequency of extreme weather events observed worldwide. The proposed deal likely aimed at setting emissions targets and providing financial aid for climate adaptation.",
-      "advanced": "The recent United Nations climate negotiations concluded without a breakthrough, as participating nations were unable to forge a comprehensive agreement on critical climate action measures. This diplomatic setback is particularly alarming amid escalating global concerns over the intensifying impacts of extreme weather phenomena, underscoring the persistent challenges in achieving unified international commitment to mitigate climate change."
-    },
-    "vocabulary": [
-      {
-        "word": "deal",
-        "zh": "協議：指的是各方經過討論後，達成的一個共同約定或決定。就像你跟朋友說好要一起完成某件事，那就是一個「協議」。"
-      },
-      {
-        "word": "extreme weather",
-        "zh": "極端天氣：指很不尋常、很嚴重的天氣狀況，例如超級大的暴雨、非常久的乾旱、創紀錄的高溫熱浪或超強的颱風等等。這些天氣比平常更劇烈，對人類生活影響很大。"
-      }
-    ],
-    "id": "t-2",
-    "type": "thematic",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "全球",
-    "date": "2026-11-23",
-    "sourceName": "AP News",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVlZ4dzdCVnBlV0g5cDVCV19scWJkTG9RQWtiMng5NFlVb2VqSng0SmhxRGxLaUJ5aEgyTXRVMlpGVV9abXMwX19naG9EMlhjdEhaemxUTHM2bVhTdWc5Q09NMTR5Wk4yVmtlY2NFSHVncDdMWkhtU05keGJ6NXlGSTVKaFNlOVpsVl80QWE0T3ZQY0t5ZDB4YlNVUWdJZXJaZnJPZmFhb3I?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "專家出招：台灣如何讓全社會一起變強大？",
-    "zhSummary": "一位名叫顧曼蒂（Guermantes Lailari）的專家，針對台灣的防衛提出一個新想法，建議台灣建立一個「全社會嚇阻架構」，讓不只軍隊，連普通民眾和各行各業都能參與，一起讓台灣更安全。",
-    "zhContent": "<p>你聽過「嚇阻」這個詞嗎？最近，一位名叫顧曼蒂（Guermantes Lailari）的專家，在《台北時報》上提出了一個很有趣的點子，她建議台灣可以建立一個「全社會嚇阻架構」。這個想法聽起來好像有點複雜，但其實就是說，讓台灣社會的每一個人、每一個角落，都能一起參與防衛，讓潛在的威脅者看到台灣的決心和準備，進而不敢輕舉妄動，就像在玩一場超級大的團體合作遊戲，目標是讓我們的家園更安全。</p><p>顧曼蒂提出的「全社會嚇阻架構」，可不是只靠軍隊喔！她的重點是，當一個地方要保護自己時，不該只依賴軍事力量。她認為，包括一般民眾、政府各部門、各行各業、重要的基礎建設（像是水電、網路通訊）等等，都應該做好準備。例如，訓練民眾在緊急情況下怎麼應變、怎麼防範網路攻擊、怎麼讓重要的公共服務不輕易中斷。簡單來說，就是把社會的每一根神經都訓練得很敏銳，讓大家都知道在危急時刻該做什麼，變成一個堅固又不容易被打倒的整體。</p><p>為什麼會有人提出這樣的建議呢？主要是因為現在的世界變化很快，一個地方要保護自己，已經不能只靠傳統的軍事力量了。顧曼蒂認為，當一個潛在的威脅者看到台灣社會整體都做好了充分的準備，從政府到民間、從城市到鄉村，每個環節都堅韌無比，那麼他們就會仔細考慮攻擊的代價有多大。這不僅能讓台灣在面對挑戰時更有信心，也能向外界展現，台灣是一個團結且有能力自保的地方。</p><p>所以，這個「全社會嚇阻架構」目前還是一個專家提出的建議，目的是希望能幫助台灣思考如何更有效地強化自身安全。它代表了一種新的防衛思路，強調將整個社會的力量整合起來，共同應對可能的挑戰。這項提案在《台北時報》被報導出來，讓更多人有機會了解並討論，如何讓我們的家園變得更加安全和有韌性，而這也是許多國家都在思考的重要課題。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Guermantes Lailari's Proposal: Taiwan's Whole-of-Society Deterrence",
-    "enContent": {
-      "basic": "Guermantes Lailari, an expert, proposed a \"whole-of-society deterrence framework\" for Taiwan, as reported by the Taipei Times. This idea means everyone in society, not just the military, should be ready to defend Taiwan. It includes training civilians, protecting important services like power and internet, and making sure businesses and government are prepared. The goal is to show any possible threat that Taiwan is strong and united, making them think twice before acting.",
-      "intermediate": "Guermantes Lailari has put forward a \"whole-of-society deterrence framework\" for Taiwan, a concept detailed in the Taipei Times. This framework moves beyond traditional military defense, advocating for the involvement of all societal sectors, including civilians, government agencies, businesses, and critical infrastructure. The proposal suggests measures like civilian emergency training, robust cybersecurity, and ensuring the resilience of essential services. The objective is to present a comprehensive state of preparedness, thereby deterring potential aggressors by demonstrating the high cost and complexity of any action against a thoroughly prepared society.",
-      "advanced": "As reported by the Taipei Times, Guermantes Lailari has articulated a comprehensive \"whole-of-society deterrence framework\" specifically tailored for Taiwan. This strategic proposal re-envisions national security beyond conventional military capabilities, advocating for the systematic integration of civilian populations, governmental bodies, private enterprises, and critical infrastructure into a unified defensive posture. Key tenets include enhanced civilian readiness through training, fortification against cyber-attacks, and ensuring the enduring resilience of essential public services. The underlying rationale is to project an unequivocal signal of societal resolve and preparedness, thereby escalating the perceived costs and complexities for any potential adversary and reinforcing Taiwan's strategic deterrence capabilities."
-    },
-    "vocabulary": [
-      {
-        "word": "Deterrence",
-        "zh": "嚇阻、威懾。意思是要讓別人因為害怕後果，而不敢做某件事，就像警告小偷如果敢闖空門就會有警察抓他一樣。"
-      },
-      {
-        "word": "Framework",
-        "zh": "框架、架構。意思是一個組織或系統的基本結構和規則，它決定了各部分如何運作，就像蓋房子前會先有房子的結構圖一樣。"
-      }
-    ],
-    "id": "t-3",
-    "type": "thematic",
-    "category": "人文流行",
-    "tagClass": "tag-human",
-    "region": "全球",
-    "date": "2026-11-23",
-    "sourceName": "Taipei Times",
-    "sourceLink": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84UjhMMTdMbjJmTV92OVVGOUd6Y29vV3JIVVVWTFdWNDFtNWxlZzdJOTQ2RWw4SXdfcHJFdWRaVEVkaExTdjdic1BJd1dtZU1mQUN6U09nV2ZuaDE0MWtUWldJSndYY1AtalktQmFtaWY4bUFhcXZPRjRxNGpUa1k?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "亞洲股市「跌一跤」！人工智慧「泡沫」讓投資人心慌慌？",
-    "zhSummary": "最近，亞洲各地的股票市場出現了不小的下跌，原因是有越來越多人擔心，快速發展的人工智慧（AI）產業可能正在形成一個價格虛高的「泡沫」，讓投資人開始緊張。",
-    "zhContent": "<p>最近幾天，亞洲好幾個國家的股票市場突然間不太平靜。許多股票的價格都快速往下掉，讓許多關注經濟新聞的人感到有點緊張。根據外國媒體《半島電視台》的報導，這次股市下跌的主要原因，是大家開始擔心快速崛起的人工智慧（AI）產業，是不是有「泡沫化」的風險。簡單來說，就是擔心這些AI相關公司的股價，是不是已經高得不合理了。</p><p>這波市場的震盪，讓亞洲地區的科技類股首當其衝，尤其那些被認為跟人工智慧發展有關的公司，股價跌幅特別明顯。例如，日本、韓國和中國等地的股市都受到影響，相關晶片製造商和AI軟體開發商的股票，都面臨了不小的賣壓。這表示投資人開始大量賣出手中的股票，導致股價進一步下滑。這樣的狀況，也讓一些原本對AI產業充滿信心的投資人，不得不重新評估手上的投資。</p><p>那為什麼大家會突然擔心AI有「泡沫」呢？主要是因為在過去這段時間，人工智慧技術的進步神速，讓很多相關公司的股票價格也跟著像坐火箭一樣飆升。有些公司的市值甚至在短時間內就翻了好幾倍，但它們實際的獲利或產品應用，卻可能還沒有跟上股價的成長速度。當股價漲得太快，和公司的實際價值脫節時，就很容易讓投資人產生「泡沫」的疑慮，擔心這些虛高的價格有一天會突然崩跌。</p><p>面對這樣的狀況，目前亞洲各國的股票市場都表現出謹慎的氣氛。投資人開始更加仔細地觀察人工智慧產業的發展，希望能看出哪些公司是真的有實力，哪些只是被一時的熱潮推高。雖然短期內市場出現了波動，但這也提醒了大家，在追逐熱門科技的同時，也要注意背後的風險。這次的股市「跌一跤」，可以說讓整個投資界對AI的未來發展，多了幾分理性的思考和觀察。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Asian Stocks Dip Amid AI Bubble Concerns",
-    "enContent": {
-      "basic": "<p>Recently, many stock markets in Asia saw their prices go down quickly. News from Al Jazeera says this happened because people are worried about Artificial Intelligence (AI) companies. They think the prices of these AI company stocks might be too high, like a \"bubble\" that could pop.</p><p>This made technology stocks in Asia drop a lot, especially those linked to AI. For example, stock markets in Japan, Korea, and China felt the impact. People started selling their AI-related stocks, making prices fall even more. This made investors who liked AI think again about their investments.</p><p>Why are people worried about an AI \"bubble\"? Because AI tech has grown super fast, and many AI company stocks have shot up like rockets. Some company values got much bigger very quickly, but their actual profits didn't grow as fast. When prices go up too fast without real company value, people worry it's just a bubble that could crash.</p><p>Now, Asian stock markets are being careful. Investors are watching AI companies closely to see which ones are truly strong and which ones are just popular for a short time. Even though markets are shaky, it shows that we need to be careful when new tech gets very popular. This stock market dip makes everyone think more carefully about AI's future.</p>",
-      "intermediate": "<p>In recent days, several stock markets across Asia experienced significant declines, catching the attention of financial observers. According to Al Jazeera, this market downturn is primarily driven by growing fears that the rapidly expanding Artificial Intelligence (AI) industry might be forming an unsustainable \"bubble.\" Essentially, there's concern that the valuations of AI-related companies have become excessively high.</p><p>This market volatility notably impacted technology stocks in the Asian region, with companies associated with AI development experiencing particularly sharp drops. Stock markets in countries such as Japan, South Korea, and China were affected, as chip manufacturers and AI software developers faced considerable selling pressure. This indicates investors were offloading shares, leading to further price depreciation and prompting a re-evaluation from even confident AI investors.</p><p>The sudden concern about an an AI \"bubble\" stems from the rapid advancements in AI technology over the past period, which have propelled the stock prices of many related companies to unprecedented highs. Some companies witnessed their market value multiply in a short time, often outpacing the growth of their actual profits or practical product applications. When stock prices accelerate too quickly and detach from a company's fundamental value, it raises \"bubble\" anxieties among investors, who fear a sudden collapse of these inflated prices.</p><p>In response to this situation, Asian stock markets are currently characterized by a cautious sentiment. Investors are now scrutinizing the AI industry's development more closely, aiming to distinguish between genuinely robust companies and those whose valuations are merely inflated by temporary hype. While the market has experienced short-term fluctuations, this event serves as a reminder that alongside pursuing trending technologies, it's crucial to acknowledge underlying risks. This market \"tumble\" has undeniably encouraged more rational consideration and observation regarding the future of AI within the investment community.</p>",
-      "advanced": "<p>Asian stock markets have recently experienced a notable downturn, prompting considerable investor anxiety. This market correction, widely reported by outlets such as Al Jazeera, is largely attributed to escalating concerns regarding the potential for an \"AI bubble.\" This refers to a speculative phenomenon where the valuation of companies within the Artificial Intelligence sector becomes disproportionately high relative to their intrinsic value, leading to fears of an impending market collapse.</p><p>The ripple effects of this apprehension were acutely felt across Asian technology indices, with companies closely tied to AI research, development, and application bearing the brunt of the sell-off. Markets in key economies including Japan, South Korea, and China registered declines, as prominent semiconductor manufacturers and AI software firms encountered significant divestment. This robust selling pressure reflects a broad investor recalibration, forcing a reassessment of even previously robust AI-centric portfolios.</p><p>The genesis of these AI \"bubble\" fears can be traced to the extraordinary trajectory of AI technological advancement and its concurrent impact on equity valuations. Over a relatively short span, numerous AI-affiliated enterprises have witnessed exponential growth in their stock prices, with some experiencing multi-fold increases in market capitalization. This rapid appreciation has, in certain instances, outpaced the tangible growth in corporate profitability or the widespread adoption of their products and services. Such a divergence between market price and underlying fundamentals invariably triggers concerns of an unsustainable valuation, heightening the risk of a precipitous correction.</p><p>Consequently, the prevailing sentiment across Asian equity markets is one of heightened circumspection. Investors are now engaged in a more granular analysis of the AI landscape, seeking to differentiate between enterprises possessing robust fundamentals and those whose valuations are primarily driven by speculative enthusiasm. While the immediate outcome has been market volatility, this episode underscores the imperative for discerning investment strategies that balance technological innovation with a rigorous assessment of inherent risks. The recent market contraction serves as a catalyst for a more measured and analytical approach to the future trajectory of AI within the global investment sphere.</p>"
-    },
-    "vocabulary": [
-      {
-        "word": "Tumble",
-        "zh": "股市下跌 (gǔ shì xià diē)：想像一下，原本高高的溜滑梯，大家搭著公司的股票往上爬，突然間溜滑梯變成往下衝，公司的股票價格也跟著一直掉下來，這就叫股市下跌。"
-      },
-      {
-        "word": "Bubble",
-        "zh": "泡沫 (pào mò)：就像吹泡泡一樣，一開始很漂亮、很大顆，但其實裡面是空的，一下子可能就破掉了。經濟泡沫就是指某些東西的價格被炒得很高，遠超過它實際的價值，看起來很繁榮，但隨時有崩盤的風險。"
-      }
-    ],
-    "id": "t-4",
-    "type": "thematic",
-    "category": "科技探索",
-    "tagClass": "tag-tech",
-    "region": "全球",
-    "date": "2026-11-23",
-    "sourceName": "Al Jazeera",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaWg2VjJNckwyMnpNTjV6cnBRckpmX2hndGxyM29qMnU0aml6bUNicGJPNXJKdzludzVfYVNhSHpJR0xhZjJMeHFDM3d4MldqQUJPbE9ha3VFbjMyLXFEeS1VSkFxejNJN2czNFlnMF9uNGdnb2lPUUdoTmZZeUFrbHFfNjVsZzc5QUVSR3hST2VYaDB1S2dYd0ktRWNoSHNmQUHSAacBQVVfeXFMUHlLZVl5SzNCcWd0RjktYlZwT2pDLXNDZmg1dzNKQ2k4VFZaa08xWjhQcEFubzhxYnpsZWxQU3ZIaGZSZlFzOGlrY3RRNUlLczVZRk8xN05VdkduMFRaVy03ME5zMWFtT0JSSWRqTzZ0cjVtUVBwYzJ5LWZhM0FiOFlSSlJHS1ZhcmZqeGlFdi1CLTBLeVpVSFNJVElhSnQxQmU4WS1hSWM?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "動一下下，大腦就變聰明？最新研究讓你驚訝！",
-    "zhSummary": "最新研究顯示，即使只進行一次運動，大腦也會立刻產生顯著的正面變化，包括提升專注力與記憶力，顛覆了人們對運動效益的傳統認知。",
-    "zhContent": "<p>嘿，同學們！你有沒有想過，為什麼有時候動一動身體後，會覺得腦袋更清晰，心情也變好了呢？最近，英國的BBC科學焦點雜誌報導了一個超級酷的發現：科學家們終於弄清楚了，原來只要進行一次運動，我們的大腦就會立刻產生明顯的變化，而且這些變化還挺驚人的！這不是說你一定要每天跑馬拉松，而是連短時間的活動都有效果喔。</p><p>過去我們可能都覺得，運動的好處要長期累積才看得到，但這項最新的研究卻顛覆了我們的想法。研究人員發現，在進行單次的運動之後，大腦中負責專注力、記憶力以及情緒調節的區域，活動量會馬上增加。簡單來說，你的大腦在運動後會變得更有效率，就像是剛充飽電的電池一樣，準備好面對新的挑戰。</p><p>為了找出這些精確的變化，科學家們使用了高科技的腦部掃描儀器，仔細觀察了受試者在運動前和運動後的大腦活動模式。他們發現，運動不僅能增加血液流向這些關鍵的大腦區域，還能促進腦細胞之間的連結，讓訊息傳遞得更快速、更順暢。這就像是腦袋裡的「高速公路」突然變得更通暢了。</p><p>所以，這項研究的結果非常明確地指出，運動帶給大腦的益處，並不需要長時間的努力才能顯現。只要單次、短暫的身體活動，就能立即為我們的大腦帶來正面的影響，包括提高專注力、改善記憶表現，甚至讓我們的學習能力變得更好。這項發現讓我們對運動和大腦的關係有了全新的認識。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Remarkable Immediate Brain Changes After Just One Exercise Session",
-    "enContent": {
-      "basic": "Scientists found that even a single session of exercise can immediately change your brain. These changes help you focus better and improve your mood. It's like a quick boost for your brain, making it more efficient right away.",
-      "intermediate": "A recent study highlighted in BBC Science Focus Magazine reveals that a single exercise session can trigger immediate and significant alterations in the brain. Researchers observed enhanced activity in areas responsible for attention, memory, and emotional regulation, suggesting an immediate cognitive boost that was previously underestimated.",
-      "advanced": "Groundbreaking research highlighted in BBC Science Focus Magazine indicates that the neurobiological effects of physical activity are not solely cumulative. A solitary bout of exercise has been shown to induce rapid and profound changes in cerebral function, specifically augmenting neural plasticity and connectivity within regions critical for executive function and affective modulation, thereby providing an immediate and measurable enhancement in cognitive performance and emotional well-being."
-    },
-    "vocabulary": [
-      {
-        "word": "Exercise",
-        "zh": "運動：指透過身體活動來增強體能、保持健康的行為，例如跑步、跳繩、打球等等。"
-      },
-      {
-        "word": "Cognitive",
-        "zh": "認知：指的是我們大腦思考、理解、學習、記憶和解決問題的能力，就像是腦袋處理資訊的功能。"
-      }
-    ],
-    "id": "t-5",
-    "type": "thematic",
-    "category": "趣味溫馨",
-    "tagClass": "tag-fun",
-    "region": "全球",
-    "date": "2026-11-23",
-    "sourceName": "BBC Science Focus Magazine",
-    "sourceLink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WcEJmbHJHeEhza0szNjhUam9aM0lOY24zUms3TzNNRG9OMEhydnVsYUNJT0hXNEVUS3RLektlM3ROUXJOLVlqT0FYS09qTFFkRk1wOGVka0NYcHpsYWM2ZWpVZ3RnejVuLWhJOFhuN0tncG9qVVE?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "德國新戰術：學美國模式對抗政治極端化",
-    "zhSummary": "德國一些社會運動者正借鑒美國「超級政治行動委員會」（Super PAC）的募款與宣傳策略，希望透過這種新穎且影響力大的方式，來阻止極右翼政治勢力在當地崛起。",
-    "zhContent": "<p>最近，在德國的政治舞台上，出現了一種從美國學來的全新戰術，引發了大家的討論。一些關注社會發展的團體，為了回應德國境內極右翼政治聲音越來越大的趨勢，決定採取一個大膽的行動：他們借用了美國獨特的「超級政治行動委員會」（Super PAC）的運作模式，希望能在即將到來的選舉中發揮更大的影響力。</p><p>你可能會問，這個「超級政治行動委員會」到底是什麼？簡單來說，這是一種獨立的政治團體，他們可以無限制地募集資金，然後用這些錢來支持或反對特定的政治人物或政策。這些團體不會直接跟政黨合作，而是自己獨立運作，透過各種廣告、宣傳影片或社群媒體活動，來傳達他們的理念，試圖影響民眾的投票意向。德國的這些運動者看中了它強大的募款和宣傳能力。</p><p>會採用這種新策略，主要是因為這些團體認為，傳統的政治參與方式可能不足以有效對抗極右翼勢力的擴張。極右翼的政治主張通常帶有強烈的民族主義或排外思想，他們的聲音在德國社會中逐漸壯大，讓一些人感到憂心。因此，這些運動者希望透過模仿美國「超級政治行動委員會」的模式，能夠匯集更多資源，更有效地將他們的聲音傳達出去，改變社會的討論方向。</p><p>目前，這些德國團體已經開始行動，他們正在努力募集資金，並準備推出一系列的宣傳活動。他們相信，透過這種獨立且資金雄厚的策略，他們有機會在未來的選舉中，對選民產生重要的影響，進而阻止他們所不樂見的政治趨勢。這也標誌著德國政治宣傳戰術的一個新發展。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中提到的「超級政治行動委員會」有什麼樣的運作特點？你覺得它最大的優點和可能的缺點是什麼？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？例如，對於德國的政治環境、選民，或是那些參與社會運動的年輕人？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "German Campaigners Adopt US 'Super PAC' Tactics to Counter Far-Right Rise",
-    "enContent": {
-      "basic": "In Germany, some groups are worried about the rise of far-right politics. They've found a new way to get their message out: copying a method from the US called 'Super PACs'. These 'Super PACs' are groups that can collect a lot of money. They use this money to make ads and spread ideas that support or oppose politicians, but they don't work directly with political parties. German campaigners hope this new tactic will help them influence voters and stop the far-right from gaining more power. They are now raising funds and planning their campaigns, bringing a new style of political action to Germany.",
-      "intermediate": "Concerned by the increasing influence of far-right political movements in Germany, several social action groups are adopting a novel strategy inspired by the US 'Super PAC' model. Super PACs are independent political committees that can raise and spend unlimited amounts of money to support or oppose political candidates or causes. Crucially, they are prohibited from coordinating directly with political campaigns. German campaigners believe this approach, which allows for substantial fundraising and widespread media campaigns, will enable them to effectively counter narratives and mobilize public opinion against extremist ideologies. This move signals a significant shift in political campaigning tactics within Germany, as these groups actively prepare to launch their initiatives to shape future election outcomes.",
-      "advanced": "Amidst growing apprehension regarding the ascendance of far-right political ideologies in Germany, a coalition of social advocacy groups is pioneering a strategic adaptation of the US 'Super PAC' model. These entities, functioning as independent political action committees, are leveraging the capacity for unlimited fundraising to finance extensive public awareness and electoral influence campaigns. Distinct from traditional party-affiliated organizations, these groups operate autonomously, channeling resources into media advertisements, digital outreach, and public relations efforts designed to endorse or oppose specific political figures and policies. Proponents argue that this robust, financially unconstrained approach is imperative to effectively challenge the increasingly sophisticated communication strategies employed by far-right factions and to recalibrate the national political discourse. This development represents a noteworthy evolution in German political activism, underscoring a strategic shift towards more aggressive, independently funded advocacy in the electoral arena."
-    },
-    "vocabulary": [
-      {
-        "word": "Campaigner",
-        "zh": "運動者；倡議者。指那些為了某個信念、目標或社會議題，積極投入行動、宣傳或爭取支持的人。"
-      },
-      {
-        "word": "Far-right",
-        "zh": "極右翼。指一種政治立場，通常傾向於強烈的民族主義、保守主義，有時帶有排外或傳統價值的強調。在新聞中常用來形容某些立場較為極端的政治團體或思想。"
-      }
-    ],
-    "id": "r-1",
-    "type": "regional",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "北美洲",
-    "date": "2026-11-23",
-    "sourceName": "DW.com",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNmdBaXp0WU4xUWFTRkZwYkFKaVF0cndYdHFoUGU3SWxPMGZ5dTJ4VDFYYlU1U00zREZBWU9fbTlkdENSdW5ieXpKZGZVck9aWDVveE0yQ05lbnFiZkhVb2ZJN0o4bTNuSWVXem16UUtTS1o1dGhkc2xybndXT1RPZVJUdTdhZVlTNEEyREZMcTJDVXdhQnNCaUp0a1oyYzZfMHY2NzFRc3NMRVI3NzRnb29FN19JYnFFM3NuV0JSTGFjUkMtTVgzaDJPd9IBywFBVV95cUxPNUt0NUNQckxYMDVjUEQ0RlB6WE5qQ2ZaQ080YXo3VjZRQnlEMVhQa3d2cFY4Yy1hTVloYkdyZ0gyZ2gwS2ctR0RNd1R2SWx0R3RFVkVWaUk0ZVFWMmpIb3BxcEZydkNYa2JZUlpmcDVUeXQ3VWtDSkw0czQtZVZYOXN1SXVOWG9mQjF0TzFjVE1KUXlWcnhfODBTSFJwbmNvcWNLOGJzYngwWkR2bUs5em5NbjJmam5VVlFWWXZxMko5ZzFXd2lfa0NUQQ?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "眼睛去旅行！BBC帶你一覽英格蘭南部的本週風景",
-    "zhSummary": "BBC的「大圖輯」專欄本週帶大家來到英格蘭南部，透過一系列精選照片，呈現這塊地區一週內的各種生活面貌、特色活動與自然景觀，讓讀者能以最直接的方式感受當地脈動。",
-    "zhContent": "<p>「大圖輯：本週英格蘭南部影像」— BBC 每週都會透過這個特別的專欄，帶大家用眼睛探索英國不同地區發生的事。這次聚焦的是英格蘭南部，這塊風景秀麗、歷史悠久的地區。BBC 的記者和攝影師們，會用心捕捉當地最引人注目的畫面，從日常生活到特殊事件，像是要透過一張張照片，講述屬於這片土地的故事。</p><p>這些「大圖輯」通常會包含很多元的內容。你可能會看到海邊小鎮的漁船剛捕魚歸來、鄉間小路上羊群悠哉吃草的模樣，或是城市裡舉辦著熱鬧的市集活動。有時候，它也會記錄下一些比較特別的瞬間，例如當地學校的運動會、歷史建築的維護工程，甚至是難得一見的野生動物身影。透過這些照片，我們就像是搭上了一趟視覺列車，快速瀏覽英格蘭南部一週內發生的精采片段。</p><p>BBC 推出這種圖像專欄，主要目的是讓在地居民以及世界各地的讀者，能更直觀、更真實地感受特定區域的脈動。文字新聞固然重要，但照片有種獨特的魅力，它能即時凍結一個瞬間，傳達豐富的情感與資訊。對英格蘭南部的民眾來說，這也是一個機會，可以看到自己家鄉不同面向的美麗與活力被呈現出來；對外地人而言，則提供了一個了解當地風土人情的好窗口。</p><p>所以，這週的「大圖輯」就像過去一樣，是 BBC 對英格蘭南部生活的一份視覺紀錄。它不是關於某個單一的重大事件，而是將一週內各種值得被看見的畫面集合起來，形成一個整體的印象。這項工作持續進行著，讓大家可以定期透過鏡頭，看見英國各地區的真實生活面貌，也讓每個精彩的時刻都不會被遺漏。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Travel with Your Eyes! BBC's 'Big Picture' Showcases This Week's South of England Views",
-    "enContent": {
-      "basic": "The BBC has a special section called 'Big Picture' where they show photos from different parts of England each week. This week, they are sharing pictures from the South of England. These photos show interesting things happening there, from daily life to special events.",
-      "intermediate": "The BBC regularly publishes a visual feature titled 'Big Picture,' which showcases a curated selection of photographs from specific regions across England. This week's edition focuses on the South of England, presenting a collection of images that capture various aspects of daily life, local events, and natural beauty. It offers a unique visual summary of the region's week.",
-      "advanced": "The BBC's 'Big Picture' is a prominent editorial feature, designed to provide a comprehensive photographic overview of a designated English region each week. The current installment highlights the South of England, presenting a curated montage of compelling imagery. These photographs collectively depict a spectrum of occurrences, ranging from quotidian moments to significant local events and striking natural landscapes, thereby offering readers an immersive visual digest of the region's week in review."
-    },
-    "vocabulary": [
-      {
-        "word": "regional",
-        "zh": "地區性，指的是某個特定區域或地方的事物。例如，英格蘭南部就是一個「地區」，那裡發生的事情就是「地區性」的新聞或特色。"
-      },
-      {
-        "word": "snapshot",
-        "zh": "快照，就像是相機快速拍下的一張照片，它能捕捉到某個瞬間的樣子。在新聞裡，也可以指對一件事或一個地方的快速概覽或簡短呈現，就像是瞬間的紀錄。"
-      }
-    ],
-    "id": "r-2",
-    "type": "regional",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "南美洲",
-    "date": "2026-11-23",
-    "sourceName": "BBC",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBUkxDV3RHeGMybkdCRGNGTXpnVW1pck16RDk5VUhKc0JnanJVQ1VVNTVkM2FSejdtYXhya1dkWmR5dlpTVldZbllyTE81ZncyRFVDZXpSTmZQQ1E?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "歐洲選舉「超級週期」來了：各國大選將如何牽動歐盟未來？",
-    "zhSummary": "英國《衛報》報導指出，歐洲各國正迎來一波密集的全國大選，這個「超級選舉週期」的結果，可能對歐盟的運作與未來走向帶來深遠影響。",
-    "zhContent": "<p>歐洲最近可能要忙翻了！根據英國《衛報》的報導，歐洲各國正準備進入一個所謂的「超級選舉週期」。聽起來有點酷，對吧？簡單來說，就是接下來很多歐洲國家將會陸續舉辦他們自己的全國大選，而且這些大選的結果，可能會對整個「歐盟」造成很大的影響。</p><p>這些全國大選為什麼這麼重要呢？因為每個國家選出來的領導人和他們所代表的政黨，都會有不同的政策方向。這些政策不只影響他們自己國家的人民，當這些國家匯聚成歐盟時，也會影響歐盟的整體運作和未來方向。如果有很多國家的選民都選擇了想法比較不一樣的政府，那麼歐盟原本的一些共同決定或合作模式，就可能會面臨很大的挑戰，甚至需要重新調整。</p><p>所謂的「超級選舉週期」，意思就是短時間內有好幾個重要的全國大選一起發生。這不是偶然，往往是因為一些共通的社會、經濟或政治趨勢，讓各國選民都開始思考自己國家的未來方向。像是經濟壓力、社會議題，或是對現有政策的不滿，都可能促使大家在選舉中做出不同的選擇。當這麼多國家同時都在經歷這樣的過程，其影響力自然會加倍。</p><p>目前，這些重要的全國大選還在陸續登場中，所以具體的結果和影響都還沒有完全揭曉。但可以確定的是，從現在開始，大家會非常密切地關注歐洲各國的選情，因為每一場選舉的結果，都像是一塊塊拼圖，最終會拼湊出歐盟未來的樣貌。這是一場觀察歐洲政治走向的重要時刻。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Europe is entering a ‘supercycle’ of national elections. Their outcomes could shake the EU’s foundations",
-    "enContent": {
-      "basic": "Europe is entering a ‘supercycle’ of national elections. Their outcomes could shake the EU’s foundations.",
-      "intermediate": "Europe is entering a ‘supercycle’ of national elections. Their outcomes could shake the EU’s foundations.",
-      "advanced": "Europe is entering a ‘supercycle’ of national elections. Their outcomes could shake the EU’s foundations."
-    },
-    "vocabulary": [
-      {
-        "word": "Supercycle",
-        "zh": "超級週期：通常指某種現象或活動在一段時間內特別頻繁、集中地發生。在這裡，就是指很多歐洲國家的全國大選在差不多的時間點陸續舉辦。"
-      },
-      {
-        "word": "Foundations",
-        "zh": "基礎：一個事物最根本、最原始的構成要素，也就是支撐它存在和運作的根本原則或結構。如果基礎動搖，整個事物可能就會不穩固。"
-      }
-    ],
-    "id": "r-3",
-    "type": "regional",
-    "category": "人文流行",
-    "tagClass": "tag-human",
-    "region": "歐洲",
-    "date": "2026-11-23",
-    "sourceName": "The Guardian",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQW1maWJXRkRQb0VoX05fTEJBTjVTcFdVZ0VSdjFhNTd1UWpKcmRNQmFETjVSd3p6emNJMjctTFN6cUx5ZzBHc1NKNFlycXFkc3lvUW9mNFRUbGNic3JoVlo2QkRwZy0tcU9Hbjdrb25OX2pkSklxX3R5bmNiNm9ESmlldTNxNjZZR09xZGNia3dKczlZSHRoS1lKT3k3dno3NlE?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "「再見了，領航者」：南非首位女性副總統與聯合國官員逝世",
-    "zhSummary": "路透社報導，南非首位女性副總統，同時也是聯合國重要官員逝世。這位傑出女性在國內政治及國際事務上都曾扮演關鍵角色，她的離去象徵著一個時代的結束，對南非與國際社會都是一大損失。",
-    "zhContent": "<p>「南非首位女性副總統與聯合國官員逝世。」這是一則來自路透社的重要消息。聽起來是不是很嚴肅？是的，因為這代表著一位在政治舞台和國際事務上都扮演著關鍵角色的人物，離開了我們。她不僅是南非歷史上第一位擔任副總統的女性，也曾在聯合國這個全球性的組織中貢獻良多。她的離開，無疑是南非國家以及國際社會的一大損失，也讓許多關心公共事務的人感到不捨。</p><p>想想看，要成為一個國家的副總統，是多麼不容易的事情。特別是在南非這樣的國家，一位女性能打破傳統，站上這麼高的政治位置，絕對需要過人的智慧、勇氣和領導能力。她不僅參與國家的重大決策，還要在國內外代表南非。而她同時也是聯合國的官員，這表示她的影響力不只在自己國家，更延伸到全球。聯合國致力於維護世界和平、推動人權和促進國際合作，她在其中扮演的角色，想必也對許多人產生了正面的影響。這些職位都代表著巨大的責任與奉獻。</p><p>從路透社的報導中，我們得知了她逝世的消息。這意味著一個時代的結束，也代表著一位在國際舞台上發光發熱的女性，告別了她為國家和世界服務的生涯。雖然報導沒有提到她逝世的具體原因或細節，但我們可以想像，對於南非的民眾以及曾經與她共事、受到她啟發的人們來說，這都是一個值得緬懷的時刻。她的貢獻將被歷史記住，尤其她在開創女性政治領導先例方面的意義更是深遠。</p><p>總之，南非失去了她們第一位女性副總統，國際社會也失去了一位重要的聯合國官員。這則新聞就是這樣一個簡單而沉重的事實。她的離去，讓大家再次意識到那些為公共服務努力奉獻的人有多麼珍貴。在南非和聯合國，肯定會有許多人追憶她曾經的成就與影響力。報導只告訴我們這個人已經逝世，而她的過去，代表著一種典範。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Farewell, Trailblazer: South Africa's First Female Deputy President and UN Official Dies",
-    "enContent": {
-      "basic": "South Africa's first female deputy president, who was also an important official at the United Nations, has passed away. This news was reported by Reuters. She was a very important person because she held high positions both in her home country and on the global stage. Being the first woman to be a deputy president in South Africa showed her strong leadership. Her work at the UN meant she helped with world issues. Her death is a big loss for South Africa and for international efforts. People will remember her for her significant contributions.",
-      "intermediate": "Reuters has reported the passing of South Africa's first female deputy president and a prominent United Nations official. This marks the end of a remarkable career for a trailblazing figure who held significant roles both domestically and internationally. As the inaugural female deputy president, she shattered barriers in South African politics, demonstrating exceptional leadership and influence. Her tenure as a UN official further extended her impact globally, where she contributed to various international initiatives. Her demise represents a profound loss for both South Africa and the wider international community, leaving a legacy of dedicated public service.",
-      "advanced": "Reuters has confirmed the demise of South Africa's inaugural female deputy president, who also served as a distinguished official within the United Nations. This announcement signifies the conclusion of an extraordinary career for an influential figure who navigated both national politics and global diplomacy with considerable impact. Her pioneering role as the first woman to hold the deputy presidency in South Africa was a testament to her profound leadership and her capacity to reshape traditional political landscapes. Concurrently, her contributions as a UN official underscored her commitment to broader international objectives, engaging with critical global challenges. Her passing represents a significant void for both the South African nation and the international community, commemorating a life defined by groundbreaking public service and exceptional leadership."
-    },
-    "vocabulary": [
-      {
-        "word": "United Nations",
-        "zh": "「聯合國」：一個由很多國家組成的國際組織，主要目標是維持世界和平、幫助各國好好合作，並且保護大家的人權。你可以想像它是一個很大的「地球村村長」會議。"
-      }
-    ],
-    "id": "r-4",
-    "type": "regional",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "非洲",
-    "date": "2026-11-23",
-    "sourceName": "Reuters",
-    "sourceLink": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX3BXSGxmTzRxd0JnLXpoYlFyaFl3VDNCeTNXZmxZTGV4VkVoRVdOaEZ0c1p6Si01andkTElkZm5XXzc5cmVCZHQ1VEF1UVJwXzZRdG9GRmU5R3Rwb0xkVFZudERqUTNjUjNRSXpwa2Mxa1lQczFhTlNWbTlMb25lMHRwdmJtQTNDZVowTGNyS3h1SWxVeWF2MzYxTFFoMDY2V21qSVNjQWpLS1pVNUE?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "巴林遭襲兩人受傷 沙烏地阿拉伯痛批「犯罪行為」",
-    "zhSummary": "巴林發生一起攻擊事件，造成兩人受傷。沙烏地阿拉伯強烈譴責，並暗示伊朗相關團體涉入，使中東地區的緊張情勢再次升溫。",
-    "zhContent": "<p>最近中東地區又發生了一件讓人有點緊張的消息。根據外國媒體法國24的報導，巴林這個國家發生了一起攻擊事件，導致兩個人受傷。這起事件迅速引起了國際關注，特別是鄰國沙烏地阿拉伯，他們公開強烈譴責這些行為，並將其稱為「犯罪」攻擊。雖然報導沒有直接點名是誰發動，但在這類新聞中提到「伊朗攻擊」通常暗示著事件與伊朗或其支持的武裝團體有關，讓地區的安全情勢再次成為焦點。</p><p>這次發生在巴林的攻擊，具體細節雖然沒有完全公開，但從新聞標題的「strike」一詞來看，通常指的是空襲，可能是利用無人機或飛彈進行。巴林是一個位於波斯灣的島國，它的地理位置使得它在區域衝突中常常受到影響。這次的攻擊造成了兩位民眾受傷，雖然傷勢情況沒有詳細說明，但任何這類事件都會讓當地居民感到不安，並對日常生活造成一定的衝擊。目前，巴林當局已經針對這起攻擊展開調查，試圖釐清事件的經過和幕後的發動者。</p><p>對於這起事件，沙烏地阿拉伯的反應特別受到矚目。沙烏地阿拉伯與巴林是重要的盟友，他們對這次攻擊表達了強烈的憤怒，並公開指責這是「犯罪」行徑。沙烏地阿拉伯長期以來都將伊朗視為區域主要對手，兩國在中東地區的影響力競爭激烈，經常透過代理人戰爭或間接衝突來較量。因此，當這類攻擊發生時，沙烏地阿拉伯總是很快地將矛頭指向伊朗或其盟友，認為這些行為破壞了區域的和平與穩定。這樣的指控，無疑讓原本就複雜的兩國關係更加緊張。</p><p>截至目前為止，巴林官方仍在持續調查這起攻擊，並對受傷者提供協助。沙烏地阿拉伯的嚴厲譴責也代表了他們在區域安全議題上堅定的立場。這起事件提醒大家，中東地區的緊張關係依然存在，各種衝突和指控不時會浮現，影響著當地的居民生活和區域穩定。新聞的重點停留在事件的發生、各方的反應，以及正在進行的調查上，沒有更多關於長期結果或國際走向的預測。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Attack in Bahrain Wounds Two, Saudi Arabia Condemns 'Criminal' Act",
-    "enContent": {
-      "basic": "An attack in Bahrain wounded two people. Saudi Arabia called it a 'criminal' act and suggested Iran was involved. This event has increased tension in the Middle East.",
-      "intermediate": "Two individuals were injured in a recent attack in Bahrain, prompting strong condemnation from Saudi Arabia, which labeled the incident as 'criminal.' The event is believed to be linked to Iran or its affiliated groups, escalating existing regional tensions.",
-      "advanced": "A recent strike in Bahrain resulted in two injuries, drawing immediate and strong condemnation from Saudi Arabia, which characterized the incident as a 'criminal' act. While specific perpetrators were not identified, the context of the attack, coupled with Saudi Arabia's explicit accusations, points towards Iranian involvement or that of Iran-backed proxies, further exacerbating the already fraught geopolitical landscape of the Middle East."
-    },
-    "vocabulary": [
-      {
-        "word": "condemn",
-        "zh": "譴責 (qiǎnzé) – 指的是非常嚴厲地批評某件事或某人的行為很糟糕、不對。想像老師對不守規矩的同學很生氣地說「你這樣做太不應該了！」就是一種譴責。"
-      },
-      {
-        "word": "strike",
-        "zh": "攻擊/襲擊 (gōngjí/xíjí) – 指的是用武力或暴力去傷害別人或破壞事物。像是在遊戲裡，你用武器去打敵人，那就是一種攻擊。新聞裡的「strike」通常是指軍事上的空襲或導彈攻擊。"
-      }
-    ],
-    "id": "r-5",
-    "type": "regional",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "中東與中亞",
-    "date": "2026-11-23",
-    "sourceName": "France 24",
-    "sourceLink": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ3B0RlN5WnZmMGdZNVJtaTI1QUpoczRJUlhjV1FhOFRqR0ZBTndnS3JHNFJxaXozM3IwNlFiR0RmdlFHUm1Zd0VfWnloRXNOcWtjSWRSSGx4ejcwRDFraUpRam9WU2R5ek5saDI1U1NiNmpUX1E0d3NzeGdsbmROWnE3VHllUl9HTllBM2pMNmhIWXVpcXhMYTlyaVpBcHlBeG55SHF0SlJvenhCYVREYjV3?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "亞洲股市「驚魂不定」！是AI泡沫要破了嗎？",
-    "zhSummary": "最近，亞洲好幾個國家的股票市場突然大跌，大家都在猜測，這是不是跟現在很紅的「AI人工智慧」有關，擔心是不是因為對AI的投資太熱門，造成了一個可能破掉的「泡沫」。",
-    "zhContent": "<p>最近亞洲的股票市場有點「驚魂不定」喔！許多大型企業的股價都像搭了雲霄飛車一樣，一下子跌了不少。而這波跌幅背後，大家都在討論是不是跟近年來很夯的「AI人工智慧」有關。有專家開始擔心，是不是一個大家瘋狂投入AI的「泡沫」快要破了，才讓股市出現這麼大的震盪。</p><p>這種擔心其實是有原因的。過去一段時間，許多跟AI相關的公司，特別是那些研發AI晶片、軟體或提供AI服務的科技巨頭，他們的股票價格都像坐火箭一樣，瘋狂飆漲。投資人認為AI會徹底改變我們的生活和工作方式，所以紛紛把大筆資金投入這些公司，希望趕上這波潮流。然而，當這些股票的價格漲得太高太快，許多人便開始質疑，這些公司的實際營收和獲利能力，是否真的能支撐這麼高的市場價值。</p><p>根據外國媒體半島電視台（Al Jazeera）的報導，這波市場下跌正是因為投資人對AI相關股票的「估值」產生了疑慮。他們擔心，這些公司的未來收益可能還無法完全合理化現今的超高股價，認為市場對AI的期待和實際情況之間，可能存在著巨大的落差。這種擔憂一旦開始蔓延，許多投資者為了避免可能面臨的虧損，便會迅速拋售手中的股票，導致股價進一步下跌。</p><p>結果就是，包括日本、韓國等亞洲主要股市都受到了影響，出現了明顯的下跌。尤其是那些被視為與AI產業緊密相關的科技股，跌幅更是引人關注。目前，市場仍在密切觀察這波「AI泡沫」的說法是否會持續發酵，以及投資人對於人工智慧產業未來發展的信心，是否會因此受到長期的影響。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中提到的「AI泡沫」是什麼意思？它為什麼會讓股市下跌呢？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Asian Stock Markets Tumble Amid AI Bubble Fears",
-    "enContent": {
-      "basic": "Asian stock markets have fallen sharply recently. Many worry this is due to an 'AI bubble' – too much investment in artificial intelligence companies causing their prices to rise unsustainably, which might soon 'burst.'",
-      "intermediate": "Stock markets across Asia, including Japan and South Korea, have seen significant drops. This downturn is linked to growing concerns that the high prices of AI-related company stocks are not supported by their actual value, leading to fears of an 'AI bubble.'",
-      "advanced": "According to Al Jazeera, Asian stock markets experienced a tumble as investors grew wary of the rapidly inflated valuations of AI-related companies. After a period of soaring stock prices for AI tech giants, doubts emerged about whether their future earnings could justify such high market values, prompting widespread selling and market declines."
-    },
-    "vocabulary": [
-      {
-        "word": "bubble",
-        "zh": "泡沫：在經濟或股市中，「泡沫」指的是某種資產的價格在短時間內被炒得非常高，遠超過它實際的價值，就像吹泡泡一樣，看起來很大很漂亮，但隨時都有可能破掉。"
-      },
-      {
-        "word": "tumble",
-        "zh": "暴跌：當股票或商品價格「暴跌」時，就像從高處突然滾下來一樣，指的是價格在很短的時間內大幅度地、快速地下降。"
-      }
-    ],
-    "id": "r-6",
-    "type": "regional",
-    "category": "科技探索",
-    "tagClass": "tag-tech",
-    "region": "東北亞",
-    "date": "2026-11-23",
-    "sourceName": "Al Jazeera",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaWg2VjJNckwyMnpNTjV6cnBRckpmX2hndGxyM29qMnU0aml6bUNicGJPNXJKdzludzVfYVNhSHpJR0xhZjJMeHFDM3d4MldqQUJPbE9ha3VFbjMyLXFEeS1VSkFxejNJN2czNFlnMF9uNGdnb2lPUUdoTmZZeUFrbHFfNjVsZzc5QUVSR3hST2VYaDB1S2dYd0ktRWNoSHNmQUHSAacBQVVfeXFMUHlLZVl5SzNCcWd0RjktYlZwT2pDLXNDZmg1dzNKQ2k4VFZaa08xWjhQcEFubzhxYnpsZWxQU3ZIaGZSZlFzOGlrY3RRNUlLczVZRk8xN05VdkduMFRaVy03ME5zMWFtT0JSSWRqTzZ0cjVtUVBwYzJ5LWZhM0FiOFlSSlJHS1ZhcmZqeGlFdi1CLTBLeVpVSFNJVElhSnQxQmU4WS1hSWM?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "亞洲健美冠軍驟逝：伊拉克選手薩賈德·賈瓦德奪冠數日後離世",
-    "zhSummary": "伊拉克健美選手薩賈德·賈瓦德在亞洲健美錦標賽奪冠後不久，不幸傳出離世消息，震驚體育界。",
-    "zhContent": "<p>最近，伊拉克體育界傳來一個讓人感到非常震驚和惋惜的消息。一位年輕有為的健美冠軍薩賈德·賈瓦德（Sajad Jawad），在剛剛贏得亞洲健美比賽的最高榮譽後，卻在短短幾天內不幸離世了。這個突如其來的噩耗，讓所有認識他、支持他的人，以及全球的健美愛好者都感到難以置信。</p><p>薩賈德·賈瓦德不久前才在亞洲健美錦標賽的舞台上大放異彩，他憑藉著多年的努力、鋼鐵般的意志，以及令人驚嘆的肌肉線條，成功擊敗了來自各國的頂尖好手，奪下了象徵最高榮譽的亞洲冠軍頭銜。這場勝利不只是他個人生涯的重大里程碑，更為伊拉克這個國家贏得了光榮。然而，當大家還沉浸在為他慶祝的喜悅與驕傲之中時，悲劇卻在悄然降臨。</p><p>作為伊拉克健美界的新星，薩賈德·賈瓦德一直以來都以嚴謹的態度和不懈的努力著稱。他為了達到最佳狀態，付出了常人難以想像的汗水與時間。他的成功，激勵了無數渴望在體育領域展現自己的年輕人。大家都期待他能在國際舞台上繼續發光發熱，為伊拉克爭取更多榮譽，沒想到這場亞洲冠軍賽竟成了他最後的舞台。</p><p>這位在亞洲健美界剛嶄露頭角的年輕冠軍，在獲得最高榮譽後不久，便意外地結束了他充滿潛力的人生。儘管新聞報導中並未詳細說明他過世的具體原因，但他的離去，無疑是伊拉克乃至整個亞洲健美界的一大損失。他雖然短暫，卻以冠軍之姿留下了深刻的印記，讓大家對這位才華橫溢的選手留下了無盡的懷念。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Iraqi Bodybuilding Champion Sajad Jawad Dies Days After Winning Asian Crown",
-    "enContent": {
-      "basic": "Iraqi bodybuilding champion Sajad Jawad passed away just days after winning the Asian crown. This sad news shocked many people who knew him and followed his sport. He worked very hard to become a champion, and his death is a great loss to the bodybuilding world.",
-      "intermediate": "Sajad Jawad, a prominent Iraqi bodybuilder, tragically died only days after securing the coveted Asian crown. His sudden passing has sent shockwaves through the sports community and among his fans. Jawad was celebrated for his dedication and rigorous training, which culminated in his recent triumph at the Asian championships, bringing honor to Iraq. The specific cause of his death has not been detailed in reports.",
-      "advanced": "The international bodybuilding community is mourning the untimely death of Iraqi champion Sajad Jawad, who passed away mere days after achieving the pinnacle of his career by winning the Asian crown. Jawad's victory at the Asian Bodybuilding Championship was a testament to his relentless discipline and formidable physique, earning him widespread acclaim and national pride. This sudden and unexplained demise of a rising star has left many questions unanswered and marks a profound loss for Iraqi athletics and the sport globally."
-    },
-    "vocabulary": [
-      {
-        "word": "champion",
-        "zh": "冠軍：在比賽中表現最出色，贏得第一名的人。"
-      },
-      {
-        "word": "crown",
-        "zh": "桂冠：這裡不是指國王戴的皇冠，而是指在比賽中贏得的最高榮譽或獎項，代表著勝利和成功。"
-      }
-    ],
-    "id": "r-7",
-    "type": "regional",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "東南亞",
-    "date": "2026-11-23",
-    "sourceName": "Al Jazeera",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0szdXAyZjE3VVNPUW9vSlg4elktbnNsZGhtNVpaa1BqQmhaU3NGd3B0RmwwR3QyRlFDR1BzaXVVT1JFOFAxUE9nU05NWjNSS3pyZTVxb1p2ZXJKaHlfNi1TZ1ZDM1dlc2F2b3NFWmZDaTBaTHk2dFhTVy03M0Zab1lqSnFreDlUVEQ0bXY4cXlEYnhJYUdtaThRMXI0d083VGhDZERoSVZ3Z0RpQ0dtN0JYWk1WVEduSkFVQ2FSUXfSAcYBQVVfeXFMTk1xcHVLbGVscDIzWlowdnNFdWpib1gyUGljUE9Hb2V6YnNQWlNOdVBXR2ZudTB1Vy00cFJrSXZRTTcyQ3AtMTAyV2pFdk1wTWx0VUlNSk1QVjFhUEgxNkFkbGlqTDFnaXhjVjlBUlc0Sm02WjYzNWthQzV2bFNDU0dJcjBGZFZjbEpVYjY3MDNjZFhWd0x2NUJCaHQwMWZyZnFSaVkxdVVoQS1ZSlg5NTFqTDVWU0hGWGgxdFZocGgzTWY1Xzl3?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "太平洋島國英式籃球新星，準備閃耀！",
-    "zhSummary": "澳洲廣播公司（ABC太平洋）報導指出，太平洋島嶼國家有許多具天賦的英式籃球選手，現在將有更多機會讓她們的才華被世界看見，登上更大的舞台。",
-    "zhContent": "<p>最近，一則來自澳洲廣播公司（ABC太平洋）的新聞，讓大家把目光投向太平洋島嶼國家的英式籃球運動。這篇報導指出，這些島國的運動員們有著與生俱來的運動天賦，而現在，正是她們展現英式籃球潛力的最佳時機。背後的原因是，未來將有新的機會和平台，讓這些來自熱帶島嶼的優秀選手能夠被世界看見，甚至站上國際級的比賽舞台。</p><p>報導中提到的「嶄新機會」，主要指的是澳洲體育界與太平洋島國之間建立的更緊密合作關係。據悉，澳洲的英式籃球協會與多個太平洋島嶼的國家運動組織，共同啟動了一項長期的發展計畫。這個計畫的目標很明確，就是希望能夠系統性地發掘並培育當地的年輕英式籃球選手，提供她們更專業的訓練資源，並為她們創造參與更高層級比賽的管道。</p><p>為什麼此時會推出這樣的計畫呢？客觀來說，長期以來，太平洋島嶼國家雖然不乏有天賦的英式籃球運動員，但由於地理位置相對偏遠、訓練資源有限，加上缺乏足夠的曝光機會，使得她們的才華很難被國際體壇注意到。澳洲廣播公司的報導強調，這些選手對英式籃球充滿熱情，她們的拼搏精神與身體素質都非常出色，如果能獲得適當的栽培，絕對有能力成為國際級的運動員。</p><p>目前，這項為太平洋島國英式籃球選手量身打造的發展計畫已經啟動，首批選拔活動已經陸續展開。部分表現突出的年輕選手，甚至已經獲得前往澳洲進行專業試訓的邀請。預計在接下來的幾年裡，我們將能看到越來越多來自斐濟、薩摩亞、東加等太平洋島嶼國家的英式籃球好手，活躍在澳洲國家級的聯賽，甚至代表國家參與國際賽事，為她們的家鄉爭取榮譽。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Time for Pacific islands-based netball talent to shine",
-    "enContent": {
-      "basic": "According to ABC Pacific, there's a new focus on netball talent from Pacific island nations. New opportunities are emerging to help these athletes from places like Fiji, Samoa, and Tonga, gain more exposure and professional training. This initiative aims to help them play in higher-level leagues, possibly in Australia, and even represent their countries internationally. It's an effort to support their natural talent and passion for the sport, overcoming past limitations like remote locations and limited resources.",
-      "intermediate": "ABC Pacific reports on a significant development for netball players in Pacific island nations. The headline suggests a new era where their talent will be recognized and given a platform to 'shine'. This likely involves collaborations between Australian netball associations and Pacific sporting bodies to establish pathways for young, gifted athletes. Historically, these players, despite their innate athletic abilities and dedication, faced challenges due to geographical isolation and limited resources. The new programs are designed to provide professional training and competition exposure, aiming to elevate their performance and facilitate their entry into national and international leagues. This move is expected to bring fresh talent to the global netball scene.",
-      "advanced": "A recent dispatch from ABC Pacific highlights a pivotal moment for netball talent originating from Pacific island nations. The prevailing narrative suggests a concerted effort to foster and showcase the inherent athletic prowess within these regions. This initiative presumably entails a comprehensive strategic alliance between established netball organizations, such as those in Australia, and various Pacific island sporting federations. The core objective is to dismantle historical barriers – including resource scarcity and geographical remoteness – that have previously impeded these athletes' ascension to professional echelons. By institutionalizing structured training regimens, competitive pathways, and international exposure, the program endeavors to cultivate a new generation of elite netball players who can transcend regional limitations and significantly contribute to the sport's global landscape, thereby enriching both national pride and international competition."
-    },
-    "vocabulary": [
-      {
-        "word": "Netball",
-        "zh": "英式籃球 – 一種團體球類運動，類似籃球，但規則有些不同，例如不能運球，而且每位球員在場上都有固定的活動範圍。在澳洲和太平洋島國很受歡迎。"
-      },
-      {
-        "word": "Talent",
-        "zh": "天賦 – 指一個人天生就擁有的才能或潛力，例如在運動、音樂或學習方面的出色表現。"
-      }
-    ],
-    "id": "r-8",
-    "type": "regional",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "大洋洲",
-    "date": "2026-11-23",
-    "sourceName": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVWdHUElidVRvQnU4NHJWNGJSM09WdFhXSHRGeXRSZE4yMjcyc1E0c2UyS3F4S1hIN3JIU25WLXJ5MV9GTzRGUXZUeWgtRllzb19KdEEwOG9UVmFBSXlWN09UV2JVNHpUUFdhUFZnVlZTaXlGOWZGS2lNcjNCaHRmeGFGbDlFeExx?oc=5",
     "isFeatured": false
   }
 ]
