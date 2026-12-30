@@ -1,5 +1,425 @@
 [
   {
+    "zhTitle": "國內資安風暴持續擴大 金管會統計十月至今已收到六十一件通報",
+    "zhSummary": "金管會公布最新統計，國內金融相關的資安通報案件在十月之後明顯增加，累積數量已經達到六十一件。",
+    "zhContent": "<p>國內的資訊安全問題近期受到高度關注，根據主管機關金融監督管理委員會的最新統計數據顯示，從今年十月份開始到現在，官方已經陸續收到總共六十一件的資安事件通報。這項數據顯示出相關單位在面對網路安全威脅時，接獲的通報案件數量在短時間內累積到一定的規模。</p><p>在這些收到的通報內容當中，包含了各種不同類型的資安狀況。相關單位的統計指出，通報的案件來源涵蓋了不同的金融相關機構與業務範圍。這些事件的發生形式與影響程度不盡相同，但都被要求必須依照規定程序向主管機關進行通報與處理。</p><p>針對這波通報數量的增加，相關單位的負責官員說明了目前的處理進度。官方表示，在接獲各個單位的資安通報之後，已經要求相關機構必須依照既定的標準作業流程進行後續的修復與防範措施，以避免類似的情況再次發生並降低可能造成的影響。</p><p>隨著這六十一件通報案件的累積，金管會目前正持續追蹤各個機構的改善狀況。相關單位的最新統計與處理結果也在這次的公開說明中完整呈現，讓外界了解目前國內金融相關領域在資訊安全方面的實際應對進度與案件總數。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，金管會公布的資安通報數量代表了什麼樣的客觀現象？",
+      "生活與未來：你覺得當金融相關機構面對資安通報時，通常需要執行哪些標準程序？",
+      "獨立思考提案：針對資訊安全通報數量的增加，你認為相關單位可以採取哪些具體做法來降低風險？"
+    ],
+    "enTitle": "Taiwan Financial Regulator Receives 61 Cybersecurity Incident Reports Since October",
+    "enContent": {
+      "basic": "The Financial Supervisory Commission in Taiwan has received 61 cybersecurity reports since October.",
+      "intermediate": "The financial regulator reported a total of sixty-one cybersecurity incidents from various institutions starting in October.",
+      "advanced": "Amid a growing wave of digital threats, Taiwan's Financial Supervisory Commission disclosed that it has processed sixty-one official cybersecurity incident notifications since the beginning of October."
+    },
+    "vocabulary": [
+      {
+        "word": "Cybersecurity",
+        "zh": "資訊安全。指保護電腦網路、程式和資料不被未授權存取或攻擊的技術與措施。"
+      },
+      {
+        "word": "Report",
+        "zh": "通報或報告。在這裡指相關機構將發生的資安狀況正式呈報給主管機關的動作。"
+      }
+    ],
+    "id": "t-1",
+    "type": "thematic",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "全球",
+    "date": "2026-12-30",
+    "sourceName": "公視新聞",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hOW03dEEzc0JKRDdTQzJvbHNCQzMtWi1wMFVtNXVCMTFXbjlrYzRna2VaWmg5T2xnUnV3dTJPQWgyRVZZNExYZU9CTktrenc?oc=5",
+    "isFeatured": true
+  },
+  {
+    "zhTitle": "英國西南部海域生態大變動：海洋生物奇觀背後的科學觀察",
+    "zhSummary": "BBC報導指出英國西南部的海洋環境正在發生轉變，海洋生物的生態與過去有所不同，科學家與潛水客記錄到了許多特別的生態現象。",
+    "zhContent": "<p>根據英國廣播公司BBC的報導，位於英國西南部的海域最近出現了許多令人驚嘆的野生動物相遇事件。隨著海洋環境的改變，這片海域的生態系統也正在經歷微妙的轉變，吸引了許多海洋生物學家與潛水愛好者的目光。</p><p>報導中提到，當地海水溫度的變化以及洋流的影響，使得某些原本不常見的海洋生物開始頻繁出現在這片海域。潛水員和研究人員在水下拍攝到了大量珍貴的畫面，記錄下這些生物在特定海域活動的軌跡與行為模式。</p><p>海洋研究人員表示，這些現象與近年來的氣候變遷和海洋環境數據息息相關。科學團隊持續透過水下攝影與追蹤設備，收集關於水溫、鹽度以及生物族群分佈的詳細數據，藉此分析海洋環境變動對當地生態造成的實際影響。</p><p>目前相關的研究計畫仍在持續進行中，科學家們正積極整理這些第一手的觀察資料，以便更準確地掌握英國西南海域未來可能發生的生態轉變與發展趨勢。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中提到的海洋生態轉變，科學家主要是透過哪些方式來進行記錄與研究？",
+      "生活與未來：你覺得海水溫度和洋流的改變，會對當地的漁業活動造成什麼樣的影響？",
+      "獨立思考提案：如果你是研究團隊的一員，除了水下攝影之外，你還會想用什麼方法來了解海洋生物的變化？"
+    ],
+    "enTitle": "Spectacular wildlife encounters in the South West's changing seas",
+    "enContent": {
+      "basic": "The seas in the South West are changing, and people are seeing amazing marine animals.",
+      "intermediate": "BBC reports that changing marine environments in the South West of the UK have led to spectacular wildlife encounters, captured by divers and researchers.",
+      "advanced": "Recent observations in the South West's dynamic marine ecosystems highlight unusual wildlife encounters driven by environmental shifts, prompting ongoing scientific investigation by researchers."
+    },
+    "vocabulary": [
+      {
+        "word": "Encounters",
+        "zh": "相遇、遭遇。指人們或動物在某個地方意外或短暫地碰面。"
+      },
+      {
+        "word": "Marine",
+        "zh": "海洋的。用來形容生活在海裡或是與海洋相關的事物。"
+      }
+    ],
+    "id": "t-2",
+    "type": "thematic",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "全球",
+    "date": "2026-12-30",
+    "sourceName": "BBC",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50MlNnQnBIaDNNODJFTXcxUnNoU3NIb3lVZTM2aDhES2thbURwTjNLaEpiRnRVRkZ3T205X3hQUTVpQ3lBV0NRUXk4SVVpcnNjMjhyOHJnREhWLVBYVlE?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "美國國會能對川普上台後的高等教育與學生貸款做些什麼？",
+    "zhSummary": "報導探討美國國會在川普重新執政後，針對高等教育政策以及學生貸款可能出現的變動，究竟擁有什麼樣的權力與可以採取什麼樣的行動。",
+    "zhContent": "<p>美國總統當選人川普即將重返白宮，這也讓許多人開始關心美國的高等教育政策以及學生貸款制度會不會出現大改變。面對未來可能發生的政策調整，美國國會其實擁有許多實質的監督與立法權力。根據美國的政治體制，國會不只是立法機構，也掌握了聯邦政府的財政預算大權，這意味著教育部的經費分配以及相關政策都需要經過國會的同意與審查。</p><p>在學生貸款的部分，過去幾年美國政府曾推出減免學貸的計畫，引發了許多的討論與法律訴訟。如果川普上台後想要取消或修改這些學貸減免措施，國會議員們可以透過立法程序來阻止，或者提出新的法案來規範學貸的發放條件與還款機制。另一方面，國會也能夠透過舉行聽證會的方式，傳喚教育相關官員到場說明，藉此監督行政部門在高等教育上的具體作法。</p><p>除了學貸之外，國會對於高等教育的影響還包括了聯邦研究經費的撥款。許多大學仰賴聯邦政府的資金來進行科學研究與校園建設，國會可以決定要增加或是刪減這些預算。此外，針對大學招生政策、校園言論自由以及學費調漲等問題，國會也能夠過修法來對全美國的大學產生約束力，這些都是國會監督行政權的重要工具。</p><p>不過，國會能夠採取什麼樣的實際行動，很大程度取決於參議院與眾議院的政黨席次分布。如果國會多數黨與總統屬於同一政黨，推動政策就會順利許多；反之，如果國會由不同政黨把持，政策攻防就會變得非常激烈。目前各界都在密切關注國會接下來會如何運用手中的權力，來因應即將到來的高等教育與學貸政策變革。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，美國國會透過哪些具體方式來監督行政部門的教育政策？",
+      "生活與未來：你覺得由國會來決定聯邦預算與學貸政策，對美國的大學生會產生什麼樣的影響？",
+      "獨立思考提案：面對政治權力的分配，你認為立法機關和行政機關應該如何分工合作才最有效率？"
+    ],
+    "enTitle": "What Congress can do about changes to higher education and student loans under Trump",
+    "enContent": {
+      "basic": "This article discusses the actions the US Congress can take regarding changes to higher education and student loans under Trump's upcoming presidency.",
+      "intermediate": "As the incoming administration prepares to take office, lawmakers in Congress hold significant budgetary and legislative powers to shape or challenge federal education policies and loan forgiveness programs.",
+      "advanced": "The report details how the division of political power within the House and Senate will ultimately determine Congress's ability to enact legislation, conduct oversight, and influence the future landscape of higher education funding and student debt relief."
+    },
+    "vocabulary": [
+      {
+        "word": "Congress",
+        "zh": "國會。指美國的立法機關，由參議院與眾議院組成，負責制定法律與審查國家預算。"
+      },
+      {
+        "word": "Budget",
+        "zh": "預算。指政府或機構在特定期間內收入與支出的計畫金額。"
+      }
+    ],
+    "id": "t-3",
+    "type": "thematic",
+    "category": "人文流行",
+    "tagClass": "tag-human",
+    "region": "全球",
+    "date": "2026-12-30",
+    "sourceName": "NPR",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSXNPTmlPeDQySVk5TnJNNjlaYUxxRHRSZFhRSFcyZ1hDYUt0d3N5ckl1RHgtMHYzUGdYMWRQQkV6RWRHRkE2eURBRUZPMnBUWi1NZHlaUFJyMnBrN2ZicTFKOGZCNEdOVS1rX0l0UjBsekVpLThQeFRGeGRrY3gtY1I2NzYzb0czS245X2IyUFpGRmxxZldmOWpsUVBVcWJfT1NxMkdmVGwxaEs1ZTVXN3l2NFFxQTRRYm43Mk1FLS1VVWdYVkk3ag?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "科學家揭開鯨魚的秘密世界：用現代科技聽懂海洋巨人的對話",
+    "zhSummary": "衛報報導科學家如何運用先進的錄音與追蹤技術，深入探索鯨魚的社會行為與溝通方式。",
+    "zhContent": "<p>英國衛報近期報導了一項關於鯨魚的科學研究進展。過去人類對這些海洋巨人的了解非常有限，因為牠們大部分的時間都在深海活動，很難進行長時間的觀察。不過，隨著科技的進步，科學家現在有了全新的工具來記錄和分析鯨魚的生活，特別是牠們如何在地底下或黑暗的海水中彼此溝通與互動。</p><p>研究團隊在鯨魚身上裝設了體積小巧且不會傷害牠們的高科技感應器。這些感應器不僅可以記錄鯨魚的潛水深度和游動速度，還能收錄牠們發出的各種聲音。透過這些設備，科學家發現鯨魚的溝通方式比想像中還要複雜許多，牠們會針對不同的情境發出特定的聲音，甚至在群體移動時展現出高度的組織性與合作行為。</p><p>除了聲音紀錄之外，科學家也利用空拍機和衛星影像來追蹤鯨魚的遷徙路線。這些客觀的數據幫助研究人員拼湊出鯨魚在不同季節的活動範圍與覓食習慣。過去許多關於鯨魚行為的猜測，現在都能透過這些精確的科學儀器進行驗證，讓生物學家能夠更準確地掌握牠們在海洋生態系統中所扮演的角色。</p><p>這項長期研究計畫目前仍在持續進行中，科學團隊計畫將收集到的海量音訊資料交由人工智慧系統進行分析，以更快辨識出不同鯨魚族群的聲音特徵。隨著資料庫的不斷擴充，科學界對於這些海洋生物的認知正在逐一更新，相關的研究成果也陸續發表在國際科學期刊上。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則報導中，科學家使用了哪些新工具來研究鯨魚？",
+      "生活與未來：你覺得透過科技了解動物的行為，能為海洋保育帶來什麼改變？",
+      "獨立思考提案：如果你是研究團隊的一員，你最想用這些設備去調查鯨魚的哪一個行為？"
+    ],
+    "enTitle": "The secret world of whales: how science is revealing the truth about these extraordinary creatures",
+    "enContent": {
+      "basic": "Scientists are using new technology to learn about whales.",
+      "intermediate": "Advanced sensors and audio equipment help researchers understand how whales communicate and behave in the ocean.",
+      "advanced": "The Guardian reports on how cutting-edge scientific methods are uncovering the complex social structures and communication systems of whales."
+    },
+    "vocabulary": [
+      {
+        "word": "sensor",
+        "zh": "感應器，一種用來偵測並記錄周遭環境變化的精密的電子設備。"
+      },
+      {
+        "word": "migration",
+        "zh": "遷徙，動物為了覓食或繁殖而進行的季節性大規模移動。"
+      }
+    ],
+    "id": "t-4",
+    "type": "thematic",
+    "category": "科技探索",
+    "tagClass": "tag-tech",
+    "region": "全球",
+    "date": "2026-12-30",
+    "sourceName": "The Guardian",
+    "sourceLink": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWDRtSlFMbXZ0YlUzeUJSR3pLZk42b1lwZzNDb3I3dld1X2Q2TkkzVmNxMFVGWGZONWxOUWZPSlV4MGx2V3lyR09la2tuZkRxeVVSQ2h5X1hPbUQ5SlZUUFZ3RlJXbmxpZC1LaXdjOXlwNlcwVUZRSUNyZzRSSkQ3UzRsVmtHcHJudVFpVXJjTnFlQWFlOGxVWWZvaURPS0didk5Cc0VCWTFDWGRqQTFncEtzWE5YV0JDRjZFZ0VrcC1La0tKalE?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "川普點名美國聯準會 比中國或俄羅斯更危險",
+    "zhSummary": "美國前總統川普在公開訪問中表示，掌管美國經濟命脈的聯準會，比起中國或俄羅斯等外國對手，對美國來說是更危險的敵人。",
+    "zhContent": "<p>美國前總統川普日前在接受媒體訪問時，針對美國中央銀行發表了令人關注的言論。他公開表示，美國聯準會也就是負責制定美國貨幣政策與調節經濟的最高金融機構，比起中國或俄羅斯等國外勢力，其實是更具有危險性的敵人。這項發言立刻引起了許多財經記者與政治觀察家的注意，因為這把矛頭指向了美國內部的金融核心。</p><p>在這次的訪問過程中，川普詳細說明了他對聯準會的看法。他認為聯準會過去在處理國家經濟問題與利率調整時，做出了許多錯誤的決定，這些決策對於美國經濟造成的衝擊與傷害，遠大於其他國家所帶來的威脅。他也多次公開批評聯準會的現任領導階層，認為他們在調整利率的時機上總是慢半拍，沒有真正符合國家的利益。</p><p>聯準會作為美國的中央銀行，其主要職責是控制通貨膨脹、維持金融穩定並監督銀行體系。然而，美國總統與聯準會之間經常存在著不同的政策目標。總統通常希望利率能夠降低，藉此刺激借貸與經濟成長，但聯準會為了防止物價過高，往往會採取升息等手段。川普這次的發言，正是延續了他長期以來對於聯準會貨幣政策的不滿與公開批評。</p><p>這篇由半島電視台報導的新聞內容，忠實記錄了川普在訪問中的原話與相關背景。隨著美國政治局勢的發展以及經濟數據的不斷變化，聯準會的獨立性與其政策方向，已經成為各界持續討論的焦點話題，而川普將其形容為危險敵人的說法，也再度突顯了政界與金融決策機構之間的張力。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，政治人物和中央銀行為什麼會有不同的立場？",
+      "生活與未來：你覺得利率的高低會如何直接或間接影響一般人的日常生活？",
+      "獨立思考提案：你認為一個國家的經濟決策機構應該完全獨立，還是需要接受政治人物的監督？"
+    ],
+    "enTitle": "Trump says US Federal Reserve more dangerous enemy than China or Russia",
+    "enContent": {
+      "basic": "Donald Trump called the US Federal Reserve a dangerous enemy, more than China or Russia.",
+      "intermediate": "In a recent interview, former US President Donald Trump stated that the Federal Reserve poses a greater threat to the country than foreign powers like China or Russia.",
+      "advanced": "Trump's outspoken criticism of the central bank highlights ongoing tensions between political figures and monetary policy makers regarding US economic management."
+    },
+    "vocabulary": [
+      {
+        "word": "Federal Reserve",
+        "zh": "聯準會（美國的中央銀行，負責管理國家的貨幣政策與金融體系）。"
+      },
+      {
+        "word": "Enemy",
+        "zh": "敵人（指對某個對象構成威脅或敵對的人或組織）。"
+      }
+    ],
+    "id": "r-1",
+    "type": "regional",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "北美洲",
+    "date": "2026-12-30",
+    "sourceName": "Al Jazeera",
+    "sourceLink": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOElEMEhRMnhUNUZ2end1dFF4NGwwd1gwYW4tUlYwNlVOaGZVWjRqOUFmZWQ0NXBIQm1SVjZxS2k2M0FrUUxQTUhheGloVFdUbTl6YmNvempoOE84eXB0cmtIaVRiS0FJZkNZZmo0bV84RlBFUVlJU0Qzc2tQb01kem8wZTVBX1pPRVlYTkd5LS0yX3NFcHFiWUVHdjBWcVA0ZkRuZlFtbE5TNUJ3RWNYOThiUkdoY1XSAbwBQVVfeXFMTmN2T3dZQ0o5NWlsSXFWRk5rRVIzZlZiNk9aUGVQVHNMWGVZNUloZ2VIOWs5blhUd3g0MFo2WXRkd0htWXNDekNFeXpfendQbTJhak1XX2cxVzNPdkttN2M0d0RaRzk5Wl90dzZoTTdPMVNSLU15eGtrUlNkbVRwTnJ0MEFXcjhxeEV2eWlWRVYwUENEcDBMRFVBeWlGSF9tU2YwczlhaTlUSlRIYWF1eFBrYk5qa3lDcTZmQVA?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "南美洲遭逢嚴重洪災與土石流：無情天災帶來的巨大災難",
+    "zhSummary": "路透社報導南美洲部分地區近期遭受嚴重的洪水與土石流侵襲，無情災情讓當地居民面臨失去一切的困境。",
+    "zhContent": "<p>根據外媒路透社的報導，南美洲部分地區最近遭到極端氣候帶來的嚴重侵襲，連續的大雨引發了大規模的洪水與土石流。滾滾黃泥瞬間淹沒了街道、房舍與農田，許多地區的對外交通完全中斷，讓當地的居民措手不及，只能眼睜睜看著家園被大水吞噬。</p><p>在災情最嚴重的區域，水位上升的速度極快，許多人被迫緊急爬上屋頂等待救援。當地的救援單位與消防人員隨即展開大規模的搜救行動，利用直升機和小艇在湍急的水流中尋找受困民眾，並將他們撤離到安全的避難所，但因為泥沙堆積太厚，救援工作進行得非常艱難。</p><p>氣象與相關官方單位指出，這次的災難是由於短時間內的極端降雨量超出當地的排水與山區水土保持負荷，導致河川暴漲並引發山崩。許多基礎設施如橋樑、電力系統和自來水管線都在這場災難中嚴重毀損，造成大面積的停電與斷水。</p><p>目前當地的雨勢雖然逐漸趨緩，但積水消退的速度緩慢，搜救人員仍在持續清理災區並尋找失蹤者。政府已經宣布進入緊急狀態，並開始調度物資分發給無家可歸的災民，協助他們度過眼前的難關。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則報導中，氣象條件是如何引發一連串的連鎖災難？",
+      "生活與未來：當基礎設施如電力與水管損毀時，對當地居民的生活造成了哪些立即的衝擊？",
+      "獨立思考提案：如果你是救援調度員，在交通中斷的情況下你會優先處理哪一種物資？"
+    ],
+    "enTitle": "Severe floods and landslides hit South America",
+    "enContent": {
+      "basic": "South America was hit by severe floods and landslides, causing people to lose their homes.",
+      "intermediate": "According to Reuters, heavy rainfall triggered massive floods and landslides in South America, leaving many residents with nothing.",
+      "advanced": "Recent extreme weather conditions in South America have resulted in catastrophic floods and devastating landslides, destroying critical infrastructure and forcing widespread emergency evacuations."
+    },
+    "vocabulary": [
+      {
+        "word": "Landslide",
+        "zh": "土石流或山崩。指大量的泥土和岩石從山坡上崩落滑下的自然災害。"
+      },
+      {
+        "word": "Infrastructure",
+        "zh": "基礎設施。指一個國家或地區維持運作所需的道路、橋樑、電力和水管等基本建設。"
+      }
+    ],
+    "id": "r-2",
+    "type": "regional",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "南美洲",
+    "date": "2026-12-30",
+    "sourceName": "Reuters",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xZ29ueVhSU1RtSDdiTWl1Unc5a2l5bG05ZmFybEdOYVJyR1VqQ0E3MEtoUTlmdVU2S3VsaXBBME5tZTlPOWhUVkVKX1hoWDFHcHlhUVdKT1VpRkdlbGVCQlk2dHZoSVE?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "德國勒沃庫森公寓樓倒塌事故：救援人員持續搜救與最新進展",
+    "zhSummary": "德國勒沃庫森發生了一起嚴重的公寓大樓倒塌事故，當地救援單位第一時間趕赴現場，展開大規模的搜救行動以尋找失蹤人員，並釐清事故發生的原因。",
+    "zhContent": "<p>德國西部城市勒沃庫森在日前發生了一起驚悚的建築物倒塌事故。根據當地媒體與外電報導，一棟位於該區的住宅公寓大樓在不明原因下突然發生部分倒塌，現場瞬間揚起大量灰塵與瓦礫堆。這起突如其來的意外驚動了附近的居民，消防與警察部門在接獲通報後，立刻調派了大批人力與特種救援設備趕往現場進行處理。</p><p>在救援行動展開的初期，現場情況相當混亂且充滿危險。由於倒塌的建築物結構極度不穩定，隨時可能發生二次倒塌，救援人員無法直接使用大型機具開挖。他們必須依靠搜救犬以及生命探測儀，仔細地在厚重的瓦礫堆中搜尋任何可能的生命跡象。同時，周遭的道路也遭到警方封鎖，以便讓救護車與消防車能夠順利進出，將傷者送往鄰近的醫院接受治療。</p><p>隨著搜救工作的推進，當地官方與相關工程專家也開始介入調查建築物倒塌的確切原因。初步調查方向包含建物本身的結構安全、近期周邊是否有進行大型工程，或是氣體外洩等可能性。不過，由於現場破壞程度相當嚴重，技術人員表示，必須花費更多時間清理瓦礫後，才能夠進入核心區域取得完整的鑑定數據。</p><p>截至目前的最新進展，搜救人員仍然在現場持續進行不間斷的搜尋與清理作業。地方政府相關部門也已開設臨時安置所，提供無家可歸或需要協助的居民必要的生活物資與心理輔導，而詳細的事故原因與最終傷亡人數，則仍有待官方單位在搜救告一段落後對外正式公布。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中，救援人員在面對結構不穩定的危險建築時，採取了哪些具體的搜救步驟？",
+      "生活與未來：你覺得當突發災難發生時，現場資訊的透明度對於大眾有什麼實質上的幫助？",
+      "獨立思考提案：如果你是當地的新聞記者，除了報導救援進度之外，你還會想要追蹤哪些相關資訊？"
+    ],
+    "enTitle": "Rescue efforts continue after deadly apartment collapse in Leverkusen",
+    "enContent": {
+      "basic": "Rescue teams are searching for people after an apartment building collapsed in Germany.",
+      "intermediate": "Emergency services and rescue workers are working around the clock at the collapse site in Leverkusen, using specialized equipment to locate missing individuals.",
+      "advanced": "Authorities in Leverkusen have launched a thorough investigation into the structural failure of the residential building while ongoing rescue operations face significant hazards due to unstable debris."
+    },
+    "vocabulary": [
+      {
+        "word": "collapse",
+        "zh": "倒塌、崩塌。指建築物或結構物因為外力、老化或損壞而突然垮下來。"
+      },
+      {
+        "word": "rescue",
+        "zh": "救援、營救。指在危險或災難發生時，將人員從困境中拯救出來的行動。"
+      }
+    ],
+    "id": "r-3",
+    "type": "regional",
+    "category": "人文流行",
+    "tagClass": "tag-human",
+    "region": "歐洲",
+    "date": "2026-12-30",
+    "sourceName": "DW.com",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNem9VQ2FXX29WMG9hX3JfallOOW9EeFduQ3diYV9wUnFZMmpGeFIwUWdyaWF6VmIwREtqSXlYTk04OGdIZk56UHZSMTI0a0ZWR1BzVnlmdExpYl9kTFJTU19jTGxJVUR6WTZvVXItZGt0QXdiWkxiWkRBMUdEWFVlRXdRSU1VSWUya1gzdndHMzNuRWRpNUp4aTZUSFdRWVM2OWRVYjBnWDA?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "南非政府啟動計畫，重新調查數千起性別暴力案件",
+    "zhSummary": "南非當局為了提升司法正義，決定重新審查並調查數千起先前未獲得妥善處理的性別暴力與謀殺案件。",
+    "zhContent": "<p>南非政府近期宣布了一項重大決定，將針對全國數千起與性別暴力有關的未結案件進行重新調查。這項行動主要針對的是過去在調查過程中，因為各種原因而遭到擱置、證據不足或未能將嫌疑人定罪的案件，範圍涵蓋了性侵犯以及相關的暴力攻擊事件。</p><p>根據官方公布的計畫細節，司法與警察部門將會組成專案小組，重新檢視這些陳年舊案的原始卷宗與物證。隨著科技的進步，當年的許多證物現在可以透過更先進的去氧核糖核酸檢測技術來重新分析，這成為重新開啟調查的重要關鍵之一，也讓原本陷入停滯的案件有了新的突破機會。</p><p>推動這項計畫的背景，來自於社會大眾與各界人權團體長期以來對司法效率的質疑。許多受害者家屬和生存者多年來一直無法得到真相與合理的交代，促使政府部門必須採取具體行動來面對過去案件處理上的疏漏，並試圖修補民眾對司法體系的信任。</p><p>目前這項重新調查的行政程序與相關經費已經獲得編列，各地的警察局與檢察機關正逐步調閱檔案，預計在接下來的幾個月內分批重啟這些案件的調查程序，並與相關的受害者及家屬重新建立聯繫以獲取進一步的證詞。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，是什麼樣的技術進步讓這些陳年舊案有了重新調查的機會？",
+      "生活與未來：你覺得重新調查多年前的案件，可能會遇到哪些實際執行上的困難？",
+      "獨立思考提案：當司法體系決定重啟舊案時，對於受害者與社會大眾會產生什麼樣的實質影響？"
+    ],
+    "enTitle": "South Africa moves to reopen thousands of GBV cases",
+    "enContent": {
+      "basic": "South Africa is reopening thousands of gender-based violence cases to find justice.",
+      "intermediate": "The government has established a special team to re-examine old evidence using modern technology.",
+      "advanced": "Authorities aim to address past investigative shortcomings and restore public trust in the judicial system by systematically reviewing unresolved cases."
+    },
+    "vocabulary": [
+      {
+        "word": "investigation",
+        "zh": "調查。指警察或官方為了查明真相而進行的系統性搜查與詢問過程。"
+      },
+      {
+        "word": "evidence",
+        "zh": "證據。指能夠證明某個事件是否發生過的事物、文件或科學檢驗結果。"
+      }
+    ],
+    "id": "r-4",
+    "type": "regional",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "非洲",
+    "date": "2026-12-30",
+    "sourceName": "APAnews - Agence de Presse Africaine",
+    "sourceLink": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaazE1dERDdDhHZjE3X0wyVHZETF84M2tkMGkxQnB3Y2QwQ0JJSmt1c1pzTW9UOTN2UWdZa1RwZ24wQlNhcEVpeEpSZnVzMmFRdjh5UHd2TGt1Mmg1Q3ZrbzZCNUFWdGx2aFc4d2xUcnVEd21HM21sYkVtcHU?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "孟加拉會加入麥加防禦同盟嗎？",
+    "zhSummary": "這則新聞探討了南亞國家孟加拉是否會加入由沙烏地阿拉伯主導的伊斯蘭軍事反恐聯盟，引發了國際社會對區域安全與外交政策的關注。",
+    "zhContent": "<p>最近國際媒體關注的焦點之一，是南亞國家孟加拉是否會加入一個由沙烏地阿拉伯主導的伊斯蘭軍事聯盟。這個聯盟的總部位於沙烏地阿拉伯首都利雅德，主要目的是協調各個成員國之間的合作，共同打擊恐怖主義與維護區域安全。沙烏地阿拉伯在幾年前成立了這個防禦組織，當時號召了數十個伊斯蘭國家共同參與，希望透過整合力量來應對區域內的安全威脅。</p><p>孟加拉作為一個擁有龐大穆斯林人口的國家，其外交政策與國防動向一直備受中東與南亞地區的關注。過去一段時間裡，相關的外交官員與政府代表針對孟加拉加入該聯盟的可能性進行了多次討論與接觸。支持加入的觀點認為，這有助於孟加拉深化與中東國家的經濟與安全夥伴關係，並且在國際反恐事務上扮演更積極的角色，同時也能確保在海外工作的數百萬孟加拉勞工的權益。</p><p>不過，這項議題在孟加拉國內也引發了不同的討論與考量。部分政治評論員與外交專家指出，孟加拉長期以來奉行獨立自主的外交政策，強調與所有國家保持友好關係，避免過度捲入複雜的中東地緣政治衝突。此外，國內的一些反對聲音擔心，參與這類軍事同盟可能會改變國家的非對抗性質，甚至對孟加拉與其他非伊斯蘭國家的外交關係帶來微妙的影響，因此政府在做決定時必須格外謹慎。</p><p>截至目前為止，孟加拉官方對於是否正式加入該防禦聯盟尚未做出最終決定。相關部門表示，政府仍在評估參與該組織的實際利益與潛在風險，包括國防合作的實質內容以及對國家外交戰略的影響。外交部發言人指出，任何重大的外交與國防政策調整，都需要經過審慎的跨部門評估，並在符合國家最大利益的前提下才會對外公布後續的發展與決定。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，孟加拉政府面對是否加入國際軍事聯盟的議題時，主要考量了哪些不同的利弊得失？",
+      "生活與未來：你覺得一個國家在決定是否加入跨國組織時，最需要優先考慮的事情是什麼？",
+      "獨立思考提案：如果你是外交決策者，你會建議國家採取積極參與還是保持距離的態度？請說明你的理由。"
+    ],
+    "enTitle": "Will Bangladesh join the Mecca defense alliance?",
+    "enContent": {
+      "basic": "Bangladesh is considering whether to join a military alliance led by Saudi Arabia to fight terrorism.",
+      "intermediate": "The potential inclusion of Bangladesh in the Islamic military counter-terrorism coalition has drawn significant attention from international media and regional analysts.",
+      "advanced": "Discussions surrounding Bangladesh's prospective membership in the Saudi-led defense alliance highlight the complex interplay of regional security, foreign policy independence, and diplomatic strategy in South Asia."
+    },
+    "vocabulary": [
+      {
+        "word": "alliance",
+        "zh": "同盟或聯盟。指多個國家或團體為了共同的目標而結成的合作關係。"
+      },
+      {
+        "word": "terrorism",
+        "zh": "恐怖主義。指透過暴力或恐嚇手段來達到政治或社會目的的行為。"
+      }
+    ],
+    "id": "r-5",
+    "type": "regional",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "中東與中亞",
+    "date": "2026-12-30",
+    "sourceName": "DW.com",
+    "sourceLink": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeVVjUEpwaGl5dW1la1ZtTzhGTXVUZVZYZGlJUTNvcmFiajU3dVF5QS03aThjREhmckNGd1hGMHhFX3RiNWRjU19faXprX2NlajAyZ3JvbDd2cUQzNzE5MnNJODJvRmFoeTNqYk1tb1Yya09qOGNkU0drSjhWUExkYjFUbkhrV0HSAYcBQVVfeXFMTVVrRzU1OE53UG1lcTZRZFRDem5BRUVoQXROb29pSnllUnl3Nk0yVHlkYjhRSV9OYUVra1FBRU5rRUlLRjZCbUxWVnNlNnVzQlJ4WHlHQzdYcTZjRWdCaVFVSWdhZGpuQ2pYMzZkam9WRW42WGs5c2VUeGR2c3E2VDBPZldvNXJB?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "南韓推出免費人工智慧工具 AI for All",
+    "zhSummary": "南韓政府為了降低人工智慧的使用門檻，推出了一款名為 AI for All 的免費工具，提供民眾替代 ChatGPT 的新選擇。",
+    "zhContent": "<p>南韓政府近期推出了一項名為 AI for All 的全新計畫，主要是提供民眾一個免費且公開的人工智慧工具。這項服務的出現，是為了讓更多人能夠不花任何費用，就能夠使用類似 ChatGPT 這種熱門的人工智慧聊天機器人來協助日常工作或學習。</p><p>根據外媒報導，這款免費替代方案由南韓官方機構與當地科技企業合作開發。開發團隊的主要目的，是希望減少民眾在使用先進科技時產生的經濟負擔，特別是針對學生以及小型企業，讓每個人都有平等的機會接觸人工智慧技術。</p><p>在實際功能方面，AI for All 具備了資料搜尋、文字草擬以及日常問答等基本功能。使用者只要透過網路連線，就能在電腦或手機上直接操作。官方表示，系統在資料隱私與資訊安全上也做了基本設定，確保使用者的個人資料不會被隨意洩漏或濫用。</p><p>目前這項服務已經在南韓境內正式上線，並且開放給所有民眾免費註冊與使用。相關單位也正在觀察第一階段的使用數據，作為後續系統維護與功能調整的依據。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，南韓政府推出這項免費工具的主要對象是誰？",
+      "生活與未來：你覺得由政府提供免費的人工智慧工具，和民眾自己花錢訂閱商業軟體有什麼不同？",
+      "獨立思考提案：如果你是這項工具的設計師，你會想在裡面增加什麼新功能？"
+    ],
+    "enTitle": "What is 'AI for All', South Korea's free alternative to ChatGPT?",
+    "enContent": {
+      "basic": "South Korea has launched a free AI tool called AI for All as an alternative to ChatGPT.",
+      "intermediate": "The South Korean government introduced a free artificial intelligence service to help citizens access technology without paying subscription fees.",
+      "advanced": "In an effort to bridge the technological gap, South Korea rolled out AI for All, providing a publicly funded chatbot alternative to commercial platforms."
+    },
+    "vocabulary": [
+      {
+        "word": "alternative",
+        "zh": "替代方案。在這裡指可以用來代替原本熱門工具的另一個選擇。"
+      },
+      {
+        "word": "government",
+        "zh": "政府。指一個國家負責管理公共事務與制定政策的官方機構。"
+      }
+    ],
+    "id": "r-6",
+    "type": "regional",
+    "category": "科技探索",
+    "tagClass": "tag-tech",
+    "region": "東北亞",
+    "date": "2026-12-30",
+    "sourceName": "Al Jazeera",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSmpYUE1hWlNpQk1vU2ZkVXM4a0JpMW9iZFRBQVprNkxZd0otNWxNTFU2YUplSTJTNGR2b3llZ1FjV1Q4VmpQeDZiSlhGVjZaWkpBeGd1YjlRU1l5dHhvcTdWS1hUWmFYU2VRUXRMUF9aYWpZNGQ3cDJIRnNKSUJBLWRsN3hRVHNSVUxPb1djczJETXJxNkpBeWZYR0M3c0ltMURZ0gGoAUFVX3lxTFA5TGlMQzZvUEZEVkhxdnJDdmdRbnBtMTltMl9ha19PaGhtWjJ2U0JwOVlBRGJFTTQ4UUVjRGhjU3Z6RTU4OGpQckNydEhnOXF0V1JhRUF4NlY5a2lFamx0c05MQTM5SjRlVzBudFBZVkhMUmhTWVRMTVUyV2t5ODMzZTVrZ1J4aXczMzlmd1RwR1BhZk5waENNcWRYY09PUUw4OXV5ekpvNw?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "亞洲銀行遭到駭客攻擊 兩千萬美元被悄悄轉走",
+    "zhSummary": "根據 CNBC 報導，亞洲地區的銀行近期遭遇了一起嚴重的網路攻擊事件，駭客透過未授權的轉帳手法盜走了兩千萬美元。這起事件引起了金融界的高度關注，專家們也開始檢視目前的資安防護漏洞，並針對 2027 年可能發生的改變進行討論。",
+    "zhContent": "<p>根據美國消費者新聞與商業頻道 CNBC 的報導，亞洲的多家銀行最近成為了網路攻擊的目標。駭客利用先進的技術入侵了銀行系統，在短短的時間內發起了未授權的資金轉移，總金額高達兩千萬美元。這筆龐大的資金在沒有經過銀行與客戶同意的情況下，被轉移到了不明的帳戶之中，引起了金融機構的極大震撼。</p><p>在這次的攻擊事件中，資安專家發現駭客使用了相當精密的攻擊手法，不僅繞過了銀行的防禦機制，還在系統內部潛伏了一段時間才動手。這些未授權的轉帳操作非常迅速，等到銀行發現帳目出現異常時，資金已經透過多個不同的管道被轉走，增加了追查的難度。</p><p>面對這次的資安危機，遭到攻擊的銀行和當地的相關單位已經展開調查，試圖找出駭客的入侵來源與幕後主使者。同時，這起事件也讓外界注意到金融業在數位轉型過程中面臨的風險，許多銀行開始重新評估現有的網路安全架構，以防止類似的攻擊再次上演。</p><p>隨著這起事件的細節逐漸浮現， CNBC 的報導也指出，為了因應日益複雜的網路犯罪，相關的金融法規與資安標準正在研擬調整。業界預期在 2027 年之前，亞洲的銀行體系將會推動更嚴格的資安規範與技術升級，以應對未來可能出現的新型態網路威脅。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，銀行系統面臨了什麼樣的具體威脅？",
+      "生活與未來：你覺得當銀行的數位系統越來越普及時，背後會隱藏哪些風險？",
+      "獨立思考提案：面對類似的網路攻擊事件，你認為金融機構應該優先加強哪部分的防護？"
+    ],
+    "enTitle": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+    "enContent": {
+      "basic": "Recent cyberattacks on Asian banks resulted in twenty million dollars being stolen through unauthorized transfers.",
+      "intermediate": "Hackers successfully bypassed security systems to execute unauthorized fund transfers totaling twenty million dollars, prompting a review of digital banking safety.",
+      "advanced": "The significant breach involving unauthorized transfers has accelerated discussions around tightening cybersecurity regulations and standards for financial institutions looking toward 2027."
+    },
+    "vocabulary": [
+      {
+        "word": "cyberattack",
+        "zh": "網路攻擊。指利用電腦和網路對另一個電腦系統、網路或伺服器發動的惡意破壞行為。"
+      },
+      {
+        "word": "unauthorized",
+        "zh": "未授權的。指在沒有得到允許或同意的情況下，擅自進行某種行動。"
+      }
+    ],
+    "id": "r-7",
+    "type": "regional",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "東南亞",
+    "date": "2026-12-30",
+    "sourceName": "CNBC",
+    "sourceLink": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS1FaTV9BcWVBYmlFR3lmQ1BTUFRYVkNlNTQtNFpmb0p6WVl0MXBBN1FnMVMwendEenNxVUk3ckVwdlVnZ25SU0VyZGh6MGF3emFtS2Q4a09TblV5Um50WFdJSVNoVUVERGFOcEprRDc3TTNpUDRUMmE4NmpWaGxjLdIBhgFBVV95cUxNc0h1YWVhZmRHcHJ6WG5DUEJia3VRQVlvSXppVE9iNllPdXNBNUp1MXFkbmtsTDlEVEQyQkltVC1fWERja1JMQXFNVjltMGFpMXVJdVlZVlNWcGRrLVlHNFhzV2tsMzRBQ0F2Q1hxd3ltWklQNDNta2xEWWRzZUsxcVZ0ZGN0UQ?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "回顧 2026 年：太平洋地區發生了什麼重大新聞？",
+    "zhSummary": "本文回顧了 2026 年太平洋島國地區發生的重要新聞事件，包含政治局勢、氣候變遷挑戰以及各國之間的國際外交互動。",
+    "zhContent": "<p>隨著 2026 年進入尾聲，外國媒體 RNZ 對過去一年在太平洋地區發生的重大新聞進行了全面性的總結與回顧。這一年對於太平洋島國來說，充滿了政治上的更迭、經濟上的挑戰，以及持續受到國際社會關注的氣候變遷議題。許多島國在面對全球暖化帶來的海平面上升威脅時，在國際會議上提出了更具體的訴求，要求主要工業國採取實際行動來減少碳排放，保護脆弱的島嶼生態與居民生存環境。</p><p>在政治與區域安全方面，太平洋島國論壇成為各國領袖商討合作的重要平台。今年的討論焦點主要集中在海洋資源管理、非法漁業捕撈的打擊，以及區域內的貿易協定。部分國家舉行了國內大選，選出了新的領導團隊，這些新政府上台後隨即面臨調整外交政策的壓力，必須在多個大國之間維持平衡的合作關係，以爭取對本國最有利的經濟援助與基礎設施建設支持。</p><p>除了政治與氣候議題，公共衛生與醫療資源的分配也是今年各大島國新聞版面上的常客。許多偏遠島嶼在面對突發的傳染病威脅時，依然展現出醫療資源不足的現實考驗。世界衛生組織與鄰近的澳洲、紐西蘭等國因此提供了一定程度的醫療物資與人力支援，協助當地建立更完善的衛生防護網。同時，觀光業作為許多太平洋島國的重要經濟支柱，在今年也持續努力恢復到疫情前的榮景，各國紛紛推出新的旅遊宣傳計畫以吸引國際旅客。</p><p>總結這一年，太平洋地區在各個領域都經歷了顯著的變化與挑戰。從區域安全合作到環境保護的抗爭，這些新聞事件勾勒出太平洋島國在 2026 年真實的發展樣貌。隨著新的一年即將到來，這些未解的議題與剛萌芽的合作計畫，將繼續影響該地區的未來走向。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中提到的太平洋地區，今年面臨的最大共同挑戰是什麼？",
+      "生活與未來：你覺得這些島國的新聞與我們日常生活有什麼直接或間接的關聯嗎？",
+      "獨立思考提案：如果你是記者，除了氣候變遷與政治，你還會想報導太平洋地區的什麼主題？"
+    ],
+    "enTitle": "2026 in review: the year that was in Pacific news",
+    "enContent": {
+      "basic": "This article reviews the major news events in the Pacific region during 2026, covering politics, climate change, and international relations.",
+      "intermediate": "The summary highlights key political changes, climate challenges, and public health issues faced by Pacific island nations throughout the year.",
+      "advanced": "RNZ's 2026 review encapsulates a comprehensive overview of the geopolitical shifts, environmental advocacy, and economic developments shaping the Pacific region."
+    },
+    "vocabulary": [
+      {
+        "word": "Review",
+        "zh": "回顧與複習。在這裡指對過去一年發生的事情進行總結與檢視。"
+      },
+      {
+        "word": "Climate",
+        "zh": "氣候。用來描述長時間的大氣狀況，文章中常與變遷或暖化議題一起出現。"
+      }
+    ],
+    "id": "r-8",
+    "type": "regional",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "大洋洲",
+    "date": "2026-12-30",
+    "sourceName": "RNZ",
+    "sourceLink": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN3kxcDRzRm9qeXB0TnVNdW1aeVd2UmwtR2Q1Qk52cHpiZjV1c01KQmh3S3loVU96cndNTWJ4OE5ScDdBMXBKQjR3M01SbGttaG5BWEVyN2NsTHFkbC1nWk8wTENlRWtJTmdicEtGUy02X1piNVpnWVZtSklFSXZkV2VtaFVoMU01ODNxcmlaQjIwdGVvWHc?oc=5",
+    "isFeatured": false
+  },
+  {
     "zhTitle": "國內資安事件連環爆 金管會十月至今累積六十一件通報",
     "zhSummary": "國內近期資安風暴持續擴大，根據金融監督管理委員會的統計資料顯示，從十月份開始至今，已經收到高達六十一件資安通報案件。",
     "zhContent": "<p>國內的資訊安全防護近期面臨相當嚴峻的考驗，相關的通報數量持續增加。根據主管機關金融監督管理委員會的最新統計，自從今年十月份開始以來，已經累積收到六十一件來自不同單位的資安事件通報，顯示網路安全與系統防護方面出現了許多狀況。</p><p>在這一連串累積的通報案件當中，包含了各種不同規模與類型的資安問題。有些是系統遭到不明原因的干擾，有些則是資訊防護網出現漏洞。這些狀況發生後，相關單位都必須依照規定在第一時間向主管機關進行通報，以利後續的追蹤與處理程序。</p><p>面對持續增加的通報數量，金管會除了持續追蹤每一起事件的處理進度之外，也要求相關機構必須落實各項資安防護措施。這些通報的案件目前都正在由專業人員進行檢視與修復，目的是要找出問題發生的根源，並且防止類似的情況再度發生。</p><p>隨著這些資安通報案件的累積，相關單位的調查與善後工作仍在持續進行中。金管會將會針對這些案件的後續處理結果進行檢核，確保各個機構都能夠按照規定完成系統的安全升級與漏洞修補，整個事件的發展仍舊在相關單位的監控與處理之中。</p>",
@@ -10603,286 +11023,6 @@
     "date": "2026-11-30",
     "sourceName": "ABC News & Headlines – Australian Broadcasting Corporation",
     "sourceLink": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT042UGFQRlUzQWVfbUgycmdEZ3lYNk5waXdlaXozNVlpZThPN091T0l6aDE1enNWaTFhdnc2b0w1dFBZcENyOGJwVGh3U0l3UXUwem9pajFGd2pnV2xhbGszS3BLc3FWUmdrQXhRTkwzbGRxaFMtLTZLdW45VTJQVTlyWFA5MDd0emQzWU94dHZhYy1DWHdnU0pJdGVPZWpfZVpOTkFRR2NPLWM?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "馬達加斯加的孩子們來了！用歌聲唱出友誼與感謝",
-    "zhSummary": "來自馬達加斯加的院童們踏上台灣，拜會了僑委會，透過動人的歌聲，正式開啟他們的巡迴演出，傳遞滿滿的感恩與跨越國界的情誼。",
-    "zhContent": "<p>最近，有一群特別的客人從遙遠的馬達加斯加島來到台灣。他們是來自當地一家育幼院的孩子們，帶著清亮的嗓音和一顆真誠的心，拜訪了台灣的僑務委員會。這場拜會不僅是他們台灣之旅的重要一站，更是他們巡迴演出的起點，用歌聲來表達他們的感謝，並建立起跨國的溫暖情誼。</p><p>這次在僑委會的會面充滿了溫馨與活力。孩子們穿上特有的服裝，在大家面前展現了他們練習許久的歌舞。他們用充滿力量的歌聲和真摯的笑容，讓在場的所有人都感受到他們的熱情。這場表演為他們接下來在台灣的巡演拉開了序幕，孩子們期待能把更多歡樂和感謝帶給台灣的朋友。</p><p>這趟旅程對馬達加斯加的院童們來說意義重大，他們不僅能體驗不同的文化，也能透過自己的才藝，向支持他們的人表達感謝。這種文化交流的機會讓彼此的心更靠近，也讓國際友誼的種子在歌聲中悄悄萌芽。這不僅是單純的演出，更是一次將愛與善意傳遞出去的行動。</p><p>在拜會僑委會之後，這群可愛的孩子將會繼續他們在台灣各地的巡迴演出。他們將把這份感恩與情誼，透過每一場表演，傳遞給更多台灣民眾。他們希望用歌聲連結彼此，讓更多人看見他們的故事，感受來自遙遠島嶼的真摯心意，為這次的跨國交流畫下美好的註腳。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，馬達加斯加院童們來台拜會僑委會的主要目的是什麼？他們用什麼方式來達成這個目的？",
-      "生活與未來：你覺得這種跨國文化交流對這些院童們和台灣社會會造成什麼實際影響？請用正向和負向兩個角度來思考。",
-      "獨立思考提案：如果台灣未來要繼續推動類似的國際交流活動，你覺得還可以怎麼做，才能讓參與者和接收者都獲得更好的體驗與效益？"
-    ],
-    "enTitle": "Madagascar Orphanage Children Visit Taiwan, Kicking Off Tour with Songs of Gratitude and Friendship",
-    "enContent": {
-      "basic": "Children from an orphanage in Madagascar recently visited Taiwan. They met with the Overseas Community Affairs Council (僑委會) and began their performance tour. They used their singing to express thanks and build friendships between countries. This visit was important for their trip and the start of their shows. Their songs and smiles shared warmth and energy. The children will continue their tour in Taiwan, sharing joy and appreciation through every performance. This trip is a chance for cultural exchange and to spread love.",
-      "intermediate": "A group of children from an orphanage in Madagascar recently embarked on a significant journey to Taiwan, where they paid a visit to the Overseas Community Affairs Council. This meeting served as the official launch of their performance tour, through which they intend to convey profound gratitude and foster international friendship using their heartfelt songs. Their vibrant performances at the Council were met with enthusiasm, setting a warm tone for their upcoming shows across Taiwan. This cultural exchange provides the children with an opportunity to share their talents and express appreciation, while also strengthening ties between their home country and Taiwan.",
-      "advanced": "A delegation of children from a Madagascan orphanage recently undertook a remarkable visit to Taiwan, making a pivotal stop at the Overseas Community Affairs Council. This engagement marked the official commencement of their performance tour, strategically designed to articulate profound gratitude and cultivate robust transnational camaraderie through the universal language of music. Their spirited vocal and dance presentations at the Council garnered considerable acclaim, establishing an auspicious precedent for their subsequent itinerary of performances throughout Taiwan. Beyond mere entertainment, this initiative serves as a vital conduit for cultural diplomacy, enabling the children to both share their heritage and express appreciation for the philanthropic ties facilitating their journey, thereby reinforcing the burgeoning relationship between Madagascar and Taiwan."
-    },
-    "vocabulary": [
-      {
-        "word": "Gratitude",
-        "zh": "感謝、感恩。當你對別人幫助你、對你好，或是為你做了什麼事而感到非常高興和謝謝，這就是『感恩』的感覺。"
-      },
-      {
-        "word": "Exchange",
-        "zh": "交流、交換。意思是你跟別人互相給予和接受東西、想法或經驗。在這裡是指文化交流，互相了解對方的生活和習慣。"
-      }
-    ],
-    "id": "r-1",
-    "type": "regional",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "北美洲",
-    "date": "2026-11-29",
-    "sourceName": "中央社 CNA",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BdHl3WnhKam05WHhmSnA4VDZQTjN4X2Y4cFAzaWlWWms5MjlUMXZOOWtWUDB0R3BmajYteGFmRVNVSFZOTXAxbWxzS08xTzByMFJSMDR3?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "福克蘭群島石油爭議：阿根廷阻止鑽油行動碰壁",
-    "zhSummary": "最近一則國際新聞指出，阿根廷政府試圖阻止英國公司在福克蘭群島（阿根廷稱為馬爾維納斯群島）附近進行石油鑽探的要求，已遭到國際相關單位的拒絕。這意味著，備受爭議的海域探油活動將繼續進行。",
-    "zhContent": "<p>最近國際上有一則關於「福克蘭群島」的重要新聞，那就是阿根廷政府曾提出一份請求，希望能夠阻止英國公司在這個區域附近鑽探石油，但很可惜，這個請求最終被相關的國際單位拒絕了。對阿根廷來說，他們將這個島嶼稱為「馬爾維納斯群島」，而這塊位於南大西洋的土地，長期以來都是阿根廷和英國之間主權爭議的焦點，雙方都認為自己才是真正的主人。</p><p>阿根廷之所以向國際社會提出這個訴求，是因為他們堅定地認為英國公司在福克蘭群島附近進行的石油鑽探活動，是嚴重侵犯了他們國家主權的行為。他們曾透過外交管道，向國際法庭或相關的國際委員會提交了正式文件，指出這些探鑽活動在法律上並不合法。然而，負責進行鑽探的英國公司及其背後的英國政府則表示，他們所有作業都是在英國合法授權下進行，目的是為了開採海底深處可能蘊藏的豐富石油資源。</p><p>福克蘭群島的主權問題，其歷史可以追溯到很久以前，甚至在1982年還因此爆發了一場短暫但激烈的戰爭。儘管英國在那場戰爭中取得了勝利，但阿根廷從來沒有放棄對這些島嶼的領土要求。如今，隨著科學家們發現這片海域可能蘊藏著大量的石油和天然氣，讓這場原本就複雜的歷史爭議變得更加棘手，巨大的經濟利益也讓各方關注的焦點變得更加集中。</p><p>不過，阿根廷這次阻止石油鑽探的嘗試並沒有成功。根據外電報導，他們向國際單位提出的要求最終遭到了駁回。這個結果意味著，目前在福克蘭群島周圍海域的石油探鑽活動可以繼續按照原定計畫進行，不會受到阿根廷請求的影響。對於阿根廷來說，這無疑是一個外交上的挫敗；而對於那些已經獲得許可的英國鑽油公司來說，他們則可以繼續他們在該海域的探勘和開採作業。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Argentina's Bid to Stop Falklands Oil Drilling Rejected",
-    "enContent": {
-      "basic": "Argentina wanted to stop oil drilling near the Falkland Islands, but their request was turned down. This means companies can continue looking for oil there.",
-      "intermediate": "Argentina's attempt to halt oil exploration near the Falkland Islands, also known as the Malvinas, has failed. An international body reportedly rejected their legal challenge, allowing British-licensed drilling operations to proceed.",
-      "advanced": "Argentina's latest diplomatic initiative to prevent oil exploration activities in the waters surrounding the disputed Falkland Islands (Malvinas) has been unsuccessful. Reports indicate that their formal bid, likely presented to an international tribunal or committee, was rejected, thereby permitting British-licensed oil companies to continue their operations in the strategically significant region."
-    },
-    "vocabulary": [
-      {
-        "word": "bid",
-        "zh": "提議、嘗試。簡單來說，就是「努力去做某件事」或「提出一個要求/計畫」的意思。"
-      },
-      {
-        "word": "drilling",
-        "zh": "鑽探。指用特殊的機器深入地下或海底，尋找像是石油、天然氣等資源的過程。"
-      }
-    ],
-    "id": "r-2",
-    "type": "regional",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "南美洲",
-    "date": "2026-11-29",
-    "sourceName": "BBC",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pbDVaMF8tMXpUaVJOTjZqLXFxbmkzNnVsM19uc1ZyTFRrdTdXMTIwVXUzRVp3Mlpod3V2NDhtbHlpTm5vTXhGcDBWemFpeTNValVKaXV1Q0FoeVU?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "歐盟在加薩裁員：一名巴勒斯坦人失業後的艱困心聲",
-    "zhSummary": "一位曾在加薩為歐盟工作的巴勒斯坦人，因為歐盟縮減人力而被解雇。這項決定讓他頓失經濟支柱，生活陷入了極度艱困的處境。",
-    "zhContent": "<p>最近，從加薩地區傳來一個讓許多人感到心疼的消息。一位長年為歐盟（歐洲聯盟）工作的巴勒斯坦人，突然失去了他的飯碗。這名員工並不是因為工作表現不好而被解雇，而是歐盟決定在加薩縮減人力，導致他的職位被「裁撤」。對他而言，這個變故猶如晴天霹靂，讓原本就充滿挑戰的生活，瞬間變得更加舉步維艱。</p><p>據了解，歐盟近期對其在加薩地區的運作進行了調整，並做出了「裁員」的決定。這意味著一些原本的工作職位，因為組織重整或策略改變，不再被需要。對於這名巴勒斯坦員工來說，他收到了歐盟的解雇通知，雖然可能獲得了一定的遣散費，但終究是失去了穩定的收入來源，未來的生活也因此充滿了不確定性。</p><p>這項突如其來的失業，對他個人和家庭都造成了巨大的打擊。在加薩，找到一份穩定且薪水不錯的工作本來就非常困難，失業更是直接影響了他的家庭生計。他必須為家人提供食物、教育和醫療等基本開銷，而現在這些都成了沉重的負擔。這份「艱困的心聲」，正是他面對生活困境，努力掙扎的真實寫照。</p><p>目前，這位巴勒斯坦人仍在努力適應失業後的生活，並積極尋找新的工作機會。然而，加薩的就業市場挑戰重重，前景並不樂觀。他的故事，反映了當地許多家庭在複雜環境中，僅因為一個工作變動，就可能面臨的巨大生存壓力。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Gaza Worker's Tough Life After EU Job Cut",
-    "enContent": {
-      "basic": "A worker in Gaza lost their job with the EU. This made their life very hard. They were made \"redundant,\" meaning their job wasn't needed anymore. It's difficult to find new work in Gaza.",
-      "intermediate": "A Palestinian who worked for the European Union (EU) in Gaza recently lost his job. The EU decided to make some positions redundant, meaning they reduced staff. This job loss has caused him significant financial struggles, as finding stable employment in Gaza is already very challenging. His story highlights the tough economic reality for many families there.",
-      "advanced": "A Palestinian individual in Gaza, formerly employed by the European Union, is grappling with severe hardship following his redundancy. The EU's decision to downsize its operations in the region resulted in the elimination of his position. This abrupt loss of income has plunged him into a devastating struggle to support his family, exacerbated by the pre-existing difficulties of securing gainful employment within Gaza's constrained economic landscape. His narrative underscores the precariousness of livelihoods for many residents in the territory."
-    },
-    "vocabulary": [
-      {
-        "word": "redundant",
-        "zh": "裁員、多餘的：指因為公司或組織的重整、職位不再需要等原因，而失去了工作。不是因為做不好，而是職位被取消了。"
-      },
-      {
-        "word": "devastating",
-        "zh": "毀滅性的、帶來巨大打擊的：形容某件事造成的影響非常嚴重，讓人感到非常震驚、痛苦或絕望。"
-      }
-    ],
-    "id": "r-3",
-    "type": "regional",
-    "category": "人文流行",
-    "tagClass": "tag-human",
-    "region": "歐洲",
-    "date": "2026-11-29",
-    "sourceName": "The Guardian",
-    "sourceLink": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMG1XSjYySXR2T2xSbEpDMnpkaDlWS25PSlpVMGxwMmZNR1RTTFdtTzVNcl9reDNPMUpaaXZxbDlYc3NhemtvR0NjeWdmU0VIbTAtdXRJWDh1cEFuN09PbllrZ25kX2Y2cVA3NlROS19razVhY0g0YnhGd0JXeFJwREhmSVBWYVltNnRFSGJjdkpYc0xnbE9mcnI5eUNQVllCWVpSb0xR?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "南非的Purple Group公司遇到「網路麻煩事」，正在緊急調查中！",
-    "zhSummary": "南非的一家公司Purple Group最近宣布，他們正在調查一起「網路安全事件」。這表示可能有人試圖非法入侵他們的電腦系統，公司目前正在努力釐清到底發生了什麼事，並確保資料安全。",
-    "zhContent": "<p>嘿，同學們！你們有沒有想過，我們每天使用的網路世界，有時候也會出狀況？最近，在遙遠的南非，一家叫做「Purple Group」的公司就遇到了這樣的問題。他們對外公布說，目前正在非常認真地調查一件「網路安全事件」，簡單來說，就是他們的數位系統可能受到了某種形式的攻擊或干擾，需要趕快找出原因。</p><p>所謂的「網路安全事件」，其實就是當公司的電腦系統，像網站、資料庫或是內部的網路，可能被不該進來的人闖入，或是發生了什麼意想不到的錯誤。Purple Group 現在正在做的事情，就是派出他們的科技專家和相關人員，像偵探一樣，一步一步地去檢查所有的數位足跡，試圖找出是誰做了什麼、什麼時候發生的、以及哪些資料可能受到了影響。這可不是一件簡單的工作，因為網路的世界裡，痕跡常常很隱蔽。</p><p>對一家公司來說，處理這樣的事件非常重要。因為他們通常會管理很多重要的資訊，可能是客戶的資料、交易紀錄，甚至是他們的商業秘密。如果這些資料沒有被好好保護，或是被不懷好意的人拿走了，後果可能會很嚴重。所以，Purple Group 一發現有不對勁的地方，就立刻啟動了全面的調查程序，並且對外公布這個消息，表示他們很重視這件事。</p><p>根據外電的報導，目前這起「網路安全事件」的調查還在進行中，所以我們還不知道具體的細節，例如是誰攻擊了他們，或是到底有哪些資訊受到影響。Purple Group 表示，他們會盡一切努力來處理這個狀況，並且確保他們系統和資料的安全。在調查結果出來之前，我們就只能持續關注這件事的最新進度囉！</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，Purple Group遇到了什麼問題？他們正在採取什麼行動？",
-      "生活與未來：你覺得如果一家網路公司發生了這種網路安全事件，對使用他們服務的我們會有什麼實際影響？",
-      "獨立思考提案：針對這類網路安全事件，你覺得公司除了調查之外，還可以怎麼做來預防未來再次發生？"
-    ],
-    "enTitle": "South Africa's Purple Group Investigates Cybersecurity Incident",
-    "enContent": {
-      "basic": "A company in South Africa called Purple Group is looking into a problem with its computer systems. They said they are investigating a 'cybersecurity incident.' This means someone might have tried to get into their online systems without permission, or something went wrong with their digital data. The company is now working hard to find out what happened and keep its information safe.",
-      "intermediate": "Purple Group, a South African company, has announced it is probing a 'cybersecurity incident.' This suggests that their digital infrastructure, such as computer networks or data systems, may have been compromised or targeted by unauthorized access. The firm is actively engaged in an investigation to determine the nature and scope of the event, aiming to identify the source and any potential impact on its data.",
-      "advanced": "South Africa's Purple Group has initiated a comprehensive investigation into a recently identified 'cybersecurity incident.' The company publicly disclosed that its digital assets may have experienced unauthorized intrusion or a significant breach in its security protocols. This ongoing inquiry seeks to meticulously ascertain the root cause, assess the extent of the compromise, and identify any affected data or systems, underscoring the critical importance of robust digital defense mechanisms in today's interconnected environment."
-    },
-    "vocabulary": [
-      {
-        "word": "cybersecurity",
-        "zh": "網路安全：就像保護你的手機或電腦不被陌生人亂看、亂動一樣，網路安全就是想辦法保護所有網路上的資料和系統，讓它們不會被壞人偷走或破壞。"
-      },
-      {
-        "word": "incident",
-        "zh": "事件：指一件突然發生、不預期的事。在這裡就是指公司發生了一件不好的網路安全狀況，需要去處理。"
-      }
-    ],
-    "id": "r-4",
-    "type": "regional",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "非洲",
-    "date": "2026-11-29",
-    "sourceName": "CNBC Africa",
-    "sourceLink": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVlptOHNFRUpxSHZtZkk0QWVUSlItcTg0VnlMY0xWcG9mczIxV0xsZkwyalFnN0ozaThFeDVkM3dXektLTHc3U1NhWFJjVENjcXhDbzQyN1d0V0hWR0ltdmh3YzYwR1N4dmV6YUhuVVc4d0doT0ZmMUh4eHRxRVo1UnpfUXQ5Zy1FMTZSazR4a2VNMk9jZHFyUWV2bw?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "葉門戰火再起！政府軍攻擊胡塞武裝，聯合國警告飢餓危機惡化",
-    "zhSummary": "葉門政府軍近期對胡塞武裝組織發動攻擊，導致戰火升級。與此同時，聯合國警告葉門因長期衝突正深陷嚴重飢餓危機，數百萬人亟需救援。",
-    "zhContent": "<p>各位讀者，最近中東國家葉門的局勢非常緊張。長期以來，葉門政府軍隊與胡塞武裝組織之間的衝突就沒有停過。根據外媒報導，就在葉門政府軍針對胡塞武裝在全國多處的據點發動新一輪攻擊的同時，聯合國也對這個國家發出了嚴峻警告，表示葉門正面臨一場可能影響數百萬人的大規模飢餓危機，狀況非常令人擔憂。</p><p>這次軍事行動，據悉是政府軍為了削弱胡塞武裝的控制力，特別鎖定他們的重要陣地進行打擊。胡塞武裝是葉門北部一個有力的反政府團體，他們自2014年以來，就與國際社會承認的政府展開激烈內戰。這場戰爭已經持續了將近十年，不僅造成了巨大的人員傷亡，也讓葉門的許多地區陷入混亂，基礎設施遭到嚴重破壞，民眾的生活飽受戰火摧殘。</p><p>正因為這樣沒完沒了的戰鬥，聯合國才如此擔憂人道危機。持續的戰火阻礙了人道援助物資的運送，許多道路、港口和機場遭到破壞或管制，導致食物、藥品等基本物資難以抵達需要的人手中。葉門的經濟也因此崩潰，貨幣貶值讓購買力大幅下降。聯合國兒童基金會等組織指出，目前葉門已有數百萬人面臨嚴重糧食不足，其中包含大量兒童，他們正面臨營養不良甚至飢餓的威脅。</p><p>所以，目前葉門的狀況就是一邊戰火持續不斷，另一邊則是數百萬民眾在努力掙扎求生。聯合國的警告，再次凸顯了這場長期衝突所帶來的人道救援急迫性，各界都在關注如何能夠有效地為當地民眾提供幫助。然而，只要戰爭不停止，這場嚴重的飢餓危機就難以看到真正的解決曙光，當地的人們依然生活在水深火熱之中。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Yemen Conflict Escalates: Government Forces Strike Houthi Positions Amid UN Hunger Crisis Warning",
-    "enContent": {
-      "basic": "Yemen's government forces have attacked Houthi rebels in the country. At the same time, the United Nations is warning that many people in Yemen are facing severe hunger because of the long war. This conflict makes it hard to get food and help to people who need it.",
-      "intermediate": "Recent reports indicate that Yemen's government forces have launched new assaults on Houthi rebel positions across the country. This escalation comes as the United Nations issues a dire warning about a worsening hunger crisis in Yemen, where millions are already struggling for food due to the prolonged civil war. The conflict severely disrupts aid delivery and economic stability.",
-      "advanced": "Yemen's protracted conflict has seen a recent intensification of hostilities, with government forces reportedly conducting fresh strikes against Houthi insurgent positions. Concurrently, the United Nations has amplified its concerns regarding an impending hunger catastrophe, cautioning that millions of Yemenis face acute food insecurity stemming from the devastating, multi-year civil war. The ongoing military engagements exacerbate an already fragile humanitarian landscape, impeding critical aid distribution and further destabilizing the nation's economic infrastructure."
-    },
-    "vocabulary": [
-      {
-        "word": "positions",
-        "zh": "陣地：在軍事上，通常指的是一個部隊或團體所佔據的據點或地點，就像你在玩戰略遊戲時，會把兵力佈署在某些重要位置一樣。"
-      },
-      {
-        "word": "humanitarian",
-        "zh": "人道的：這個詞跟「人道」有關，指的是幫助人類、減輕苦難的行為或狀況。如果說「人道危機」，就是很多人因為戰爭、災難等原因，生活非常困難，需要大量幫助的情況。"
-      }
-    ],
-    "id": "r-5",
-    "type": "regional",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "中東與中亞",
-    "date": "2026-11-29",
-    "sourceName": "Al Jazeera",
-    "sourceLink": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQk9rdkpEbzdldWFrazU2d0c3M1JsMjlMblJ0dGtLSFNJQjM4cEhueDNNV1E1ZkpMejM4Yk5ILXJKRTU1NVpaQW5JbmVLUF9JWHo3RVFxYmR3WE52SWt5ZENIWWVOaW1tbXVnSkI4Tjg3Njl6MGRwUWotVVVDYWcyYUVYNUFEMXQzT0NCZFUwMmtXTEZLZ1lMWUhwaUc5REdtWUhjdUw4ak1Sd0pzcGVVQ09XeU7SAboBQVVfeXFMT2pYN2FwbDhfcGpfY2JGTnh0eEpVR1IwMmN4LWxXcnFhZXY5eDhyTjNqTi11M1hieGJQeUpfU2prUXVoTEFlWGxEM1B4ZTlIalBWVmx6STdKU1c0S0hKMUdHS0tBaVlwa0JOVzYtR1JHNGJhc1FSbVZrYlpaSlhIb0dMbEtVdXRwRFFVaUlvRlB3dC1sLU1NQzhDWldZLUdkNFNyaEhnbWtYUGVjdV93bVF1d04tWm9nRDdB?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "印度微短劇市場異軍突起！超越日韓成為亞洲第二大",
-    "zhSummary": "外媒報導，印度已在亞洲微短劇市場中躍居第二，超越日本和韓國，顯示其行動影視內容消費的驚人成長。",
-    "zhContent": "<p>印度最近有個很酷的消息！根據外國媒體 CNBC TV18 的報導，印度在亞洲的「微短劇」市場上，已經衝到了第二名。這可不是開玩笑的，因為它竟然超越了原本在短劇領域很厲害的日本和韓國，成為亞洲地區數一數二的微短劇大國。</p><p>你可能會問，什麼是「微短劇」呢？簡單來說，它就是一種非常短、通常在幾分鐘內結束的連續劇。這些劇集特別適合用手機看，情節緊湊，節奏超快，常常一個轉折就讓人想看下一集。過去，日本和韓國因為在影視內容上很有名，他們的短劇市場也一直很活躍，所以印度能超越他們，代表這個現象真的很不一般。</p><p>印度之所以能在微短劇市場上快速崛起，背後有幾個可能的原因。首先，智慧型手機在印度非常普及，加上網路資費越來越便宜，讓更多人能夠隨時隨地用手機上網看影片。再來，微短劇的短小精悍，很符合現代人碎片化的時間，通勤、排隊時都能輕鬆追劇。而且，許多微短劇都針對當地文化和語言製作，內容更容易引起印度觀眾的共鳴。</p><p>總之，最新的市場數據顯示，印度已經正式成為亞洲第二大的微短劇消費市場。這個趨勢證明了短影音內容在數位時代的巨大潛力，也讓全球都看到了印度在娛樂產業上的快速成長。目前印度在這個領域的地位已經確定，是僅次於某個國家的亞洲第二大市場。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "India Rises to Asia's Second-Largest Micro-Drama Market, Surpassing Japan and South Korea",
-    "enContent": {
-      "basic": "India is now Asia's second-biggest market for micro-dramas. This means more people in India are watching very short TV shows on their phones. It's bigger than Japan and South Korea, which used to be very popular for these kinds of shows. People like micro-dramas because they are short and easy to watch on a phone when they have a few minutes. Many people in India have smartphones and cheap internet, which helps a lot.",
-      "intermediate": "India has achieved a significant milestone, becoming Asia's second-largest market for micro-dramas. This rapid growth means India has surpassed established players like Japan and South Korea in the popularity of these short-form serialized video content. Micro-dramas, typically viewed on mobile devices, offer quick, engaging storylines that cater to modern viewers' busy schedules. The widespread availability of smartphones and affordable internet connectivity across India has been a key driver in this market expansion.",
-      "advanced": "According to CNBC TV18, India has emerged as Asia's second-largest micro-drama market, demonstrating remarkable growth and outranking traditional content powerhouses such as Japan and South Korea. This shift highlights the increasing prevalence and consumption of short-form, serialized video content specifically designed for mobile viewing. The surge in India's micro-drama market can be attributed to several factors, including the widespread penetration of smartphones, accessible and affordable internet data plans, and the appeal of bite-sized entertainment that fits into fragmented daily schedules. This development underscores India's evolving digital entertainment landscape and its burgeoning influence in the regional content economy."
-    },
-    "vocabulary": [
-      {
-        "word": "Micro-drama",
-        "zh": "微短劇：指一種非常短的連續劇或迷你劇，通常每集只有幾分鐘，非常適合在手機上觀看。"
-      },
-      {
-        "word": "Market",
-        "zh": "市場：這裡指的是買賣商品或服務的地方。例如，微短劇市場就是指微短劇相關的交易和觀眾消費行為的總稱。"
-      }
-    ],
-    "id": "r-6",
-    "type": "regional",
-    "category": "科技探索",
-    "tagClass": "tag-tech",
-    "region": "東北亞",
-    "date": "2026-11-29",
-    "sourceName": "CNBC TV18",
-    "sourceLink": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeE1TUlhrUFRGcTU1S2l0N0twNzE2dlB2MFNsd1EwQU1CeDVoVnYzTkxhTWRqbEplZkVtTVM0TGdxdzVwS1FNQmFzbkkzOGU4eERjeWVqcmdsa0hQZWs2M19OQ1hXemF1R1BEREFReEI1VzZWNXhtLWtTN0pXNmZzaHhhVXNnR3NLd1dQdnA1WVRzUURNQ1VuQ3FjTG16ME9QZEVlczlzNVg1RVhlZzR2eE41R3VlcXk1RFZ6bHhxYVhBQkVzNEl4QnNYVGUxQjdHSE9r0gHYAUFVX3lxTE9odWVfN044cU9TT1ptSW1uQmhaRDdkN3Y0enVHLVNSc2FGZkt4NlI1UnNSTkxyOHd5ZDJtN1BYR1NET0I5bjI1b1VvcDUyNUpTYjZob2JTQ0JRWGZ1Z3NyMFFtOW4tVlg5eW9nZWRuVUFYZWZOWm5ScUFGODZlQUQ1cjkwM3dxc2RLb0ZKMWVHa3JESUJMTXk0OW9ScGhtUjBPYTJab2pVX0V4TDZwQTZQRjlkM2gxZm5saHZHMG56T182ektjbG44c0lqbjVCbVFEd084RlpHcA?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "新加坡政府與企業熱烈「交流」：出口大作戰！",
-    "zhSummary": "新加坡政府正積極與當地從事出口業務的公司進行對話，目的是了解企業需求並確保國際貿易順暢，以穩定國家經濟發展。",
-    "zhContent": "<p>新加坡最近有個重要的消息，跟他們的「出口」有關係。你知道「出口」是什麼意思嗎？簡單來說，就是一個國家把他們生產的東西，像是手機、衣服，或是各種零件，賣到其他的國家去。這樣做可以讓那個國家賺錢，讓經濟變得更好。根據一份來自《台北時報》的報導，新加坡政府現在正積極地與許多公司進行對話，討論的就是這些賣到國外的商品和服務。</p><p>這些對話可不是隨便聊聊，而是非常有目的的。想像一下，當你經營一家店，要把東西賣給客人，你會希望知道客人的需求，也會希望知道怎麼讓運送過程更順利。對於一個國家來說也是一樣，當他們的公司要把產品賣到世界各地，就會遇到各種挑戰，像是不同國家的規定、運費怎麼算，或是如何找到更多買家。所以，新加坡政府這項「交流」的動作，就是為了聽聽那些負責出口業務的公司，他們遇到了什麼困難？需要政府提供哪些幫助？</p><p>這些對話的背後，其實是新加坡政府希望確保他們的國際貿易可以持續暢通無阻。在現今的國際情勢下，全球的貿易環境常常會有變化，有時候會因為一些國際事件，讓商品運送變得比較複雜，或是有些國家會突然改變進口商品的規定。透過與公司的直接溝通，新加坡政府可以更快地掌握實際情況，了解第一線企業的困境，進而想出更好的方法來協助這些公司，讓他們能夠繼續順利地將「新加坡製造」的產品賣到全世界。</p><p>目前看來，新加坡政府正持續與這些從事出口業務的公司保持密切聯繫。這不是一次性的會議，而是一個持續進行的過程，目的是為了讓新加坡的企業在國際市場上更有競爭力，並且能穩定地推動國家的經濟發展。簡單來說，就是政府正在努力當企業的「好夥伴」，確保他們在國際貿易這條路上能走得更穩、更遠。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，新加坡政府為何要與公司「交流」關於出口的事情？他們的目的是什麼？",
-      "生活與未來：你覺得這個交流的結果，會對新加坡的哪些公司或產業造成實際影響？對一般民眾的生活又會有什麼間接影響？",
-      "獨立思考提案：針對政府與企業合作來推動國家經濟發展這件事，你覺得除了「交流」之外，還可以怎麼做會更好？"
-    ],
-    "enTitle": "Singapore's Government Connects with Companies on Export Strategies",
-    "enContent": {
-      "basic": "Singapore's government is talking to companies about selling their goods to other countries. This is to help their businesses and keep the country's economy strong. They want to understand what companies need to export better.",
-      "intermediate": "The Singaporean government is actively engaging with firms involved in export activities. This initiative aims to identify challenges faced by these businesses and provide necessary support, ensuring smooth international trade flow and bolstering the national economy. The talks cover various aspects of selling products abroad.",
-      "advanced": "In a strategic move to sustain its robust export sector, Singapore's government is holding comprehensive discussions with export-oriented companies. This engagement, as reported by the Taipei Times, is designed to elicit firsthand insights into current trade hurdles and operational needs, thereby enabling the formulation of responsive policies that enhance global competitiveness and economic resilience amidst evolving international trade dynamics."
-    },
-    "vocabulary": [
-      {
-        "word": "Export",
-        "zh": "出口 (chū kǒu) - 就是一個國家把他們生產的商品（像是手機、衣服或零組件）賣到其他國家去。"
-      },
-      {
-        "word": "Engage",
-        "zh": "交流 (jiāo liú) - 指的是互相溝通、對話，討論一些重要的事情。就像政府和企業坐下來，一起找出解決問題的方法。"
-      }
-    ],
-    "id": "r-7",
-    "type": "regional",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "東南亞",
-    "date": "2026-11-29",
-    "sourceName": "Taipei Times",
-    "sourceLink": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrSFowX1NKTUFqWVFINlkwQk95YnFLOHAzS0JSMFRfX2ZTZHBqbVFtaUtSOWdpRjZURTM4V1Nmbmw3czNDWWk4eEN1MTlJZm5CVDJOclpTS0NOd1BiT1E1dlBQVEpNMms3VnBoem1jWmRGYTFwTlE?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "嚴防禽流感！紐西蘭保育員為「次南極島嶼」拉響警報",
-    "zhSummary": "紐西蘭環境保護部（DOC）的保育人員，目前正密切關注次南極島嶼上是否有禽流感蹤跡，因為全球禽流感疫情升溫，這些島嶼上獨特的野生動物面臨巨大威脅，保育員們已進入高度警戒狀態。",
-    "zhContent": "<p>最近，來自紐西蘭環境保護部（簡稱DOC）的消息指出，一群負責守護次南極島嶼的保育人員，正為了預防禽流感入侵這些珍貴的生態區，進入了高度警戒狀態。這些位於世界遙遠角落的島嶼，是許多獨特鳥類和海洋生物的家園，牠們從未接觸過像禽流感這樣具傳染性的疾病，因此防堵疫情入侵顯得格外重要。</p><p>DOC的團隊目前正繃緊神經，仔細監測島嶼上所有鳥類和動物的健康狀況。他們被指示要特別留意任何生病或死亡的鳥類，因為這可能就是禽流感疫情爆發的早期警訊。這些保育員不僅自己要做好防護措施，更要確保不會將病毒不小心從外界帶入島嶼，像是嚴格消毒裝備、衣物，甚至限制不必要的訪客進入。</p><p>之所以會這麼緊張，是因為全球各地的禽流感疫情正持續蔓延，許多鳥類都因此受到感染。這些次南極島嶼上的生物，由於長期與世隔絕，對外來病毒缺乏抵抗力。一旦禽流感傳入，牠們的免疫系統將難以招架，可能會在短時間內造成大量物種死亡，對當地的生態平衡造成無法挽回的傷害。尤其是候鳥，被認為是病毒傳播的潛在媒介，更是讓保育人員不敢掉以輕心。</p><p>目前，所有駐守在這些偏遠島嶼上的保育員都已經接受了相關的訓練，學會如何辨識禽流感的症狀，以及在發現疑似案例時應該如何處理。他們持續進行嚴密的監控，並嚴格執行生物安全措施，從各方面努力阻止禽流感病毒跨越海洋，威脅到這些地球上獨一無二的生命。這項預防行動仍將持續進行，希望能確保這些珍貴的生態淨土保持安全。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，為什麼「次南極島嶼」對禽流感的防範特別重要？DOC的員工具體做了哪些事來應對這個威脅？",
-      "生活與未來：你覺得這個事件反映了人類活動和自然環境之間怎樣的關係？對於在保育區工作的人員來說，長期處於「高度警戒」會帶來什麼樣的挑戰？",
-      "獨立思考提案：如果這些島嶼上的動物真的感染了禽流感，你認為除了撲殺之外，還有哪些可能的保育策略可以嘗試？"
-    ],
-    "enTitle": "DOC Staff on 'High Alert' for Bird Flu Threat to Subantarctic Islands",
-    "enContent": {
-      "basic": "New Zealand's Department of Conservation (DOC) staff are on high alert. They are watching subantarctic islands for signs of bird flu. These islands are home to unique birds and animals that have never met such diseases before. If bird flu arrives, it could harm many species. Staff are checking for sick or dead birds and cleaning their gear carefully. They want to keep these special islands safe from the spreading global bird flu.",
-      "intermediate": "The Department of Conservation (DOC) in New Zealand has placed its staff on subantarctic islands under high alert due to the global spread of avian influenza (bird flu). These remote islands are critical habitats for many endemic bird and marine species, which possess no natural immunity to such diseases. DOC personnel are diligently monitoring wildlife for any signs of illness or mortality and are implementing strict biosecurity protocols. The goal is to prevent the introduction of the virus, which could devastate these vulnerable ecosystems.",
-      "advanced": "New Zealand's Department of Conservation (DOC) has activated a high-alert status for its personnel stationed on the subantarctic islands, responding to the escalating global threat of avian influenza. These isolated archipelagos serve as crucial sanctuaries for numerous endemic avian and marine species, which, due to their evolutionary isolation, lack the immunological defenses against novel pathogens like the highly virulent H5N1 strain. DOC staff are rigorously conducting surveillance for signs of avian morbidity or mortality and enforcing stringent biosecurity measures. The proactive stance aims to mitigate the catastrophic potential of a bird flu incursion, which could decimate vulnerable populations and irrevocably disrupt these pristine ecosystems."
-    },
-    "vocabulary": [
-      {
-        "word": "Subantarctic",
-        "zh": "次南極：指的是靠近南極洲但沒有那麼寒冷的地方。這些地方通常是一些小島，擁有很特別的氣候和獨特的動植物，像是很多海鳥和企鵝都會在那裡生活。"
-      },
-      {
-        "word": "Biosecurity",
-        "zh": "生物安全：這是指為了防止有害生物（例如疾病病毒、細菌或入侵物種）從一個地方傳播到另一個地方而採取的所有措施。想像一下，就像在機場檢查你帶入境的食物或植物，避免把不該帶的東西帶進來。"
-      }
-    ],
-    "id": "r-8",
-    "type": "regional",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "大洋洲",
-    "date": "2026-11-29",
-    "sourceName": "RNZ",
-    "sourceLink": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVkVIekZUZFNJWHpGZ3hkUFJJQUZtRS1FZm9RbVc4MkI2ajVFbnA4VzlCNVBpVGRMLVNKMDZNUUNIanVhd0Ziems1RGlsRHlmaVJnTFdnLW9vMUpmTDZUVXlMaXA4OGFqNEVpYk11WW53MXNnMlFncDhnVllBQ0pfMnFSc1V2cTFxRVlxV09jc2pvNUJjajBSLUN4TjBiQzh6RGNUQmZ1bFMzNUsxN3drMHJ4bk9LM2M?oc=5",
     "isFeatured": false
   }
 ]
