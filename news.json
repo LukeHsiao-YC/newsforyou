@@ -1,5 +1,390 @@
 [
   {
+    "zhTitle": "國內資安事件頻傳 金管會十月以來接獲六十一件通報",
+    "zhSummary": "金管會統計顯示，國內近期資安風暴持續擴大，自十月至今已收到六十一件相關通報，引起各界關注。",
+    "zhContent": "<p>最近國內的資訊安全問題受到高度關注，根據金融監督管理委員會的統計資料顯示，相關的資安風暴範圍正在擴大。從今年十月份開始到現在，金管會已經陸續收到總共六十一件來自各單位的資安通報案件，顯示這段期間內發生的資安狀況相當頻繁。</p><p>在這些收到的通報內容當中，包含了各種不同類型的資安事件。金管會作為主管機關，在接獲各單位的通報之後，會依照既有的規定與程序進行了解，並要求相關單位採取對應的處理措施，以控制狀況並防止問題進一步擴大。</p><p>面對持續增加的通報數量，相關單位的處理進度與應變能力成為外界檢視的焦點。金管會除了持續接收各界的通報之外，也針對這些事件進行後續的追蹤與管理，確保通報的單位都有依照規定進行修復與防範。</p><p>隨著統計數字累積到六十一件，這波從十月開始的資安通報潮目前仍在持續進行中。金管會將繼續依照相關法規處理後續的通報案件，並監督各單位落實資安防護工作。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中提到的六十一件通報，包含了哪些不同的狀況？",
+      "生活與未來：你覺得資安通報的數量增加，對一般人的日常生活會產生什麼影響？",
+      "獨立思考提案：面對頻繁的資安事件，你認為相關單位應該優先採取什麼行動？"
+    ],
+    "enTitle": "FSC Receives 61 Cybersecurity Reports Since October Amid Expanding Storm",
+    "enContent": {
+      "basic": "The Financial Supervisory Commission received 61 cybersecurity reports since October.",
+      "intermediate": "As the cybersecurity storm expands in the domestic region, the FSC has handled a total of 61 cases.",
+      "advanced": "With the continuous influx of security incidents, the regulatory body oversees the compliance and remediation processes of the affected entities."
+    },
+    "vocabulary": [
+      {
+        "word": "Cybersecurity",
+        "zh": "資訊安全，指保護電腦系統、網路和資料不被未授權存取或破壞的技術與實務。"
+      },
+      {
+        "word": "Commission",
+        "zh": "委員會，在此指負責監督與管理特定事務的官方機構，例如金融監督管理委員會。"
+      }
+    ],
+    "id": "t-1",
+    "type": "thematic",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "全球",
+    "date": "2026-12-31",
+    "sourceName": "公視新聞",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hOW03dEEzc0JKRDdTQzJvbHNCQzMtWi1wMFVtNXVCMTFXbjlrYzRna2VaWmg5T2xnUnV3dTJPQWgyRVZZNExYZU9CTktrenc?oc=5",
+    "isFeatured": true
+  },
+  {
+    "zhTitle": "英國西南外海的生態奇觀：海水溫度改變帶來的海洋大遷徙",
+    "zhSummary": "BBC報導指出，英國西南方的海域因為環境與水溫的變化，吸引了許多原本不常出現的海洋生物，讓當地的海底世界變得十分熱鬧。",
+    "zhContent": "<p>英國廣播公司BBC最近報導了一項關於英國西南部海域的最新觀察。隨著當地的海水溫度與環境逐漸發生變化，這片海域的生態系統也跟著出現了明顯的調整。科學家與潛水愛好者在海裡發現了越來越多過去少見的奇特生物，這些現象引起了生物學家的高度關注，並持續記錄這些海洋房客的動態。</p><p>根據當地研究人員的說法，這些特別的生態相遇包含了多種不同的魚類與海洋無脊椎動物。因為海水環境的轉變，許多原本偏好溫暖海域的物種開始往北移動，進到了英國西南部的海域。潛水員在海底拍攝到了這些新訪客的身影，並發現牠們已經逐漸適應了當地的生活環境，甚至開始與當地的原生物種一同在海水中活動。</p><p>專家們在報導中提到，這樣的海洋生態變化並不是單一事件，而是跟著大範圍的水文條件改變一起發生。研究團隊透過長期的水溫監測與海底攝影，記錄下了這些生物出現的頻率與數量。這些客觀的數據幫助學者們更清楚了解海洋環境正在經歷的轉變過程，以及生物為了適應環境所做出的自然調整。</p><p>目前，當地的保育單位與科學研究團隊仍然在持續觀察這片海域的最新狀況。他們每天都在收集海水溫度、鹽度以及生物分布的數據，用來比對過去幾年累積的資料。這些實際的調查結果已經全數記錄在案，提供給相關的海洋研究機構作為後續分析使用。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則報導中，科學家是透過什麼方式發現海底生態有變化的？",
+      "生活與未來：你覺得海水溫度的轉變，除了影響魚類，還會對海岸邊的人們造成什麼直接的影響嗎？",
+      "獨立思考提案：如果你是研究團隊的一員，你會想用什麼方法來讓更多人了解海洋生態的改變？"
+    ],
+    "enTitle": "Spectacular wildlife encounters in the South West's changing seas",
+    "enContent": {
+      "basic": "The seas in the South West of the UK are changing, and people are seeing many interesting marine animals there.",
+      "intermediate": "BBC reports that changing water temperatures in the South West have brought unusual wildlife encounters to the region's coastal waters.",
+      "advanced": "Recent observations in the changing seas of the South West highlight unexpected marine wildlife encounters driven by shifting environmental conditions."
+    },
+    "vocabulary": [
+      {
+        "word": "marine",
+        "zh": "海洋的。用來形容生活在海裡或與海有關的事物。"
+      },
+      {
+        "word": "encounters",
+        "zh": "相遇、遭遇。在這裡指人們在海中意外或特別遇到某種動物的經驗。"
+      }
+    ],
+    "id": "t-2",
+    "type": "thematic",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "全球",
+    "date": "2026-12-31",
+    "sourceName": "BBC",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50MlNnQnBIaDNNODJFTXcxUnNoU3NIb3lVZTM2aDhES2thbURwTjNLaEpiRnRVRkZ3T205X3hQUTVpQ3lBV0NRUXk4SVVpcnNjMjhyOHJnREhWLVBYVlE?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "二〇二七年藝術界大事件：從現代莫內到包浩斯建築的全新展覽預告",
+    "zhSummary": "衛報提前預告了二〇二七年的藝文界重頭戲，包含莫內、林布蘭與包浩斯風格的各大重量級展覽與建築活動。",
+    "zhContent": "<p>英國衛報近期針對二〇二七年的全球藝文界發布了一份前瞻報導，盤點了即將在各大美術館與藝文機構登場的重要展覽。這份名單涵蓋了多個不同時期與風格的藝術巨匠，其中最受矚目的焦點之一，就是針對現代莫內作品的大規模回顧展，預計將展出這位印象派大師在不同創作生涯中的經典畫作。</p><p>除了莫內之外，報導也特別點名了荷蘭藝術大師林布蘭的相關特展。策展單位計畫透過全新的視角與研究技術，重新審視林布蘭的版畫與肖像作品，呈現這位藝術家如何運用光影來捕捉人性的深層情感。這些展覽不只是單純的作品陳列，更結合了近年最新的藝術史研究成果，讓觀展者能看到作品背後更多的創作細節。</p><p>在建築與設計領域方面，二〇二七年同樣備受期待的亮點則是包浩斯風格的全新梳理。許多機構準備了豐富的館藏與文獻，展示這個對現代設計影響深遠的流派如何在當代繼續發酵。相關的建築展覽與實體空間導覽也在籌備之中，旨在完整呈現包浩斯對於實用性與美學結合的堅持。</p><p>這系列由外媒整理的藝文行程，目前已經由各大主辦場館陸續確認展出日期與地點。隨著籌備工作的推進，各個美術館正按照既定時程進行作品借展與空間規劃，預計在二〇二七年陸續對外開放參觀。</p>",
+    "scaffold": [
+      "觀察與識讀：這篇報導提到了哪些不同時期的藝術家與流派？",
+      "生活與未來：你覺得大型藝術展覽通常需要花費幾年的時間來籌備？",
+      "獨立思考提案：如果由你來策劃一場二〇二七年的展覽，你會想介紹哪一位藝術家？"
+    ],
+    "enTitle": "Modern Monet, radical Rembrandt and burnished Bauhaus: the best art shows and architecture in 2027",
+    "enContent": {
+      "basic": "The Guardian published a preview of major art exhibitions and architectural shows planned for 2027, featuring Monet, Rembrandt, and Bauhaus.",
+      "intermediate": "The upcoming 2027 cultural calendar highlights major retrospectives of Monet and Rembrandt, alongside comprehensive exhibitions celebrating the influence of Bauhaus architecture and design.",
+      "advanced": "Looking ahead to 2027, British media has detailed an ambitious lineup of international cultural events, spotlighting radical reinterpretations of historical masters such as Monet and Rembrandt, complemented by extensive showcases of burnished Bauhaus architecture."
+    },
+    "vocabulary": [
+      {
+        "word": "Exhibition",
+        "zh": "展覽。指將藝術品、文物或設計作品公開展示給大眾參觀的活動。"
+      },
+      {
+        "word": "Architecture",
+        "zh": "建築學或建築風格。指建築物的設計、建造藝術與整體的結構美學。"
+      }
+    ],
+    "id": "t-3",
+    "type": "thematic",
+    "category": "人文流行",
+    "tagClass": "tag-human",
+    "region": "全球",
+    "date": "2026-12-31",
+    "sourceName": "The Guardian",
+    "sourceLink": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcWszWGZfeE11VXFESHBBT3hvQmRrR0ExVW5KbWoxbDk1LU9IU2lFVllsVFRtOHN2VG54YmplUXdmTm5QcmlIbmlLUThPVUxKRmhTV3FSZGRHZ2xOb2dES21rX0VLNVlPNVlqSzRNLUFSLTJ6Z3Jwd29jd1RsOGZOY2dYTEE5OHdKZmp2V1lTSzBlclJyUUxZd28xR0U?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "看不見的吃電怪獸：人工智慧資料中心帶來的環境壓力",
+    "zhSummary": "報導指出人工智慧資料中心運作需要消耗大量電力與水資源，對當地電網與環境帶來實質壓力。",
+    "zhContent": "<p>近年人工智慧技術快速發展，背後需要龐大的運算能力來支撐。這股熱潮帶動了資料中心的興建，這些專門用來處理繁重運算的巨大設施，內部裝滿了數以萬計的伺服器。為了維持這些電腦的正常運作並且避免過熱，資料中心必須全天候運作冷卻系統，這使得它們成為名副其實的耗電巨獸，消耗的電力相當於好幾個中小型城鎮的總用電量。</p><p>根據外媒報導，這些資料中心通常選址在電力成本較低或者土地寬廣的地區，但這也對當地的供電網路帶來了嚴峻挑戰。許多地區的發電廠原本是為了日常民生與工業需求設計，面對資料中心突然暴增的電力需求，電網經常處於超載邊緣。為了應付龐大的用電缺口，部分地區甚至延後了原本計畫關閉的燃煤或燃氣發電廠，以確保電力供應穩定。</p><p>除了消耗大量電力之外，資料中心在冷卻伺服器的過程中也需要消耗驚人的水資源。許多設施採用水冷系統來降低機器溫度，每天必須抽取大量的自來水或地下水。在水資源較為匱乏的地區，這類設施的大規模用水引發了當地居民與環保團體的關注，質疑這會排擠民生用水，並對周遭生態環境造成負面影響。</p><p>面對外界對於環境成本的質疑，許多科技公司開始尋求替代方案，例如投資再生能源來供應資料中心的用電，或是改進冷卻技術以減少水資源浪費。然而，隨著人工智慧應用的普及與運算需求的持續成長，資料中心在能源與水資源方面的消耗問題仍然持續擴大，各國政府與企業也正在尋找兼顧科技發展與資源永續的可行作法。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中提到的資料中心，主要消耗了哪兩種關鍵資源？",
+      "生活與未來：你覺得科技公司在追求運算效能的同時，應該如何平衡資源消耗的問題？",
+      "獨立思考提案：如果你是地方政府的官員，面對科技公司設廠帶來的用電壓力，你會採取什麼具體政策？"
+    ],
+    "enTitle": "The hidden environmental cost of AI data centers",
+    "enContent": {
+      "basic": "AI data centers need a lot of electricity and water to work.",
+      "intermediate": "The massive growth of artificial intelligence requires huge data centers that consume enormous amounts of energy and water, putting pressure on local power grids and resources.",
+      "advanced": "As artificial intelligence continues to expand globally, the unprecedented surge in demand for computational power has exposed the profound environmental toll of data centers, highlighting critical challenges in energy consumption and water resource management."
+    },
+    "vocabulary": [
+      {
+        "word": "electricity",
+        "zh": "電力。指透過電線傳輸並用來運作各種電器與設備的能量。"
+      },
+      {
+        "word": "resources",
+        "zh": "資源。指可以用來提供幫助或支持的物品、材料或自然物資，例如水和土地。"
+      }
+    ],
+    "id": "t-4",
+    "type": "thematic",
+    "category": "科技探索",
+    "tagClass": "tag-tech",
+    "region": "全球",
+    "date": "2026-12-31",
+    "sourceName": "DW.com",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUpYbjhCemF4MnFWUVZVY1BoSlIzZGhaMFhoaW5lX01rek9Oc0otYWZhcW0zenZHRWpISjNVUTlONncxSVNRR0pfUE5aZmZpcl9NRjJsRW5TMmZWOTJ5RDEtREdhZndkdWliVU1BN3VuNlhHWjdXS01QX2ZTMWhiS0txaExpclNJ0gGIAUFVX3lxTE14UGg0b2FyUW5pVW1PNF9LYnlkVVhIVElxeHE2bzVwazQ0ZVZGUkRFRHcwcFlZVGx5OWVMTnRwdGlVMThpRkRzd2FzMGZQajNid09wVmxITUwtRjNrVVppaFc5Z2ZuVXk4TnN3aVZIckN5aUFXN3RyV1Z5NHBZWU5YcWVwdURoUGE?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "美國與中國的晶片禁令衝突：專家指出可能引發實質反擊",
+    "zhSummary": "亞洲協會政策研究所的專家寇特勒表示，美國對中國實施的晶片出口限制，未來可能遭到中國的反擊，而這種反擊不只是限制稀土出口這麼簡單。",
+    "zhContent": "<p>最近美國和中國在科技領域的競爭引起了全球關注。根據美國媒體 CNBC 的報導，亞洲協會政策研究所的中國分析師溫蒂寇特勒指出，美國政府針對半導體與晶片祭出的出口限制措施，很可能會招來中國的實質報復行動。這場科技較勁已經進入了新的階段，雙方在關鍵技術上的攻防戰持續升溫。</p><p>寇特勒在接受訪問時提到，許多人常討論中國可能會利用稀土資源來作為反擊的籌碼，但她認為事情沒有那麼單純。中國可以選擇的反擊方式不只限於稀土材料的出口管制，還可能涵蓋其他不同的產業與經濟領域。這些潛在的報復手段會對全球供應鏈帶來什麼樣的改變，是目前各界專家密切觀察的焦點。</p><p>這起事件的起因源於美國為了國家安全與科技領先地位，不斷對中國的晶片產業實施更嚴格的出口禁令。這些限制措施不僅影響了美國本土的科技企業，也衝擊了全球半導體的生產與銷售網路。為了因應美國的封鎖，中國政府與相關企業也正在尋找各種突破口，並評估合適的應對策略。</p><p>針對這項發展，寇特勒強調，雙方的貿易摩擦與技術限制不會輕易落幕。隨著美國持續收緊晶片出口政策，中國採取反擊行動的可能性正在增加。各國的企業與市場都在等待接下來的發展，看這場科技對峙會如何影響全球的經濟走向。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，美國和中國因為什麼樣的技術落入衝突？",
+      "生活與未來：你覺得晶片限制和稀土控制會對我們日常使用的電子產品造成直接的影響嗎？",
+      "獨立思考提案：當兩個大國發生科技貿易摩擦時，你認為其他國家的企業該如何應對？"
+    ],
+    "enTitle": "U.S.-China chip curbs risk retaliation, not just rare earths: Asia Society Policy Institute's Cutler",
+    "enContent": {
+      "basic": "US and China are having a tech conflict over computer chips.",
+      "intermediate": "An expert warns that US chip curbs on China might cause serious retaliation beyond just rare earths.",
+      "advanced": "According to the Asia Society Policy Institute, stricter semiconductor restrictions imposed by the US risk triggering comprehensive countermeasures from China rather than relying solely on rare earth controls."
+    },
+    "vocabulary": [
+      {
+        "word": "retaliation",
+        "zh": "報復或反擊。指某人受到攻擊或限制後，採取行動回敬對方。"
+      },
+      {
+        "word": "semiconductor",
+        "zh": "半導體。一種材料，是製作電腦晶片與各種電子產品的核心零件。"
+      }
+    ],
+    "id": "r-1",
+    "type": "regional",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "北美洲",
+    "date": "2026-12-31",
+    "sourceName": "CNBC",
+    "sourceLink": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEVuTlVLcE0yemVfLXU4TnpBTGZJUzA5X2lidjJ0c3FrTWpMaUppbWlTUjVTd0p3TWhmaVlaS0dLalJiME5tX0RQcE9icDItbHJFZ3NVRUxhREVkV1VnREUyQTAwcGdUS1l3UnNIMjZTNHJseEFfRDVXSzVkdjktLUI5M1llTDFRN3BhZVBMdnFibGJTd1RMVk1IeThuUnZwaGV6cVJKSjNkTU5oRUlYaFM1V3psR0JVRy1COHhxMlF6ZHBoaGdJZ2tuYkJuNDJ1X001cw?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "南韓監管機構擋下這筆交易：Naver收購加密貨幣交易所計畫喊卡",
+    "zhSummary": "南韓金融監管單位正式出手，擋下了科技巨頭Naver打算以一百一十億美元收購加密貨幣交易所的重大計畫。",
+    "zhContent": "<p>南韓的金融監管機構最近做出了一個重大決定，正式擋下了當地科技巨頭Naver計畫以一百一十億美元收購一家加密貨幣交易所的交易案。這起原本備受矚目的商業併購案，因為牽涉到龐大的資金與數位資產市場，從一開始就受到各界的密切關注與討論。</p><p>根據外媒報導，這項收購案的總金額高達一百一十億美元。Naver原本希望透過這次的收購行動，將業務版圖拓展到加密貨幣與區塊鏈領域。然而，南韓相關監管機關在經過審慎評估後，認為這筆交易可能對當地的金融市場穩定以及用戶資產安全帶來潛在風險，因此決定阻止這項收購計畫的進行。</p><p>在金融市場中，大型科技公司跨足加密貨幣產業一向是個敏感的話題。監管機構的主要職責之一，就是確保市場的公平競爭與消費者的權益不受侵害。面對這項價值百億美元的交易，相關單位的審查過程相當嚴格，最終做出了不予放行的決定，讓這起併購案無法順利完成。</p><p>隨著監管機構的正式否決，Naver這項耗資巨大的收購計畫宣告終止。雙方的交易在官方單位的干預下停止了後續的推進，這也讓南韓在科技公司與加密貨幣產業結合的監管政策上，劃下了明確的界線。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞中，監管機構扮演了什麼樣的角色？",
+      "生活與未來：你覺得科技公司跨足金融或加密貨幣領域，通常會考慮哪些事情？",
+      "獨立思考提案：針對大型企業的併購案，政府部門進行審查的標準應該要包含哪些部分？"
+    ],
+    "enTitle": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+    "enContent": {
+      "basic": "South Korea's financial regulator has blocked Naver from buying a crypto exchange for $11 billion.",
+      "intermediate": "The regulatory authority stepped in to stop the massive multi-billion dollar acquisition due to market and financial stability concerns.",
+      "advanced": "The decision highlights the stringent oversight imposed by South Korean authorities on major technology conglomerates attempting to enter the cryptocurrency sector."
+    },
+    "vocabulary": [
+      {
+        "word": "Regulator",
+        "zh": "監管機構。指負責監督與管理特定產業（如金融或科技）以確保遵守法律的官方組織。"
+      },
+      {
+        "word": "Acquisition",
+        "zh": "收購。指一家公司透過購買另一家公司的股份或資產來取得經營權的商業行為。"
+      }
+    ],
+    "id": "r-2",
+    "type": "regional",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "南美洲",
+    "date": "2026-12-31",
+    "sourceName": "Al Jazeera",
+    "sourceLink": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMXZ0c2I3Z0dueTRpckU5cGRWb1k4ZGJlYVFTUjhTMmkyY21DZ3ZqM0ZWV3dwdkItMGw0UldKYlNaVFJnUUN0ZmJKQ3dmRkU4Q1Y1QWc2NnVRYVdQam96WXRYMW9TRHhhM001emFteEJGU09JZ0F4TUROU3g4dHMtdnI2bjhrVHF3eFA3Wm9kOWV0aFkzd2E2VG1YS0l3VjUtazlyT0J0ZUFFRE1pTnZV0gG0AUFVX3lxTE1XZ3M3UHVMT1BEQlJZRGVGY2FVaHA3eG5VZi14cVdja0RfTmhPQWdPSHFTRm5abnNtY2RBUkUzSE1zTk1ZQ2NuVW12MTJORi1YM1NsRVRHTHRUUDhwdG1BanVTWmpaaTRKRkxzYWhrS3RnTUdvODQxenJ6ekJrU3ZadXBvUU9NR2tWaG1qSmk1RXlEWHRlU2VzV0pVQnFTSVNsakRodGNjYVE0em85RUdRbTVOOA?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "歐洲需要一隻精神動物嗎？經濟學人這樣看",
+    "zhSummary": "知名外媒《經濟學人》近期發表了一篇有趣的評論文章，探討歐盟在國際政治舞台上，是否需要像美國的山姆大叔或英國的獅子一樣，擁有一個具代表性的標誌或動物，來提升整體的嚴肅性與團結感。",
+    "zhContent": "<p>英國知名媒體《經濟學人》最近刊登了一篇專題文章，探討歐洲在國際社會上如何被看待。文章指出，當人們想到美國時，腦海中常會浮現山姆大叔的形象；提到英國，則會聯想到象徵力量的獅子。然而，當焦點轉向由多個國家組成的歐盟時，卻很難找到一個具體且深植人心的代表形象或動物來凝聚共識。</p><p>這篇報導提到，歐洲雖然在經濟和政治上具有龐大的全球影響力，但在對外傳遞訊息時，往往因為缺乏一個單一且鮮明的視覺象徵，導致外界對它的印象不夠深刻。作者在文中分析了多種動物的特質，例如貓頭鷹象徵智慧，或者某些神話中的生物，並討論這些形象是否適合用來代表歐盟複雜的政治結構與多元文化。</p><p>文章進一步指出，歐盟目前的官方標誌是一圈黃色星星搭配藍色背景，雖然具有團結的意味，但對於一般民眾或國際社會來說，這種抽象的圖案較難激起情感上的共鳴。相比之下，許多國家長期以來透過動物或虛構人物來塑造國家認同，這種做法在外交宣傳和形塑集體形象上，往往能發揮直接且強大的效果。</p><p>不過，《經濟學人》也點出，要讓歐盟二十多個成員國同意選出一隻共同的精神動物並不容易，因為每個國家都有自己深厚的歷史文化與國獸代表。這篇報導最後僅客觀呈現了這個關於政治象徵與國際形象的討論，並未提出任何強制性的政策建議或改變計畫。</p>",
+    "scaffold": [
+      "觀察與識讀：在這篇報導中，作者認為視覺象徵對一個國家或組織有什麼樣的影響？",
+      "生活與未來：你覺得具體的動物或虛構人物，真的能幫助人們更好理解一個國家或組織嗎？為什麼？",
+      "獨立思考提案：如果你必須為你所屬的團體或學校設計一個代表動物，你會選擇哪一種？理由是什麼？"
+    ],
+    "enTitle": "To be taken seriously, Europe needs a spirit animal",
+    "enContent": {
+      "basic": "The Economist published an article discussing how Europe lacks a clear animal symbol like other countries.",
+      "intermediate": "The article explores whether the European Union needs a spirit animal to boost its serious image and global recognition.",
+      "advanced": "By comparing national symbols around the world, the commentary analyzes the symbolic challenges the EU faces in projecting a unified identity."
+    },
+    "vocabulary": [
+      {
+        "word": "symbol",
+        "zh": "象徵、標誌。用來代表某種理念、國家或團體的具體事物。"
+      },
+      {
+        "word": "identity",
+        "zh": "身分、認同。指一個人或團體對自己是誰的認知與歸屬感。"
+      }
+    ],
+    "id": "r-3",
+    "type": "regional",
+    "category": "人文流行",
+    "tagClass": "tag-human",
+    "region": "歐洲",
+    "date": "2026-12-31",
+    "sourceName": "The Economist",
+    "sourceLink": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObW1XSUZXeXZFeUNYYmdFRnlnVDVyUnZpdEVFbzg3TUxfOFFXWlZvU3NaSGNDWXEzZGVseFZqTDVCcUNaSFlMbHF3bWhHcE1TT1RzUFVqdms3dXZBUDhhd3RFYTUzVVRZc3VKU1pnQXM4WGRfSWw1c2RGd1NsNUh1aF9oazBOZEJEZktIbjVyMGpYemRGYTlYQURR?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "南非板球隊擊敗英格蘭 隊長與教練盛讚表現",
+    "zhSummary": "南非國家板球隊在對陣英格蘭的測試賽中取得壓倒性勝利，球隊隊長與教練對此表現給予高度評價。",
+    "zhContent": "<p>這場備受矚目的板球測試賽由南非隊對決英格蘭隊，最終由南非隊以出色的實力拿下勝利。這場比賽在體育界引起了廣泛討論，因為南非隊在比賽過程中展現了極高的競技水準，無論是在進攻還是防守端都壓制了對手的發揮，取得了相當顯著的領先優勢。</p><p>比賽的進展對於南非隊來說相當順利，球員們在場上展現了絕佳的默契與戰術執行力。面對實力堅強的英格蘭隊，南非隊的投手與打擊手皆有亮眼發揮，逐步累積了不可動搖的比分優勢，讓對手在比賽後段難以追趕，最終順利收下這場關鍵比賽的勝利。</p><p>賽後，南非隊的隊長與教練在接受媒體採訪時，公開對球隊的整體表現表達了高度的肯定與讚賞。他們指出，這次的勝利是全體隊員努力訓練與賽場上專注執行的成果，並且特別感謝球迷一路以來的支持，讓球隊能夠在壓力之下發揮出最佳水準。</p><p>隨著這場比賽圓滿落幕，南非隊在本次系列賽中取得了重要的勝場紀錄。官方賽事結果已經確認，雙方接下來將針對接下來的賽程進行調整與備戰，迎接下一場即將到來的體育挑戰。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則體育新聞中，隊長與教練對球隊的勝利有什麼樣的具體評價？",
+      "生活與未來：你覺得在一場重要的體育競賽中，團隊合作扮演了什麼樣的角色？",
+      "獨立思考提案：如果你是教練，在贏得一場重要比賽後，你會如何安排球隊接下來的訓練？"
+    ],
+    "enTitle": "S.Africa's emphatic test victory over England hailed by captain and coach",
+    "enContent": {
+      "basic": "South Africa won a cricket match against England.",
+      "intermediate": "South Africa secured an emphatic test victory over England, which was praised by their captain and coach.",
+      "advanced": "Following a dominant performance on the cricket field, South Africa's captain and coach celebrated an emphatic test victory over England, highlighting the team's exceptional execution and focus throughout the match."
+    },
+    "vocabulary": [
+      {
+        "word": "victory",
+        "zh": "勝利。指在比賽、競賽或戰爭中擊敗對手，贏得最後的結果。"
+      },
+      {
+        "word": "captain",
+        "zh": "隊長。運動隊伍中的領導者，負責在場上帶領隊員並協調戰術。"
+      }
+    ],
+    "id": "r-4",
+    "type": "regional",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "非洲",
+    "date": "2026-12-31",
+    "sourceName": "Reuters",
+    "sourceLink": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSnhHNHRtYm5SbHJKWjZrVGRZZHIwelo0VWlXV1hVZWdyVDFLV2ZkdWY1VDNlMTE3bTZlVjZ1Mm40cmtZckJIQ200bE5pWnFLb0FoY3Q0dnpTLVFLenY0VlUzZVY3czZEQzU4eUZteWowZ3hnVWtMMDNocWNnWnZoU1RJT1U1QzRMcUVENWs5NXFwUkVTbVotOGZhdU10Tng5XzlkZFlmM3dfbjV3NlZTYjJyZDF5ejFPT0E?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "阿拉伯聯合大公國下令審判杜拜航空副機師",
+    "zhSummary": "根據半島電視台報導，阿拉伯聯合大公國檢察官下令，將一名涉嫌企圖謀殺與劫機的杜拜航空副機師交付法院審判。",
+    "zhContent": "<p>阿拉伯聯合大公國檢察官在近期正式下令，將一名杜拜航空的副機師交付刑事法院進行審判。這起案件的核心指控非常嚴重，這名副機師被指控在職務期間涉及企圖謀殺以及劫持飛機，引發了航空界與司法單位的極大關注。</p><p>根據外媒半島電視台的報導與當地檢察機關公布的調查內容，這起事件發生在飛行任務的過程當中。當時該名副機師在駕駛艙內，做出違反飛行安全以及威脅機上人員生命的行為，隨後遭到相關人員的制伏與控制，並在飛機降落後立刻移交給執法單位進行調查。</p><p>在經過檢察官深入的調查與蒐集證據後，官方認為現有的證據已經足以支持對該名副機師的指控。檢察官依照當地的相關法律，正式以企圖謀殺和劫機罪名起訴這名航空人員，並將案件移交給法院，等待後續的開庭審理與司法判決。</p><p>目前這起案件已經進入司法程序，法院將會安排時間正式開庭審理，聽取檢察官的舉證以及被告與辯護律師的說詞。杜拜航空官方與相關單位的後續行政處置也正在配合司法調查進行中。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則新聞報導中，官方是依據什麼程序來處理這名副機師的行為？",
+      "生活與未來：當飛行途中的機組人員發生重大違法行為時，相關單位通常會採取哪些標準處理流程？",
+      "獨立思考提案：針對這起案件的後續發展，你認為司法審判在釐清事實時最需要注意哪些關鍵證據？"
+    ],
+    "enTitle": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+    "enContent": {
+      "basic": "Prosecutors in the UAE ordered a flydubai co-pilot to trial for attempted murder and hijacking.",
+      "intermediate": "The United Arab Emirates has officially sent a flydubai co-pilot to court to face serious criminal charges, including attempted murder and hijacking, following an investigation by authorities.",
+      "advanced": "Authorities in the United Arab Emirates have ordered the formal trial of a flydubai co-pilot on charges of attempted murder and aircraft hijacking, as detailed in reports by Al Jazeera."
+    },
+    "vocabulary": [
+      {
+        "word": "hijacking",
+        "zh": "劫機。指使用武力、威脅或其他非法手段強行控制飛機等交通工具。"
+      },
+      {
+        "word": "prosecutor",
+        "zh": "檢察官。代表國家調查犯罪並向法院提起公訴的司法官員。"
+      }
+    ],
+    "id": "r-5",
+    "type": "regional",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "中東與中亞",
+    "date": "2026-12-31",
+    "sourceName": "Al Jazeera",
+    "sourceLink": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTA5bFotUFoxVXBWeWxyUjd2ajRONVQxRmI2Vnp6bkwzQzB1MHNkVzVDd3ZmN1RhMmhIaFB0V1piUzc3X1M4Y3hTTnFMRzlnM3VLT3hEdzhJVElqdS1ORFpkWXRpeFNjS2dYMExCWmU2M3F2ZzhkTjY4WHd5bTdTZ2lfYzVhd0JudHgtenh6ZlUtckI4dFZYSElPa1ZOMmRmWFl5LUF4YnJtczNyN29YRWFiMFTSAboBQVVfeXFMUDE2clEzUFZ5MGpJQnNDQkUzclJaOXFoX1d2RmxIdXo1UmR3VTZPazZSSWh5a1hsNzJzYVRVMmZGek5HcTZUZ0RNbEduZG81ZEVyUUJ6dmpIZzdFYUlKd2xaa0E0YlM1bEd6WkkzUjVXd0sxZVBzSW90T1M0VHVNLTktck5CMGZvYVdoUXdKbmRucmFxa2hVcFVyREZMT1V1TFJuV1NlRW4tS21GVUQwS0twV1VkaEdkQWRB?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "中國在黃岩島附近海空域進行戰備警巡",
+    "zhSummary": "中國人民解放軍南部戰區在南海黃岩島附近海空域組織了聯合海空戰備警巡，這是一項例行性演練活動。",
+    "zhContent": "<p>中國人民解放軍南部戰區最近在南海黃岩島的領海和領空附近，組織了一次聯合海空戰備警巡。根據官方釋出的公開消息，這次的行動包含了海軍與空軍多個兵種的協同配合，主要目的是檢驗部隊的實戰能力，以及在相關海域的巡邏警戒與聯合作戰水準。</p><p>黃岩島一直以來都是南海地區備受關注的地理位置。這次的戰備警巡行動由中國軍方對外發布，內容指出部隊在該區域進行了例行的戰備巡邏與相關演練項目，藉此維持該海空域的常態化管控，確保區域內的軍事動態都在掌握之中。</p><p>南部戰區在發布這項消息時強調，戰區部隊隨時保持高度戒備，堅決捍衛國家的主權安全與海洋權益。這類型的聯合海空演練與戰備警巡，是軍方依據年度計畫所進行的例行性安排，目的在於強化部隊應對各種突發狀況的反應能力。</p><p>隨著這次的聯合戰備警巡結束，官方並未公布更多額外的行動細節或後續的演習時程安排。相關的軍事動態與訊息，目前主要依據南部戰區所發布的官方公告為主，沒有進一步的消息指出該區域後續的具體部署規劃。</p>",
+    "scaffold": [
+      "觀察與識讀：這則新聞中提到的戰備警巡，主要是在哪個海域進行的？",
+      "生活與未來：你覺得軍事單織定期進行這類演練，對於區域局勢會有什麼樣的影響？",
+      "獨立思考提案：如果你是新聞編輯，你會如何向讀者補充這個海域的地理背景？"
+    ],
+    "enTitle": "China conducts naval, air patrols near Scarborough",
+    "enContent": {
+      "basic": "China recently conducted naval and air patrols near Scarborough Shoal.",
+      "intermediate": "The People's Liberation Army Southern Theater Command organized joint naval and air combat readiness patrols near the area.",
+      "advanced": "The military operations are part of routine training exercises designed to test joint combat capabilities and maintain maritime control."
+    },
+    "vocabulary": [
+      {
+        "word": "Patrol",
+        "zh": "巡邏。指軍警或保全人員在特定區域內定期繞行，以維持安全與秩序。"
+      },
+      {
+        "word": "Readiness",
+        "zh": "準備就緒。指隨時可以應付突發狀況或執行任務的狀態。"
+      }
+    ],
+    "id": "r-7",
+    "type": "regional",
+    "category": "政治經濟",
+    "tagClass": "tag-polecon",
+    "region": "東南亞",
+    "date": "2026-12-31",
+    "sourceName": "Taipei Times",
+    "sourceLink": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xeWpCeFpoN01xdUZWQVBGT3YyX0hlVDNiXzlJMGdsczFxTkt6S3NkRXE4TUdjYlNIRTYyMktLd0xqVExxUTNVNkJoQlVMNFhubEpMbTJQSTRtS3FuaUpWYzBZcmZwdkdnZlBRbk5QTE96bVZyOGJRbA?oc=5",
+    "isFeatured": false
+  },
+  {
+    "zhTitle": "動盪的二〇二六年：太平洋體育賽事年度回顧",
+    "zhSummary": "RNZ報導回顧了太平洋地區在二〇二六年面臨的體育動盪與各項賽事挑戰，整理出這一年的重大體育發展與實際狀況。",
+    "zhContent": "<p>紐西蘭國家廣播公司RNZ近期發表了針對二〇二六年太平洋體育年度的回顧報導。這篇文章主要聚焦在過去這一年當中，太平洋地區各項運動賽事所經歷的起伏與轉折。對於喜愛體育的讀者來說，這一年充滿了許多意料之外的變化與挑戰，讓整個區域的運動界都高度關注後續的發展。</p><p>在報導中指出，二〇二六年的體育賽事受到多重因素影響，導致許多計畫必須做出調整。不管是場地的安排、運動員的參賽行程，或是各項大型賽事的舉辦資格，都經歷了相當激烈的競爭與討論。相關單位在面對這些狀況時，必須不斷修正原本的規劃，以因應現場隨時可能出現的各種突發狀況。</p><p>除了賽事本身的安排之外，許多運動員在這一年的表現也備受考驗。面對緊湊的賽程與外界的期待，選手們必須在短時間內調整自己的最佳狀態。報導詳細記錄了多場關鍵比賽的結果，以及這些結果對於各個運動代表隊在國際排名與未來參賽資格上所造成的實際影響。</p><p>隨著各項賽事陸續告一段落，二〇二六年的太平洋體育界也暫時劃下句點。相關的體育組織與官方單位已經開始著手整理這一年的經驗，並將這些數據與實際狀況作為未來擬定政策時的重要參考依據，為接下來的年度賽事做準備。</p>",
+    "scaffold": [
+      "觀察與識讀：在這則年度回顧中，你認為哪一個體育項目的變動對運動員影響最大？",
+      "生活與未來：當大型賽事面臨動盪與調整時，你覺得主辦單位可以採取什麼方式來降低對選手的衝擊？",
+      "獨立思考提案：如果你是體育記者，針對這年的報導你會想要深入追蹤哪一個事件的後續？"
+    ],
+    "enTitle": "Turbulent '26 - Pacific Sport year in review",
+    "enContent": {
+      "basic": "RNZ published a review of Pacific sports in 2026, highlighting the various challenges and changes in the region.",
+      "intermediate": "The report details how sporting events across the Pacific faced a turbulent year, requiring adjustments to schedules and event planning.",
+      "advanced": "Examining the outcomes of major competitions, the review outlines the direct impact on athletes' rankings and the broader implications for regional sports administration."
+    },
+    "vocabulary": [
+      {
+        "word": "Turbulent",
+        "zh": "動盪的、混亂的。用來形容情勢不安穩或充滿變化的狀態。"
+      },
+      {
+        "word": "Review",
+        "zh": "回顧、評論。指對過去一段時間發生的事情進行重新檢查與整理。"
+      }
+    ],
+    "id": "r-8",
+    "type": "regional",
+    "category": "自然生態",
+    "tagClass": "tag-nature",
+    "region": "大洋洲",
+    "date": "2026-12-31",
+    "sourceName": "RNZ",
+    "sourceLink": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNjBBRElrS3NWTWVyMjkxSl84SmNFZGhXWTE1LVRYTTZYMGt1VkZyRjZsSnNZeTFnbF9CNVFlY0k5Q1VlQ2J0QTlVUkp1eEVsd2E3NEZHUWhESU5GbVJsMmllcjZMMHZlRGhUOUlvSktxRi0zZGtfSEF1QjM4amZzOF9SaXotNHBlLU5KVw?oc=5",
+    "isFeatured": false
+  },
+  {
     "zhTitle": "國內資安風暴持續擴大 金管會統計十月至今已收到六十一件通報",
     "zhSummary": "金管會公布最新統計，國內金融相關的資安通報案件在十月之後明顯增加，累積數量已經達到六十一件。",
     "zhContent": "<p>國內的資訊安全問題近期受到高度關注，根據主管機關金融監督管理委員會的最新統計數據顯示，從今年十月份開始到現在，官方已經陸續收到總共六十一件的資安事件通報。這項數據顯示出相關單位在面對網路安全威脅時，接獲的通報案件數量在短時間內累積到一定的規模。</p><p>在這些收到的通報內容當中，包含了各種不同類型的資安狀況。相關單位的統計指出，通報的案件來源涵蓋了不同的金融相關機構與業務範圍。這些事件的發生形式與影響程度不盡相同，但都被要求必須依照規定程序向主管機關進行通報與處理。</p><p>針對這波通報數量的增加，相關單位的負責官員說明了目前的處理進度。官方表示，在接獲各個單位的資安通報之後，已經要求相關機構必須依照既定的標準作業流程進行後續的修復與防範措施，以避免類似的情況再次發生並降低可能造成的影響。</p><p>隨著這六十一件通報案件的累積，金管會目前正持續追蹤各個機構的改善狀況。相關單位的最新統計與處理結果也在這次的公開說明中完整呈現，讓外界了解目前國內金融相關領域在資訊安全方面的實際應對進度與案件總數。</p>",
@@ -10568,461 +10953,6 @@
     "date": "2026-12-01",
     "sourceName": "RNZ",
     "sourceLink": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUHJtZ0xuN29Ybl9jbTlVMVFwa0x5eTRKRW1XdWtUS1F0M3R1dGwxR3g3aXFReXFKZVFpeXJ3bTZaZEtjdDNqbWJmUGRxTm9SY0lqRWZHTlp3VU03X0ttQlAydlhoUEdacmFONnFxZlFYejI4RDdfMURQdTRIczNpc3dwMnJ5UEcxdVJFQmIxVC1BR3ZhTWxROFI4bnVsS1otVlFlb3llcHVJX1p4T1Q2Y093?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "世界強權三方閉門會談預警 歐洲憂烏克蘭情勢生變",
-    "zhSummary": "根據公視新聞報導，俄羅斯總統蒲亭將在2026年11月18日與美國前總統川普及中國國家主席習近平舉行一場閉門會談。歐洲各國對此消息高度關注，深怕烏克蘭可能被迫在和談中做出重大讓步。",
-    "zhContent": "<p>最近國際間出現一則震撼消息，讓歐洲各國神經緊繃。根據公視晚間新聞報導，俄羅斯總統蒲亭預計在2026年11月18日，與美國前總統川普和中國國家主席習近平，共同舉行一場非常機密的閉門會談。這場會談的訊息一出，立刻引發各界高度關注，尤其是在歐洲，許多國家都對烏克蘭未來的命運感到深深的憂慮。</p><p>這次被稱為「三方會談」的會議，將在不公開的情況下進行，具體的地點與詳細議程目前都保密到家。消息指出，這場會談的目的可能與結束當前的國際衝突，特別是烏克蘭問題有關。由於參與會談的三位領導人，在全球政治上都扮演著舉足輕重的角色，他們的任何決定，都可能對國際局勢造成深遠的影響。</p><p>歐洲各國對此顯得格外不安。他們擔心，在這樣一場由三個強權主導的閉門會談中，烏克蘭的聲音可能無法被充分聽見。尤其是「被迫讓步」的說法，讓許多國家猜測，烏克蘭是否可能在領土主權、安全保障或其他方面，被要求做出難以接受的妥協，以換取衝突的結束。這種情況讓不少歐洲國家感到焦慮，深怕這場會議的結果，會讓烏克蘭失去更多。</p><p>截至2026年11月18日新聞發布，這場備受矚目的三方閉門會談已確定將會舉行，但具體細節仍未公開。國際社會正密切關注這次會談的動向，特別是歐洲各國，持續表達他們對烏克蘭未來情勢的高度擔憂。所有目光都聚焦在即將到來的會議，期盼能有更多關於其議程與可能結果的訊息釋出。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "World Powers' Closed-Door Summit Sparks European Anxiety Over Ukraine's Future",
-    "enContent": {
-      "basic": "Three powerful leaders – Putin, Trump, and Xi – are set to hold a secret meeting on November 18, 2026. This news has made countries in Europe very worried that Ukraine might be forced to give up some things in peace talks.",
-      "intermediate": "A significant closed-door meeting involving Russian President Putin, former US President Trump, and Chinese President Xi Jinping is scheduled for November 18, 2026. This announcement has caused considerable concern across Europe, which fears that Ukraine may be pressured into making substantial concessions during potential peace negotiations.",
-      "advanced": "An upcoming trilateral, closed-door summit between Russian President Vladimir Putin, former U.S. President Donald Trump, and Chinese President Xi Jinping, slated for November 18, 2026, has ignited profound apprehension among European nations. The primary concern centers on the potential for Ukraine to be compelled into significant concessions as part of any prospective peace settlement. The secretive nature and high-level participation underscore the meeting's critical geopolitical implications."
-    },
-    "vocabulary": [
-      {
-        "word": "Closed-door",
-        "zh": "閉門 (bìmén)。想像一個房間的門關起來了，只有特定的人才能進去開會。這表示會議是秘密進行的，不對外公開，也不讓媒體知道討論的內容。"
-      },
-      {
-        "word": "Concession",
-        "zh": "讓步 (ràngbù)。意思是為了達成某個協議或和解，一方願意放棄自己原來的一些要求、權利或立場。就像你在跟朋友吵架後，為了和好，你可能會說「好啦，那我這次先讓你一下」一樣。"
-      }
-    ],
-    "id": "t-1",
-    "type": "thematic",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "全球",
-    "date": "2026-11-30",
-    "sourceName": "公視新聞",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HYUtid3R5REJZRE5jRXVWbGUtT2JqSkhkcDBFODJBMnVId2UtU0VVOHhoempkenFjcHk1cnQ4V3NQYVNVMzc5NVNOOA?oc=5",
-    "isFeatured": true
-  },
-  {
-    "zhTitle": "候鳥飛行日曆大亂？氣候變遷讓牠們晚點名",
-    "zhSummary": "氣候變遷導致全球暖化，影響了候鳥秋季遷徙的時間，牠們不再像以前一樣準時出發，讓科學家發現這個驚人的現象。",
-    "zhContent": "<p>你知道嗎？每年秋天，大批的候鳥會從比較冷的地方飛到溫暖的南方過冬。這就像牠們有一張專屬的「飛行日曆」，時間到了就準時出發。但最近，科學家們發現，這張日曆好像出了點錯！美國一家媒體NPR報導，現在的氣候變遷正在搞亂候鳥秋季遷徙的時間，牠們不再像以前一樣準時報到，而是變得「晚點名」了。</p><p>為什麼會這樣呢？原來，全球氣候變暖讓季節的變化不再那麼明顯。以前秋天一到，天氣很快就變冷，昆蟲和植物的果實也會減少，這就提醒了候鳥：「是時候出發找食物和溫暖的地方了！」但現在，因為天氣變暖，秋天會持續比較久，食物也還很充足。對鳥兒來說，既然家裡還有吃有喝，就不急著離開，自然而然就延後了牠們南飛的行程。</p><p>研究人員持續觀察到，當特定地區的氣溫比往年更高、秋季延長時，候鳥遷徙的啟動時間就會跟著往後推遲。這不是單一地區的偶發事件，而是科學家在全球不同地方都觀察到的共同現象。這顯示，氣候暖化對自然界的影響，比我們想像的還要更具體，甚至影響到候鳥這種有固定生活習性的生物。</p><p>因此，現在的秋季遷徙季節，可能會看到一些候鳥比預期中還要晚才啟程。這不是牠們偷懶，而是大環境的變化讓牠們的生理時鐘和行為模式都受到了影響。目前的結果就是，這些季節性的移動時間已經悄悄地發生了改變，而且這個現象還在持續被觀察與記錄中。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，候鳥的「飛行日曆」為什麼會出錯？造成這個改變的主要原因是什麼？",
-      "生活與未來：候鳥遷徙時間改變，你覺得對哪些人事物會造成影響？比如觀察鳥類的志工、生態旅遊或鳥類自己本身。",
-      "獨立思考提案：如果候鳥遷徙時間的改變是氣候變遷造成的，你認為我們在日常生活中可以做些什麼來幫助減緩這種現象？"
-    ],
-    "enTitle": "Climate Change Disrupts Fall Bird Migrations",
-    "enContent": {
-      "basic": "Birds usually fly to warmer places in autumn. But now, they are leaving later. This is because of climate change. The weather stays warm longer, so birds have enough food and don't rush to leave. Scientists are seeing this happen around the world.",
-      "intermediate": "Migratory birds follow a strict schedule, moving to warmer regions each fall. However, recent observations by scientists, reported by NPR, indicate that climate change is disrupting this timing. Warmer temperatures extend the autumn season, providing birds with prolonged access to food sources like insects and berries. Consequently, birds are delaying their departure, as their natural cues for migration are affected by the altered seasonal patterns.",
-      "advanced": "NPR has reported on a significant ecological phenomenon: climate change is profoundly altering the established timing of fall bird migrations. Traditionally, migratory birds adhere to precise schedules, triggered by decreasing temperatures and dwindling food supplies, to journey to warmer wintering grounds. However, the global warming trend has led to extended autumns and milder conditions, allowing critical food resources to persist longer. This environmental shift delays the birds' internal biological clocks and behavioral patterns, resulting in later departure times for their annual southward journeys, a consistent observation across various scientific studies."
-    },
-    "vocabulary": [
-      {
-        "word": "migration",
-        "zh": "遷徙 (qiān xǐ)。就像一群鳥或動物，每年因為天氣變冷或要找食物、生寶寶，從一個地方飛（或走到）很遠的另一個地方，等天氣變好了再回去。這種定期的旅行就叫做遷徙。"
-      },
-      {
-        "word": "timing",
-        "zh": "時間點 (shí jiān diǎn)。指的是做某件事或某件事發生的正確或特定的時間。比如約會的「時間點」很重要，太早太晚都不好。在這裡是指鳥兒出發的最佳時機。"
-      }
-    ],
-    "id": "t-2",
-    "type": "thematic",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "全球",
-    "date": "2026-11-30",
-    "sourceName": "NPR",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOGI5YWg5TnJTY3BqVGl6azVScEJpSTZDOHgwN3NOOUtPNDJyVzVzX0NmcTB4eFhaeWZIbFA2NFRvT0ZnLWM5eEVucW42TUhjdll2OFJEek5Rb2tsOC1LejN0MHp6bFZic0txd3Q0S0RvdC1XajVPa1I2aTRMSVU1dENkRGVtLWdyZ1g5NUstdXkyeUt3ZlBEZHc4eHIyZGhhb0pvaGduUVdhNGhlTXQtMjJTSQ?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "專家出招：助「尼特族」投入社會，挽救人口萎縮危機",
-    "zhSummary": "英國有專家指出，面對人口逐漸減少的挑戰，政府應該積極幫助那些沒有讀書、沒有工作、也沒在訓練的年輕人（俗稱「尼特族」），讓他們有機會參與工作或繼續學習，以減輕人口萎縮對社會帶來的負擔。",
-    "zhContent": "<p>「喂，大家知道嗎？最近外國的專家們發現了一個讓他們很擔心的問題：人口越來越少了！」這聽起來好像有點遙遠，但它其實是個很嚴肅的社會挑戰。特別是在英國，一些專家就特別提出，如果想解決這個問題，政府應該把注意力放在一群特別的年輕人身上，他們被稱為「尼特族」（NEETs）。這個名字聽起來有點酷，但其實是Not in Education, Employment, or Training的縮寫，指的是那些既沒有上學、也沒有工作，更沒有接受任何職訓的年輕人。</p><p>這些專家認為，目前英國社會大概有超過八十萬名這樣的年輕人，他們大多數年齡落在16到24歲之間。這些專家們觀察到，如果這麼多的年輕人都沒有投入學習或工作，對於正在萎縮的社會勞動力來說，會是很大的損失。因此，他們建議政府應該花更多心力，設計一些計畫，引導這些「尼特族」重新回到校園學習，或是找到一份合適的工作，讓他們能貢獻自己的力量。</p><p>專家們也解釋了為什麼這很重要。他們說，當一個社會的年輕人口變少，而且同時還有這麼多年輕人沒有參與生產活動時，整個國家的經濟發展和社會運作都會受到影響。長遠來看，這不僅會讓國家失去寶貴的人力資源，也可能造成社會福利負擔加重。所以，幫助「尼特族」融入社會，不只對他們個人有幫助，更是為了整個社會的未來著想，讓大家都有機會一起打造一個更穩定的環境。</p><p>目前，這些都還是專家們提出的建議與呼籲。他們希望政府能夠認真考慮這些說法，並且真的採取行動，找出有效的辦法來支持這些需要幫助的年輕人。這項提案的重點在於，如何有效地引導這些年輕人，讓他們願意且能夠重新投入教育或職場，從而緩解人口減少帶來的社會衝擊，確保國家能夠持續發展。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Experts Propose Helping \"NEETs\" to Combat Shrinking Population",
-    "enContent": {
-      "basic": "Experts suggest helping young people who are not studying or working to deal with a country's shrinking population problem.",
-      "intermediate": "To address a declining population, experts recommend that governments support \"NEETs\" – individuals aged 16-24 who are not in education, employment, or training – by guiding them back into work or studies.",
-      "advanced": "Faced with the demographic challenge of a shrinking population, particularly in the UK, experts are advocating for targeted interventions to integrate \"NEETs\" (those Not in Education, Employment, or Training) into the workforce or educational pathways, thereby mitigating the long-term economic and social impacts of fewer active contributors."
-    },
-    "vocabulary": [
-      {
-        "word": "NEETs",
-        "zh": "尼特族。這個詞是由英文\"Not in Education, Employment, or Training\"的縮寫而來，指的是那些沒有在上學、沒有工作，也沒有接受任何職業訓練的年輕人。"
-      },
-      {
-        "word": "Population",
-        "zh": "人口。指的是居住在一個國家或地區的所有人類數量。新聞中提到「人口萎縮」，就是說這個國家的人數越來越少了。"
-      }
-    ],
-    "id": "t-3",
-    "type": "thematic",
-    "category": "人文流行",
-    "tagClass": "tag-human",
-    "region": "全球",
-    "date": "2026-11-30",
-    "sourceName": "The Guardian",
-    "sourceLink": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSm02Skh2ZHhnbURTeFMxUXZ2dzluOVlGRXJlZEpVR2hPNlVzWlhnQUFzdkd0NWhBZ2d0ZFJ6S0NubFFPVzJWWTN1NEFQME1IYjZFUFp0d1VmaFlpY0xoS2dMcWplMGpBWDBHckJ4UHc5dXFFVFhPckxibENrVGN3ZFphQ0FZU2pZRERITVJIcDNHLUk2cGIybDN3amZkLUxQQmgzQU1tSGxYMURHREtDaWlUV2tPVzJoNlRDTDNkVFFDR25rZzl0SDVrT1BZUQ?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "美元「衝」上近兩年新高！AI熱潮、升息預期成幕後推手",
-    "zhSummary": "美國美元價值達到近二十個月以來最高點，主要原因為人工智慧投資熱潮及市場預期聯準會將採取更強硬的貨幣政策。",
-    "zhContent": "<p>最近國際金融市場有個熱門話題，那就是美元的表現非常搶眼。根據外媒報導，美元的價值已經逼近二十個月來的新高點，這表示在將近兩年的時間裡，美元從來沒有像現在這麼強勢過。這個狀況讓不少財經專家都非常關注。</p><p>到底是什麼原因讓美元這麼有活力呢？報導中指出，主要有兩大因素在推動。首先是近年來大家都在熱烈討論的「人工智慧」（AI）浪潮。由於許多領先的AI科技公司都位在美國，全球投資人紛紛將資金投入這些看好未來發展的美國企業，這讓對美元的需求大幅增加，進而推升了美元的價值。</p><p>另一個關鍵因素，則與美國的中央銀行——聯邦準備理事會（簡稱聯準會）的政策走向有關。市場普遍預期聯準會可能會採取「鷹派」的貨幣政策。所謂的「鷹派」，通常指的是央行為了控制物價上漲，可能會傾向於維持較高的利率，或是準備在未來提高利率。當利率較高時，持有美元的投資報酬率相對吸引人，因此會吸引更多資金流入美國，也讓美元的價值更加堅挺。</p><p>綜合上述兩點，美元的強勢表現已經成為當前國際金融市場的焦點。目前的狀況是，在AI投資熱潮以及市場對聯準會採取較為強硬貨幣政策的預期下，美元的價值持續在高點徘徊，幾乎是近二十個月來最強勢的時刻。這股強勁的趨勢正在影響著全球的資金流動，而這也是外媒密切關注這項發展的原因。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "US Dollar Hits Near 20-Month High Amid AI Rally and Hawkish Fed Bets",
-    "enContent": {
-      "basic": "The US dollar is really strong right now, the strongest it's been in almost two years! This is happening because many people are investing in Artificial Intelligence (AI) companies in the US. Also, the US central bank, called the Federal Reserve, is expected to make money more expensive, which makes the dollar more attractive.",
-      "intermediate": "The American dollar has reached its highest value in almost twenty months, a significant development in global finance. This surge is primarily driven by two factors: a robust rally in Artificial Intelligence (AI) investments and market expectations of a \"hawkish\" stance from the Federal Reserve. Investors are pouring money into US-based AI firms, boosting demand for the dollar.",
-      "advanced": "The US dollar is currently hovering near a 20-month high, a testament to significant capital inflows propelled by both the burgeoning Artificial Intelligence sector and prevailing market sentiment regarding Federal Reserve policy. The \"AI rally\" has channeled substantial international investment into American technology companies, consequently escalating demand for the dollar. Concurrently, expectations of a more \"hawkish\" stance from the Fed, implying higher interest rates to curb inflation, further enhance the dollar's attractiveness to global investors seeking yield. This confluence of factors has solidified the dollar's robust position in the forex market."
-    },
-    "vocabulary": [
-      {
-        "word": "Hawkish",
-        "zh": "「鷹派」。「鷹派」這個詞通常用來形容政府或中央銀行在做決定時，採取比較強硬、嚴格的態度。例如，當中央銀行想控制物價上漲時，他們可能會變成「鷹派」，選擇提高利率，讓大家借錢變得比較貴，希望這樣能讓大家少花一點錢，物價就不會一直漲。"
-      },
-      {
-        "word": "Rally",
-        "zh": "「上漲」或「反彈」。在金融市場裡，「Rally」通常指股票、貨幣或其他商品價格快速地上升，就像大家一起往前衝刺一樣。如果說「AI Rally」，就是指跟人工智慧有關的股票或投資，大家都很看好，所以價格一直往上漲。"
-      }
-    ],
-    "id": "t-4",
-    "type": "thematic",
-    "category": "科技探索",
-    "tagClass": "tag-tech",
-    "region": "全球",
-    "date": "2026-11-30",
-    "sourceName": "Reuters",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmVVWUZvcy1mZ0ptNVcwSlN4bDR3R19WRm9UeW9rMHhQcERDNXRlYVlCUkZ5V1RDSTVwcDZHX1RuTnF2NVIyMTFGX05kOXZoMTBSenlBMklNYlVLYWtudnVKcXdUNEFPVGZjLW1VWHpUR0xZTmc0dTh0RUFtMk1lcXh6VlRpalZSNmpYZnM4NkFpODJicnFnUmpJUVdwbWh4R190MC01Y3NmSW8?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "吉隆坡街頭的「幽靈獵手」：誰說牠們是害獸？其實是城市救星！",
-    "zhSummary": "科學家在馬來西亞吉隆坡的城市中，發現了神秘的野生果子狸。這些夜晚出沒的「幽靈獵手」不僅適應了都市生活，還透過捕食害蟲和清理腐爛果實，默默地為城市環境做出貢獻，成為意想不到的生態守護者。",
-    "zhContent": "<p>馬來西亞吉隆坡的夜幕降臨，城市街頭偶爾會出現一道神秘又快速的黑色身影。科學家們最近驚訝地發現，這些被稱為「幽靈獵手」的動物，竟然是野生果子狸！牠們在大家睡著時悄悄行動，而且，牠們正在默默地為這座大城市解決一個大麻煩，成了意想不到的城市守護者。</p><p>這些夜晚出沒的果子狸，以前常被誤認為害獸，或是被人類活動逼到邊緣的野生動物。但透過攝影機和觀察，研究人員發現牠們在吉隆坡的建築物、公園甚至是高架橋底下穿梭，不僅捕食老鼠、蟑螂等城市害蟲，還會清理掉落在地上的腐爛果實，扮演著城市清潔工的角色。牠們聰明地適應了都市環境，學習如何避開人類，卻同時利用城市的資源生存。</p><p>專家們對此感到非常興奮。他們指出，果子狸作為一種天然的捕食者，能夠幫助控制城市裡有害生物的數量，這比使用化學藥劑來得更環保、更自然。牠們的存在，證明了即使在繁忙的都市叢林中，野生動物也能找到自己的位置，並且對人類生活產生正面的影響。這項發現也顯示，都市環境中的生物多樣性可能比我們原本認為的還要豐富。</p><p>這項研究成果讓吉隆坡的城市規劃者和環保人士重新思考人與野生動物之間的關係。目前，科學家們建議，為了讓這些「幽靈獵手」繼續發揮牠們的天然功能，應該盡可能地保護牠們在城市中的棲息地，例如綠地、未開發的角落，甚至是一些相對隱蔽的排水系統。這樣一來，果子狸就能繼續在吉隆坡的街頭默默工作，為城市的環境健康盡一份力。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，吉隆坡的「幽靈獵手」指的是什麼動物？牠們如何「拯救」了城市？",
-      "生活與未來：你覺得如果城市裡有更多像果子狸這樣的野生動物，會對我們的生活環境帶來什麼實際影響？",
-      "獨立思考提案：針對這項發現，你認為城市管理者還可以怎麼做，來更好地平衡人類發展與野生動物共存？"
-    ],
-    "enTitle": "Kuala Lumpur's 'Ghostly Hunter': The Unexpected Urban Rescuer",
-    "enContent": {
-      "basic": "Scientists in Kuala Lumpur, Malaysia, have made an surprising discovery: civets, often seen as pests, are actually helping the city. These 'ghostly hunters' are nocturnal animals that have adapted to urban life. They eat rats and insects, and clean up fallen fruit, acting as natural pest controllers and city cleaners.",
-      "intermediate": "In Kuala Lumpur, Malaysia, researchers have observed a fascinating phenomenon. Wild civets, typically elusive nocturnal creatures, are thriving in the urban landscape. Far from being a nuisance, these 'ghostly hunters' are proving to be beneficial, preying on common city pests like rodents and cockroaches, and consuming discarded fruits, thereby contributing to urban hygiene and ecological balance. This discovery highlights the remarkable adaptability of wildlife to human environments.",
-      "advanced": "A recent study in Kuala Lumpur, Malaysia, has unveiled the unexpected ecological contributions of civets, previously overlooked or considered problematic urban wildlife. These 'ghostly hunters' demonstrate remarkable adaptive strategies, utilizing the city's infrastructure from underpasses to abandoned structures. Their nocturnal activities, including predating on urban pests such such as rodents and insects, and scavenging on fallen fruits, effectively provide a natural, sustainable form of pest control and waste management. This finding underscores the potential for integrated urban ecological solutions that leverage indigenous biodiversity to enhance environmental health and reduce reliance on chemical interventions."
-    },
-    "vocabulary": [
-      {
-        "word": "Ghostly",
-        "zh": "神出鬼沒的 (神出鬼沒的表示很難看到，突然出現又突然消失，就像鬼魂一樣。)"
-      },
-      {
-        "word": "Rescue",
-        "zh": "救援 (在危險或困難的時候，幫助別人脫離困境。)"
-      }
-    ],
-    "id": "t-5",
-    "type": "thematic",
-    "category": "趣味溫馨",
-    "tagClass": "tag-fun",
-    "region": "全球",
-    "date": "2026-11-30",
-    "sourceName": "BBC Wildlife Magazine",
-    "sourceLink": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aeFhmeE5SX1FNc3dIV0ZESGZPblVfeXVqYUp4ZG1VMmQ0b3hYV3NOODJHYnBYeWc3MnJUS20tOWliTTg1UkNjZ3pENEN4cWxLaFNfbVNLdDVWRnFpQzFZX3poRjdSTVNXVlRUWld1X1lQWV9QWjhhTXFiRC1OUQ?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "美國政治大問號：AIPAC的力量還在嗎？",
-    "zhSummary": "最近美國政治圈裡有個大哉問：一個叫做AIPAC的組織，過去被認為對美國政策有很大影響力，現在它的力量是不是在減弱呢？這個問題引起了許多人的討論與關注。",
-    "zhContent": "<p>嘿，同學們！你們知道在美國政治裡，有一些組織雖然不是政府的一部分，卻能對政府的決定產生很大的影響嗎？今天我們要聊的就是其中一個，叫做AIPAC（美國以色列公共事務委員會）。它的主要任務是確保美國政府在對待以色列的政策上，能夠保持友好和支持。最近，一家外國媒體《半島電視台》就提出了一個引人深思的問題：「AIPAC在美國的力量是不是正在減弱？」這個問題讓很多關心國際事務的人都開始好奇和討論。</p><p>過去幾十年來，AIPAC一直被認為在華盛頓特區，也就是美國的政治中心，擁有非常強大的影響力。它主要是透過「遊說」來達成目的，意思就是向國會議員和政府官員表達自己的看法，希望能影響他們的決策。AIPAC也會為那些支持它理念的政治候選人提供幫助，希望他們能順利當選。因為這些努力，許多政治人物都非常重視AIPAC的意見，這也讓它在過去被視為一個非常有份量的政治力量。</p><p>那麼，為什麼現在會有人開始問它是不是在「失去力量」呢？其中一個主要的原因是，美國的政治環境正在慢慢地改變。有越來越多新的聲音和觀點出現，特別是一些年輕世代的政治人物，他們對於美國在中東地區的角色，以及對以色列的政策，可能會有跟以往不太一樣的看法。這些新的想法和討論，讓AIPAC過去那種幾乎能「一面倒」影響政策的局面，變得更加多元和複雜。</p><p>所以，AIPAC是不是真的失去了它過去那樣巨大的政治影響力？目前來說，並沒有一個簡單的「是」或「否」的答案。這更像是一個正在持續進行中的觀察和討論。大家都在密切關注，看這個組織在面對新的政治挑戰時，會如何調整它的策略，以及它在未來美國政治中的角色會怎麼演變。這是一個關於政治影響力如何隨著時代和環境而變化的有趣例子。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中提到的「遊說」是什麼意思？你覺得這種行為對一個國家的政策制定會有什麼影響？",
-      "生活與未來：你認為為什麼不同的政治人物會對相同的外交政策有不同的看法？這對一個國家的發展會造成什麼實際影響？",
-      "獨立思考提案：如果有一個組織試圖影響你身邊的重要決定（例如學校的規定），你會希望他們用什麼方式來表達意見，你會怎麼判斷他們的意見是否合理？"
-    ],
-    "enTitle": "Is AIPAC's Influence Fading in US Politics?",
-    "enContent": {
-      "basic": "AIPAC is a group in the US that works to make sure America supports Israel. Recently, a news channel asked if AIPAC is losing its power. This made many people talk. AIPAC used to be very strong. It talks to politicians and helps those who agree with it. But now, some new politicians have different ideas about the Middle East. So, people are wondering if AIPAC's power is changing. It's a big question with no easy answer.",
-      "intermediate": "AIPAC (American Israel Public Affairs Committee) is a significant lobbying group in the US, focused on promoting pro-Israel policies. Al Jazeera recently questioned if its influence is declining. Historically, AIPAC has been a powerful force in Washington, using lobbying and financial support for favored candidates to shape foreign policy. However, the American political landscape is evolving, with new generations of politicians expressing diverse views on US involvement in the Middle East. This shift is leading to a re-evaluation of AIPAC's traditional sway, making its current level of influence a topic of ongoing debate and observation.",
-      "advanced": "The American Israel Public Affairs Committee (AIPAC), a prominent pro-Israel lobbying organization, has recently become the subject of intense scrutiny regarding its diminishing influence within the US political sphere, as highlighted by a report from Al Jazeera. For decades, AIPAC has leveraged extensive lobbying efforts and strategic campaign contributions to cultivate robust support for Israel among American policymakers. Yet, contemporary shifts in the domestic political environment, characterized by the emergence of progressive voices and a more diversified discourse on US foreign policy in the Middle East, are challenging AIPAC's traditional dominance. The question of whether AIPAC's power is indeed waning remains an open-ended discussion, underscoring a dynamic evolution in the mechanisms of political influence."
-    },
-    "vocabulary": [
-      {
-        "word": "Lobbying",
-        "zh": "遊說：向政府官員、議員或決策者表達意見，試圖影響他們制定法律或政策的行為，就像是努力說服某人接受你的想法一樣。"
-      },
-      {
-        "word": "Influence",
-        "zh": "影響力：能夠改變或塑造別人想法、行為或決策的能力。當一個人或一個團體很有影響力，就表示他們說的話常常會被採納。"
-      }
-    ],
-    "id": "r-1",
-    "type": "regional",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "北美洲",
-    "date": "2026-11-30",
-    "sourceName": "Al Jazeera",
-    "sourceLink": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWlZ1d1hzZzZ2UjBLTlVNZEJ5UzI5RUdsRVpianVPZ2JkcVNaOU1ZM051Tzc0a0EtQzJ4aFNUVVFEQzlZZ1hDVDZkQ2tQdWg1dWZFRjgzWlFGOTR4WklEeUQ1amVSb0VUVjJPWjhSZW1KbmhDbG9XQV8tVlZCMHlndmlvNUVkZVZTUzNUNU9zc9IBjwFBVV95cUxQWlZ1d1hzZzZ2UjBLTlVNZEJ5UzI5RUdsRVpianVPZ2JkcVNaOU1ZM051Tzc0a0EtQzJ4aFNUVVFEQzlZZ1hDVDZkQ2tQdWg1dWZFRjgzWlFGOTR4WklEeUQ1amVSb0VUVjJPWjhSZW1KbmhDbG9XQV8tVlZCMHlndmlvNUVkZVZTUzNUNU9zcw?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "橫越南美洲的最後衝刺：他為MND而跑的超狂挑戰",
-    "zhSummary": "一位勇敢的跑者為了「運動神經元疾病」（MND）發聲，挑戰橫越整個南美洲大陸。他最近完成了這趟漫長又艱辛的旅程，成功為疾病募款並提高大眾的認識。",
-    "zhContent": "<p>喂，大家！你們有沒有想過，一個人可以為了什麼樣的目標，跑遍整個南美洲大陸？這可不是開玩笑，最近英國廣播公司（BBC）報導了一位名叫艾倫的跑者，他正在完成一項超乎想像的挑戰：橫越南美洲，為一種叫做「運動神經元疾病」（Motor Neurone Disease，簡稱MND）的病症募款並提高大眾的關注。MND聽起來很複雜，但簡單來說，它會讓身體肌肉逐漸失去控制，最後連呼吸都變得困難。</p><p>這趟旅程，艾倫可不是只跑了幾公里而已。他從南美洲的南端出發，一路向北，穿越了像是安地斯山脈那樣險峻的高山，也跑過乾旱的沙漠地帶，還有茂密的雨林。光是想像就知道這有多麼不容易。每天，他都要面對不同的氣候、地形，還有身體的極限。媒體特別提到他現在正處於「最後衝刺」階段，代表他已經克服了大部分的困難，離終點線只剩最後一小段路了。</p><p>艾倫會這麼拼命，背後有個讓人心疼的原因。原來，他身邊有親近的朋友或家人受到MND的折磨。他親眼看到這個疾病如何一步步奪走他們說話、走路甚至吞嚥的能力，卻苦於目前沒有辦法完全治癒。所以，艾倫決定用他最擅長的方式，也就是跑步，來為這個需要更多人了解的疾病發聲，希望能為相關研究募集到更多的經費，幫助找到更好的治療方法。</p><p>經過數月的艱苦奔跑，艾倫終於成功抵達南美洲挑戰的終點。他的毅力感動了無數人，沿途不斷有民眾為他加油打氣，社群媒體上也充滿了支持的訊息。截至目前為止，他已經為MND研究籌集到一筆可觀的善款，並且成功地讓更多人認識到這個疾病的嚴重性。這次壯舉不只是一場體能上的挑戰，更是一次對生命堅韌的展示。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Runner Completes Epic South America MND Challenge",
-    "enContent": {
-      "basic": "A runner named Allen finished a very long run across South America. He did it to help people with Motor Neurone Disease (MND), a sickness that makes muscles stop working. Allen ran through mountains and deserts to raise money and make more people know about MND. He completed his big challenge and got a lot of support.",
-      "intermediate": "British runner Allen has successfully completed an extraordinary challenge, running the entire length of South America to raise awareness and funds for Motor Neurone Disease (MND). This debilitating condition progressively weakens muscles, making basic movements and even breathing difficult. Allen's journey covered thousands of kilometers across diverse terrains, including the Andes Mountains, arid deserts, and dense rainforests. His 'final push' marked the culmination of months of intense physical and mental endurance, driven by a personal connection to the disease. His efforts have garnered significant public support and raised substantial funds for MND research.",
-      "advanced": "The BBC has reported on the inspiring conclusion of an epic endurance challenge, as runner Allen successfully completed his trans-South American journey to champion the cause of Motor Neurone Disease (MND). This neurological disorder, characterized by the progressive degeneration of motor neurons, leads to muscle atrophy, paralysis, and ultimately, respiratory failure. Allen's formidable feat involved navigating the continent's extreme geographical diversity, from the glacial peaks of the Andes to the vast Amazonian basin. His 'final push' not only symbolized the culmination of an arduous physical undertaking but also underscored a profound personal commitment to raising both public consciousness and critical funding for advanced MND research, driven by the disease's direct impact on his loved ones. The initiative has significantly amplified the visibility of MND and generated considerable financial contributions towards finding effective treatments."
-    },
-    "vocabulary": [
-      {
-        "word": "Motor Neurone Disease",
-        "zh": "運動神經元疾病 (MND)，它是一種罕見的疾病，會讓控制肌肉的神經細胞逐漸退化，導致患者肌肉無力，身體機能慢慢喪失，嚴重時連呼吸都會變得困難。"
-      },
-      {
-        "word": "Challenge",
-        "zh": "挑戰，指一件困難或有風險的任務，需要很大的努力或勇氣才能完成。在這裡是說艾倫為了MND而進行的長跑任務。"
-      }
-    ],
-    "id": "r-2",
-    "type": "regional",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "南美洲",
-    "date": "2026-11-30",
-    "sourceName": "BBC",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0Tkk2U3BKUHMwNUtHejhfQkF4bDlROVJnZUJWVTFWQkhWS0RiOTFmTEZBdGVEaVpsTUpROFo3eHV3SFFyZm5tUW1LSUI4cjdlYzlTYWhLaUIwaGM?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "歐洲創業人才大出走：美國正在「搶」走最棒的點子王！",
-    "zhSummary": "最新消息指出，許多歐洲優秀的新創公司創辦人正紛紛前往美國發展。這個現象顯示美國擁有更雄厚的資金、更廣闊的市場以及更開放的創業環境，吸引了歐洲的創新者，讓歐洲面臨人才流失的挑戰。",
-    "zhContent": "<p>嘿，各位對世界趨勢有興趣的朋友們！最近國際知名媒體《經濟學人》報導了一個非常熱門的話題，那就是許多在歐洲擁有超棒點子的新創公司創辦人，現在竟然都紛紛前往美國發展。簡單來說，美國正在想辦法「搶」走歐洲最頂尖的創業人才，讓歐洲許多國家開始有點緊張。</p><p>你可能會好奇，這些年輕、有抱負的創業家們，為什麼會放棄在自己家鄉的機會，選擇遠渡重洋到美國呢？最主要的原因就是美國那邊有著源源不絕的「資金」。這裡指的不是普通的生活費，而是龐大的「創投基金」，這些基金非常樂意投資有潛力的新公司，幫助它們快速成長。除此之外，美國的市場也大得多，而且對於創新和承擔風險的態度也更開放，這讓許多想放手一搏的創辦人覺得更有機會成功。</p><p>以美國的矽谷為例，那裡簡直就是創業者的天堂！不只資金充裕，還有非常多成功過的創業家和投資人，可以提供寶貴的經驗和指導。當這些歐洲的「點子王」來到美國，他們不只是找到錢，更是找到一個能讓他們夢想實現、資源豐富的完整生態圈。雖然歐洲各國也意識到這個問題，努力推出許多鼓勵新創和留住人才的政策，但目前看來，這股人才外流的趨勢似乎還是很明顯，持續考驗著歐洲的競爭力。</p><p>因此，美國不斷地吸引著來自全球各地的頂尖創新者，而歐洲則面臨著如何培育並留住自己人才的巨大挑戰。這個現象不只會影響到個別創業家的職涯發展，更會關係到整個國家未來的經濟活力和創新能力。就目前的狀況來看，這股將人才從歐洲引向美國的風潮，仍然持續不斷地進行著。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中提到，歐洲的創業人才為何選擇前往美國發展？背後有哪些具體原因？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？例如對歐洲的經濟、美國的發展，或是對這些創業家自己？",
-      "獨立思考提案：針對這個人才外流的現象，你認為歐洲各國可以怎麼做，才能更有效地留住並吸引優秀的創業人才？"
-    ],
-    "enTitle": "Europe's Startup Brain Drain: America Snatching Top Founders",
-    "enContent": {
-      "basic": "Many smart people who start new companies in Europe are moving to America. News from The Economist says America offers more money and chances for their ideas to grow. This makes Europe worried about losing its best talents.",
-      "intermediate": "A recent trend highlights that a significant number of Europe's brightest startup founders are relocating to the United States. This migration, as reported by The Economist, is driven by America's more accessible venture capital, larger market potential, and a generally more risk-tolerant and supportive entrepreneurial ecosystem, posing a challenge for European nations aiming to retain their innovative talent.",
-      "advanced": "The Economist has shed light on an escalating 'brain drain' where a substantial portion of Europe's most promising startup founders are opting to establish their ventures in the United States. This exodus is fundamentally propelled by America's robust venture capital landscape, extensive market opportunities, and a mature, innovation-centric culture that actively encourages entrepreneurial risk-taking, thereby presenting a critical strategic dilemma for Europe in fostering and retaining its domestic technological and economic dynamism."
-    },
-    "vocabulary": [
-      {
-        "word": "Founder",
-        "zh": "創辦人：就是第一個發起、建立一家公司或組織的人。他們通常是那個有「點子」並且帶頭將它實現的人。"
-      },
-      {
-        "word": "Venture Capital",
-        "zh": "創投基金：一種專門投資新創公司的資金。這些錢通常來自富有的投資人或企業，他們看好新公司的潛力，願意投入大筆資金，期望公司未來能快速成長賺大錢。"
-      }
-    ],
-    "id": "r-3",
-    "type": "regional",
-    "category": "人文流行",
-    "tagClass": "tag-human",
-    "region": "歐洲",
-    "date": "2026-11-30",
-    "sourceName": "The Economist",
-    "sourceLink": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX2ZnYXB0bElQd0x5WkJaWWJyMDFQc2ZULV9TRW5yVmltSTJOZC1aUXFwMldITkNfcEVSQjNJVXBHVEVwVHh5b2tENUo4c0JyTzQ0NTNibE9WSEVfcng3a04xTzdpQkh5bFZoczNVYXZERDFNWWVDbE1qa2RvNHZFQW1FR2FmYWZ4WlA4UE1xZjk0WmtLdlBxaHR5bTU?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "橄欖球國家盃超精彩！法國隊驚險奪冠，擊敗強敵南非！",
-    "zhSummary": "法國橄欖球隊在一場國家盃錦標賽的決賽中，以一場高潮迭起的精彩賽事，擊敗了強敵南非隊，成功奪得冠軍。",
-    "zhContent": "<p>運動世界的興奮總是能感染每一個人！最近，國際橄欖球賽事傳來振奮人心的消息：法國隊在一場精彩萬分的決賽中，擊敗了實力堅強的南非隊，成功奪得了「國家盃橄欖球錦標賽」的冠軍寶座。這場最終對決的過程非常戲劇化，讓全球數百萬觀眾都為之屏息。</p><p>這場眾所矚目的決賽在法國隊的主場舉行，氣氛熱烈到不行。兩支隊伍都是世界頂尖的強隊，實力伯仲之間。比賽一開始，雙方就展現了超高的競技水準，不斷地進攻與防守，分數一直非常接近，讓比賽過程充滿了緊張感。法國隊憑藉著出色的戰術執行和默契的團隊配合，努力在場上奮戰，而南非隊也不愧是衛冕勁旅，每一次進攻都充滿威脅。</p><p>國家盃橄欖球錦標賽是國際橄欖球界一項非常重要的賽事，許多國家都投入大量資源希望能贏得這份榮譽。法國隊這次能夠擊敗強敵南非隊，對他們來說意義重大。這不僅是他們球隊實力的證明，更是多年努力訓練和團隊合作的成果。這場比賽也被許多媒體形容為近幾年來最精彩、最難預測的橄欖球決賽之一，完全符合「驚人結局」的描述。</p><p>經過一番激烈的競爭，最終法國隊成功鎖定勝局，在裁判吹響終場哨聲後，以優異的表現贏得了這場冠軍戰。他們擊敗了南非這個強勁的對手，正式成為了「國家盃橄欖球錦標賽」的最新冠軍隊伍。這場勝利不僅為法國隊帶來了榮耀，也為本屆賽事劃下了一個令人難忘的句點。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "France Claims Rugby Nations Championship in Astonishing Finale",
-    "enContent": {
-      "basic": "France won the Rugby Nations Championship. They beat South Africa in a very exciting final game. It was a big win for France.",
-      "intermediate": "France secured the Rugby Nations Championship title by defeating South Africa in a thrilling and closely contested finale. The victory marks a significant achievement for the French team.",
-      "advanced": "France has emerged victorious in the Rugby Nations Championship, having triumphed over formidable opponent South Africa in a dramatic and astonishing final match. This hard-fought win solidifies France's position at the pinnacle of international rugby."
-    },
-    "vocabulary": [
-      {
-        "word": "Championship",
-        "zh": "冠軍賽／錦標賽：通常指一系列比賽或競賽的最後階段，用來決定誰是最好的隊伍或個人，贏家就會得到冠軍稱號。"
-      },
-      {
-        "word": "Finale",
-        "zh": "結局／終章／決賽：指一場表演、一個故事，或者像這次新聞中的比賽，最末尾、最精彩的結束部分。特別是指那種讓人期待又印象深刻的最後一幕。"
-      }
-    ],
-    "id": "r-4",
-    "type": "regional",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "非洲",
-    "date": "2026-11-30",
-    "sourceName": "AP News",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPazBUcmxMX3ZFajRyX084eXI1Z0VFdWxpYmhJVHc0Y1EtNVFqbWVEeE9PenIxVndGcWlNVFoyaUJRV1UzZWVSelBGOXZxMU5yZnVpRkVvM0V4V05qYTJyNmJCRThNRVUtVFBXakRBNTNyNGE4QWVhY0FYTTRvYktGQnc1VEhVU2F0djRUUTlhaVNHbEFyQ3YwNDYtaTJiUjZOZE9aX054dUd4a3NYQTNHTXN4OGl2Z0VaUFpn?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "葉門武裝團體「青年運動」宣稱攻擊沙烏地天然氣設施與吉達港！",
-    "zhSummary": "來自葉門的「青年運動」團體對外宣稱，他們利用飛彈和無人機，攻擊了沙烏地阿拉伯的天然氣處理設施和重要的吉達港。這讓原本緊張的中東局勢再度升溫，沙烏地官方則尚未對此聲明做出詳細回應。",
-    "zhContent": "<p>嘿，最近國際新聞又有些緊張的消息喔！根據英國廣播公司（BBC）的報導，一個來自葉門的武裝團體，他們自稱「青年運動」（大家也常稱他們為胡塞武裝），公開宣稱他們對沙烏地阿拉伯發動了攻擊。這次的目標可不一般，包括了沙烏地境內的天然氣設施，還有紅海邊重要的港口城市——吉達。這個消息一傳開，讓本來就不太平靜的中東地區，氣氛又升高了一些。</p><p>青年運動這個團體詳細說明了這次攻擊的經過。他們表示，這次行動中使用了多枚精準的飛彈和無人機，鎖定沙烏地阿拉伯的重要戰略目標。據他們宣稱，受攻擊的具體地點包含了吉達港附近的一些石油設施，以及處理天然氣的關鍵站點。青年運動發言人還強調，這是他們對沙烏地阿拉伯持續介入葉門內戰，以及對葉門發動襲擊的反擊。</p><p>其實，青年運動與沙烏地阿拉伯之間的衝突已經持續好幾年了。沙烏地阿拉伯領導著一個聯軍，從很久以前就在葉門支持與青年運動對立的政府。這場衝突導致了葉門當地嚴峻的人道危機。青年運動過去就曾多次宣稱對沙烏地境內發動攻擊，而沙烏地方面也大多會證實有襲擊發生，但通常表示他們的防空系統成功攔截了大部分威脅。所以，這次的聲明，可以說是兩方長期對抗中，又一個新的狀況。</p><p>不過，針對青年運動這次具體發布的攻擊聲明，沙烏地阿拉伯官方目前還沒有提供詳細的證實或否認。過去，沙烏地當局總會表明，他們會堅決保護國家安全和人民。因此，這次宣稱的襲擊究竟造成了什麼樣的實際損害，以及更確切的細節，國際社會都還在等待沙烏地官方進一步的回應與說明。這件事的發展，大家還會繼續關注。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中...？",
-      "生活與未來：你覺得這個改變會對相關的人造成什麼實際影響？",
-      "獨立思考提案：針對這個規定，你覺得還可以怎麼做會更好？"
-    ],
-    "enTitle": "Houthis Claim Attacks on Saudi Gas Facilities and Jeddah Port",
-    "enContent": {
-      "basic": "A group from Yemen, the Houthis, said they attacked gas places and Jeddah port in Saudi Arabia. This news makes the situation in the Middle East more tense. Saudi Arabia has not said much about it yet.",
-      "intermediate": "The Houthi group in Yemen has claimed responsibility for targeting Saudi Arabian gas facilities and the crucial port of Jeddah. They stated that missiles and drones were used in these attacks. This declaration has heightened tensions in the already volatile Middle East region. Saudi Arabia has not yet provided a detailed response to these specific claims.",
-      "advanced": "The Houthi movement, a prominent armed group in Yemen, has issued a statement claiming to have launched missile and drone attacks against critical infrastructure in Saudi Arabia. Targets reportedly included gas processing facilities and the strategic Red Sea port of Jeddah. This claim, reported by the BBC, marks another escalation in the protracted conflict between the Houthis and the Saudi-led coalition, further exacerbating regional instability. As of now, Saudi authorities have not offered specific confirmation or denial of the alleged strikes."
-    },
-    "vocabulary": [
-      {
-        "word": "Targeted",
-        "zh": "瞄準、鎖定。在新聞中，意思是選擇特定的目標進行攻擊，就像玩射箭時，把箭對準靶心那樣。"
-      },
-      {
-        "word": "Facilities",
-        "zh": "設施、廠房。指為了某種特定目的而建造的建築或設備，比如天然氣處理廠、港口裡的儲存區等等。"
-      }
-    ],
-    "id": "r-5",
-    "type": "regional",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "中東與中亞",
-    "date": "2026-11-30",
-    "sourceName": "BBC",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BbVBjbVhMc3ptdWZHRV9oc0JnNGgtTmlFNmo4ZWFwQUY4RGdabXNHYnpyd0VUamRKTmo0cWpwRTd1Z20tOU9FTDZZN0REWnh4NFpFX1VqdTFpa1YteXc?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "全球股市大翻身！投資人無視關稅與AI憂慮，大膽「撿便宜」",
-    "zhSummary": "儘管美國關稅和對人工智慧發展的擔憂籠罩，全球股票市場卻出人意料地集體上漲。許多投資人選擇忽略這些潛在利空，反而將股價下跌視為「撿便宜」的好機會，積極買進，推動了全球股市的全面反彈。",
-    "zhContent": "<p>嘿，同學們！最近全球股市傳來一個讓人眼睛一亮的消息。原本大家可能會擔心一些負面因素，覺得市場可能會因此低迷，但結果卻出乎意料：全世界的股票市場不僅沒有因此下跌，反而展現出強勁的漲勢，許多公司的股價都紛紛向上衝刺。</p><p>那麼，這些可能讓人擔心的「負面因素」到底是什麼呢？其中一個主要的原因是來自美國的一些「關稅」政策。簡單來說，就是美國對從其他國家進口的商品加徵了一筆額外的費用，這可能會讓這些商品的成本變高，進而影響到相關公司的利潤。另一個是大家對「人工智慧」（AI）技術的快速發展，雖然充滿了期待，但也隱約帶著一些「不安」，不確定它對未來的經濟走向和各行各業會帶來什麼具體的影響。</p><p>照理說，這些關稅和AI帶來的不確定性，聽起來應該會讓投資人感到擔心，甚至減少投入資金到市場才對。但有趣的是，許多經驗豐富的投資人選擇不理會這些短期的煩惱，反而把這些市場上的小波動看成是一個難得的好機會。他們相信，當一些優質股票的價格因為這些暫時的擔憂而稍微下跌時，正是他們「撿便宜」、買進那些未來有潛力、被低估的好公司的最佳時機。</p><p>就是因為投資人抱持著這種「危機入市」、「趁低買進」的積極想法，全球的股票市場才能夠在這個看似有些挑戰的環境中，持續向上衝刺，展現出強勁的成長態勢。目前看來，這種尋找便宜貨的買氣，讓全球股市維持著一片熱絡的氣氛。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，投資人為何會「趁低買進」？他們賭的是什麼？",
-      "生活與未來：你覺得這則新聞的現象，對你身邊的日常消費或未來科技產品會有什麼可能的間接影響？",
-      "獨立思考提案：如果面對像關稅或AI發展這種巨大的不確定性，你認為除了「趁低買進」之外，還有哪些是投資人或一般人可以思考的應對方式？"
-    ],
-    "enTitle": "Global Stocks Rally: Investors Shrug Off Tariffs and AI Jitters to 'Fish for Bargains'",
-    "enContent": {
-      "basic": "Global stock markets went up significantly. People bought shares even though there were worries about U.S. tariffs (extra taxes on goods) and AI (Artificial Intelligence) making things uncertain. Investors wanted to buy stocks that seemed cheap, hoping their value would go up later.",
-      "intermediate": "Despite concerns over U.S. tariffs and uncertainties surrounding artificial intelligence, global stock markets experienced a significant rally. Investors appeared to disregard these potential negative factors, instead viewing lower prices as an opportunity to purchase undervalued assets, commonly referred to as 'fishing for bargains.' This strong buying activity fueled the market's upward trend.",
-      "advanced": "Global equity markets have demonstrated remarkable resilience, staging a robust rally as market participants largely dismissed prevailing geopolitical and technological uncertainties. Specifically, investors have chosen to 'shrug off' the potential dampening effects of U.S. tariffs and the inherent 'jitters' associated with the rapid advancement of artificial intelligence. This collective investor sentiment suggests a strategic inclination to 'fish for bargains,' capitalizing on perceived dips to acquire fundamentally sound assets at attractive valuations, thereby contributing to the broader upward momentum observed across international bourses."
-    },
-    "vocabulary": [
-      {
-        "word": "Tariffs",
-        "zh": "關稅 - 政府對從其他國家進口的商品額外收取的費用，就像商品要多繳一筆稅金一樣，可能會讓東西變貴。"
-      },
-      {
-        "word": "Jitters",
-        "zh": "焦慮 - 指的是因為擔心或不確定未來會發生什麼事，而感到緊張不安的情緒，有點像是坐立不安、心神不寧的感覺。"
-      }
-    ],
-    "id": "r-6",
-    "type": "regional",
-    "category": "科技探索",
-    "tagClass": "tag-tech",
-    "region": "東北亞",
-    "date": "2026-11-30",
-    "sourceName": "CNBC",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GdFlPeWc1LW1ZQjR0SE5YTU9DSXZ6Qlkxa1RkUGJkX3lkbGl2aDd4MmlUc2k1Z1QtNFBjWDlyMUNGRS16MzVoeGFLYmRXQW5vNFM0aURPbHdtcUxETm5zNUllcnFfY29W?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "東南亞減碳有新招？「轉型碳權」能加速綠色轉型嗎？",
-    "zhSummary": "聯合國亞太經濟社會委員會（ESCAP）在一場重要的氣候變遷會議邊會上，探討了「轉型碳權」如何幫助東南亞國家更快地達成減少碳排放的目標，尤其是在能源轉型過程中可能扮演的角色。",
-    "zhContent": "<p>你可能聽過COP這個詞，它代表著世界各國一起討論氣候變遷問題的重要會議。最近，聯合國亞太經濟社會委員會（ESCAP）在COP31的一場周邊會議上，把焦點放在一個大家都很關心的問題上：東南亞的國家該怎麼做，才能更快地減少碳排放，讓地球環境變得更好呢？這次會議特別提出一個可能的解決方案，叫做「轉型碳權」，希望藉此來加速這個地區的「去碳化」過程。</p><p>那麼，究竟什麼是「轉型碳權」呢？簡單來說，這是一種特殊的工具，它不像一般碳權只鼓勵減少排放，而是更專注於「轉變」。它鼓勵那些目前還在大量使用舊式、高碳排放能源（例如燃煤發電廠）的企業或產業，逐步改用更環保、低碳的方式。你可以想像成是一種「過渡期的獎勵」，讓這些需要時間和資金才能轉型的產業，在轉換跑道的過程中得到支援，而不是一下子就被迫關閉。目標是讓這些「髒」能源能平穩地、有計畫地走向「乾淨」能源。</p><p>ESCAP之所以特別關注東南亞，是因為這個地區許多國家正值經濟快速發展，能源需求也跟著水漲船高。然而，過度依賴傳統能源會帶來嚴重的碳排放問題。這些國家在轉型到再生能源的過程中，面臨著資金不足、技術缺乏等挑戰。所以，會議討論認為，「轉型碳權」或許能成為一個重要的幫手，它能吸引更多國際資金和技術投入，讓東南亞國家在發展經濟的同時，也能兼顧環境保護，朝著更永續的方向前進。</p><p>這次COP31的邊會，主要的目的就是深入探討「轉型碳權」在理論和實務上是否可行，以及如何設計出一套公平、透明，並且真正能加速減碳的機制。討論結果顯示，雖然這項概念聽起來很有潛力，但要實際推動還需要克服許多挑戰，包括如何避免讓它變成企業繼續排放的藉口，以及確保轉型的過程是真實有效、能帶來實質減碳成果的。ESCAP希望透過這類討論，為東南亞地區的減碳之路，找到更多創新與務實的解決方案。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中提到的「轉型碳權」和我們平常聽到的「碳權」有什麼不同？它們各自的目標是什麼？",
-      "生活與未來：你覺得如果「轉型碳權」真的在東南亞推動起來，會對當地人的生活（例如電費、工作機會、環境品質）造成什麼實際影響？",
-      "獨立思考提案：針對「轉型碳權」可能被濫用變成「排放許可證」的疑慮，你覺得還可以怎麼做才能確保它真正達到減碳的目的？"
-    ],
-    "enTitle": "COP31 Side Event: Can Transition Carbon Credits Accelerate Decarbonization in Southeast Asia?",
-    "enContent": {
-      "basic": "At a COP31 side event, the UN ESCAP discussed how 'transition carbon credits' could help Southeast Asian countries reduce carbon emissions faster. These special credits aim to support industries currently using high-emission energy to switch to cleaner alternatives. Southeast Asia needs this due to its growing economy and energy demands. The discussion explored the potential and challenges of this tool, hoping to find innovative ways for the region to achieve its climate goals.",
-      "intermediate": "The United Nations Economic and Social Commission for Asia and the Pacific (ESCAP) recently held a side event at COP31 to address a crucial question: How can Southeast Asian nations expedite their decarbonization efforts? The discussion focused on the innovative concept of 'transition carbon credits,' which are designed to facilitate the shift from conventional, high-emission energy sources to cleaner ones. Unlike typical carbon credits, these are tailored to support industries in their gradual transition, offering incentives to upgrade their energy infrastructure. The initiative specifically targets Southeast Asia due to its rapid economic growth and increasing energy demands, alongside the pressing need for sustainable development. The event aimed to explore the feasibility and mechanisms of such credits to attract necessary investments and technology for the region's green transition.",
-      "advanced": "During a significant side event at COP31, the United Nations Economic and Social Commission for Asia and the Pacific (ESCAP) convened to deliberate on a pivotal strategy for accelerating decarbonization across Southeast Asia. The central theme revolved around the utility of 'transition carbon credits' as a catalyst for environmental sustainability. These credits are envisioned as a mechanism distinct from conventional carbon offsets; they specifically target industries heavily reliant on carbon-intensive energy, providing a structured pathway and financial incentives for their gradual shift towards cleaner, more sustainable alternatives. The rationale for focusing on Southeast Asia stems from the region's burgeoning economies, which necessitate substantial energy consumption and face the dual challenge of development alongside stringent climate targets. The discussions at the side event primarily aimed to ascertain the potential efficacy and structural integrity required for such a credit system, ensuring it genuinely fosters an accelerated decarbonization trajectory rather than serving as a permissive instrument for continued emissions, thereby charting innovative, pragmatic solutions for the region's climate ambitions."
-    },
-    "vocabulary": [
-      {
-        "word": "Decarbonization",
-        "zh": "脫碳／去碳化：意思就是減少或消除排放到空氣中的二氧化碳。特別是指從生產、交通等過程中，盡量不再使用會產生大量碳的燃料，改用更乾淨的能源，讓地球環境更好。"
-      },
-      {
-        "word": "Carbon Credits",
-        "zh": "碳權：這是一種像「排放許可證」的東西，代表你可以排放多少噸的二氧化碳。公司或國家如果減少了碳排放，就可以把多餘的碳權賣給那些排放量較高的單位。目的是鼓勵大家減少排放，因為減少排放可以賺錢。"
-      }
-    ],
-    "id": "r-7",
-    "type": "regional",
-    "category": "政治經濟",
-    "tagClass": "tag-polecon",
-    "region": "東南亞",
-    "date": "2026-11-30",
-    "sourceName": "ESCAP",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb2ZBNnFTdjVRUWJJMHh0cXN6amxIUHM5Q0FncjVnalkzNFkteW1aQXBDT19qTTlBMzJzdmxIQWRMejltN2JHb0tRTVIxeW9adnBtblMzQ25hUGNVTW1aRTZvcWpFRzNjaWpkV1psSHJSa2JaNi1tWjU3RFBTMWtPdkpXMjl0azRlRzY4eTFlc0gwdlQ4S3kzVnJrQktHQTg0X0htN0RINF94SU53bXV2TGRGU0lObHRCTFdj?oc=5",
-    "isFeatured": false
-  },
-  {
-    "zhTitle": "澳洲的外交大作戰：四張關鍵選票與一份條約的角力",
-    "zhSummary": "澳洲為了在太平洋地區抗衡中國的影響力，參與了一場關鍵的外交拉鋸戰。特別是在一項重要條約的簽署過程中，澳洲如何努力爭取支持，並與中國在外交上展開一場無形的較量。",
-    "zhContent": "<p>「澳洲想要扭轉局面！」這句話最近在國際新聞上很常出現。簡單來說，澳洲覺得中國在他們家附近的太平洋地區，影響力越來越大，這讓他們有點緊張。為了平衡這種局面，澳洲決定要採取一些行動，希望能讓情況有所改變。這場外交拉鋸戰的核心，就是一份很重要的「條約」和幾次關鍵的「投票」。</p><p>這次故事的關鍵點，發生在一場關於太平洋地區安全和合作的討論中。澳洲政府非常努力地爭取其他幾個太平洋島國的支持，希望他們能在簽署一份對區域穩定很重要的條約時，投下贊成票。當時，至少有四個國家態度還不明朗，他們手中的「四票」成了澳洲能否成功推動這項條約的關鍵。澳洲的外交官們積極奔走，希望能說服這些國家站在他們這邊。</p><p>為什麼這件事對澳洲這麼重要呢？因為中國近年來積極參與太平洋地區的基礎建設、提供援助，甚至簽署安全協議，這讓澳洲覺得中國的戰略影響力正在快速擴張。澳洲擔心如果這些島國過度依賴單一國家，可能會影響到區域的平衡。所以，澳洲提出的這份條約，其實是希望鞏固傳統盟友關係，並確保該地區的自主性和多元性，不讓任何一方獨大。</p><p>這場外交戰持續了一段時間，過程相當複雜，各方勢力都在角力。最終，澳洲是否成功說服了全部「四票」都站在他們這邊，或是條約簽署的結果如何，都顯示了這個地區國家之間關係的細微變化。這也讓我們看到，國家之間即使沒有戰火，也會透過外交手段，在國際舞台上努力爭取自己的立場與利益。</p>",
-    "scaffold": [
-      "觀察與識讀：這則新聞中，澳洲想用「條約」和「投票」來達到什麼目的？",
-      "生活與未來：你覺得澳洲積極爭取盟友的這種行為，會對太平洋地區的國家帶來什麼實際影響？",
-      "獨立思考提案：針對國家之間爭奪影響力的情況，你覺得除了簽訂條約或投票之外，還有哪些方式可以促進區域穩定？"
-    ],
-    "enTitle": "Australia's Diplomatic Push: Four Key Votes and a Treaty to Counter China's Influence",
-    "enContent": {
-      "basic": "Australia is trying to stop China from becoming too powerful in the Pacific Ocean. They are working hard to get countries to agree on a special paper called a treaty. This is about who gets more friends and power in the region.",
-      "intermediate": "Australia is actively engaging in diplomatic efforts to counter China's growing influence in the Pacific region. This involves securing crucial support, symbolized by \"four votes,\" for a significant treaty. The aim is to ensure regional stability and prevent any single power from dominating.",
-      "advanced": "Amid escalating geopolitical competition, Australia has launched a concerted diplomatic offensive to mitigate China's expanding strategic footprint in the Indo-Pacific. A pivotal element of this strategy involves lobbying for a key treaty, requiring the crucial backing of \"four votes\" from regional partners, as Australia seeks to recalibrate the regional power balance and safeguard its perceived security interests."
-    },
-    "vocabulary": [
-      {
-        "word": "treaty",
-        "zh": "條約：國家之間訂立的正式協議，通常在國際法上具有約束力，就像國家之間一起簽的一份大合約。"
-      },
-      {
-        "word": "bid",
-        "zh": "嘗試/努力：為了達成某個目標所做出的認真嘗試或努力，就像運動員為了得獎而努力訓練一樣。"
-      }
-    ],
-    "id": "r-8",
-    "type": "regional",
-    "category": "自然生態",
-    "tagClass": "tag-nature",
-    "region": "大洋洲",
-    "date": "2026-11-30",
-    "sourceName": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "sourceLink": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT042UGFQRlUzQWVfbUgycmdEZ3lYNk5waXdlaXozNVlpZThPN091T0l6aDE1enNWaTFhdnc2b0w1dFBZcENyOGJwVGh3U0l3UXUwem9pajFGd2pnV2xhbGszS3BLc3FWUmdrQXhRTkwzbGRxaFMtLTZLdW45VTJQVTlyWFA5MDd0emQzWU94dHZhYy1DWHdnU0pJdGVPZWpfZVpOTkFRR2NPLWM?oc=5",
     "isFeatured": false
   }
 ]
